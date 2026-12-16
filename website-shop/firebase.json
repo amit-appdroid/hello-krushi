@@ -1,0 +1,11 @@
+{
+  "hosting": {
+    "target": "web-hello-krushi",
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}

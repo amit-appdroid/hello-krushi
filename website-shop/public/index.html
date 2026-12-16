@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv='cache-control' content='no-cache'>
+    <meta http-equiv='expires' content='0'>
+    <meta http-equiv='pragma' content='no-cache'>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+        integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href='https://unpkg.com/boxicons@2.1.1/css/boxicons.min.css' rel='stylesheet' />
+    <style>
+        .scroll-cateogies {
+            height: fit-content;
+            overflow-x: auto;
+            text-overflow: clip;
+        }
+
+        .scroll-cateogies::-webkit-scrollbar {
+            width: 2px;
+            height: 2px;
+        }
+
+        .filterproductbutton {
+            font-size: 13px;
+            font-weight: 500;
+            max-width: 250px;
+            border-radius: 25px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+
+        .card-products {
+            padding: 10px;
+            /* padding-right: 50px; */
+        }
+
+        .animate-logo {
+            animation: fadeup .5s ease-out;
+        }
+
+        @keyframes fadeup {
+            from {
+                opacity: 1;
+                transform: scale(0);
+                transition: .5s ease-in;
+            }
+
+            to {
+                opacity: 1;
+                transform: scale(1.1);
+                transition: 1s ease-out;
+            }
+        }
+
+        @media (max-width: 769px) {
+
+            .card-products {
+                padding: 10px;
+                /* box-shadow: 2px 2px 5px black; */
+                /* padding-right: 50px; */
+            }
+
+            .filterproductbutton {
+                font-size: 10px;
+                font-weight: 500;
+                border-radius: 25px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+        }
+
+        @media (max-width: 426px) {
+
+            .card-products {
+                padding: 5px;
+            }
+
+            .filterproductbutton {
+                font-size: 10px;
+                font-weight: 500;
+                border-radius: 25px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+        }
+
+        .carousel {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            margin: auto;
+        }
+
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+        }
+
+
+        @media (max-width: 768px) {
+            .carousel-container {
+                position: relative;
+                width: 100%;
+                height: 300px;
+            }
+        }
+
+        @media (max-width: 426px) {
+            .carousel-container {
+                position: relative;
+                width: 100%;
+                height: 200px;
+            }
+        }
+
+        .carousel-container img {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            object-fit: cover;
+            transition: opacity 1s ease-in-out;
+        }
+
+        .carousel-container img.active {
+            opacity: 1;
+        }
+
+        /* Navigation Arrows */
+        .prevbutton,
+        .nextbutton {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(0, 0, 0, 0.5);
+            color: white;
+            border: none;
+            padding: 5px 10px;
+            cursor: pointer;
+            font-size: 15px;
+            border-radius: 5px;
+            z-index: 10;
+            display: none;
+            /* Initially hidden */
+        }
+
+        .prevbutton {
+            left: 10px;
+        }
+
+        .nextbutton {
+            right: 10px;
+        }
+
+        .prevbutton:hover,
+        .nextbutton:hover {
+            background-color: rgba(0, 0, 0, 0.8);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasCartData" aria-labelledby="offcanvasCartDataLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasCartDataLabel">Your Cart</h5>
+            <button type="button" class="btn-close rounded-0 shadow-none" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body position-relative p-0 m-0" style="margin-top: -25px;">
+            <div id="noCartAvailable" style="width: 100%; height: 75vh;"
+                class="d-flex align-items-center justify-content-center">
+                <div class="text-center">
+                    <h6>
+                        You're not added in cart..
+                    </h6>
+                    <button type="button" onclick="clickToOpenMenuItems('index.html')"
+                        class="btn btn-lg border-0 shadow-none rounded-0 mt-2 btn-success">
+                        Return to Shopping
+                    </button>
+                </div>
+            </div>
+            <div id="CartAvailabe">
+                <hr>
+                <div class="scroll-table-data">
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th>PRODUCTS</th>
+                                <th>TOTAL</th>
+                            </tr>
+                        </thead>
+                        <tbody id="renderCartCollection"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="offcanvas-footer p-0 m-0">
+            <div id="renderCartSubTotalPrice"></div>
+        </div>
+    </div>
+
+
+    <div class="offcanvas offcanvas-top" style="width: 100%; height: 15vh;" tabindex="-1" id="offcanvasSearch"
+        aria-labelledby="offcanvasSearchLabel">
+        <div class="offcanvas-header d-flex align-items-center justify-content-center p-2 m-0">
+            <div id="search-field" class="position-relative">
+                <div class="text-start">
+                    <span style="color: green; font-size: 10px;">Search</span>
+                </div>
+                <input type="text" id="inputsearchvalue"
+                    class="form-control form-control-lg border-success shadow-none rounded-0" />
+                <div style="position: absolute; top: 30px; right: 0;">
+                    <button type="button" onclick="clickToSearchProductValue()"
+                        class="btn btn-md border-0 shadow-none rounded-0">
+                        <i class="fas fa-search fa-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="spinner">
+        <div style="width: 100%; height: 100vh; display: flex; align-items: center; justify-content: center; background-color: #019934; flex-direction: column;">
+            <div style="margin-left: -50px; font-size: 12px; font-weight: bold; color: white; margin-bottom: 2px;">Certified Store by</div>
+            <img class="animate-logo" disabled src="./img/falt hellokrushi1.png"
+                style="width: 150px; height: 75px;" alt="">
+            <div class="mt-2">
+                <i class="fas fa-spinner fa-spin fa-2xl text-white"></i>
+            </div>
+        </div>
+    </div>
+    <div class="hk-content d-none">
+        <nav>
+            <div class="nav-bar">
+                <div class="d-flex align-items-center justify-content-start">
+                    <div class="d-flex align-items-center justify-content-between">
+                        <i class="bx bx-menu sidebarOpen"></i>
+                    </div>
+                    <div class="mx-3">
+                        <span class="logo navLogo">
+                            <a onclick="clickToOpenMenuItems('index.html')" style="cursor: pointer;">
+                                <img id="renderShopLogo" src="https://store.hellokrushi.com/img/logo.png"
+                                    style="width: auto; height: 40px; " alt="" />
+                            </a>
+                            <div class="shop_name ps-2">SHOP NAME</div>
+                        </span>
+                    </div>
+                </div>
+                <div class="menu">
+                    <ul class="nav-links">
+                        <li><a onclick="clickToOpenMenuItems('index.html')"
+                                style="font-weight: 500; color: green;">Home</a></li>
+                        <li><a onclick="clickToOpenMenuItems('products.html')">Products</a></li>
+                        <li><a onclick="clickToOpenMenuItems('shop-info.html')">Shop Info</a></li>
+                        <li class="orders-link d-none" ><a onclick="clickToOpenMenuItems('myorders.html')">Orders</a></li>
+                        <li><a onclick="clickToOpenMenuItems('contact.html')">Contact</a></li>
+                    </ul>
+                    <div class="footer-menu">
+                        <div class="footer-social">
+                            <a href="#" target="_blank" id="renderfacebookurl" type="button"
+                                class="btn border-0 shadow-none rounded-0">
+                                <i class="fa-brands fa-facebook-square fa-2xl"></i>
+                            </a>
+                            <a href="#" target="_blank" id="renderinstagramurl" type="button"
+                                class="btn border-0 shadow-none rounded-0">
+                                <i class="fa-brands fa-instagram-square fa-2xl"></i>
+                            </a>
+                            <a href="#" target="_blank" id="renderyoutubeurl" type="button"
+                                class="btn border-0 shadow-none rounded-0">
+                                <i class="fa-brands fa-youtube fa-2xl"></i>
+                            </a>
+                            <div class="footer-link">
+                                <a href="https://appdroidtech.com/" target="_blank">https://appdroidtech.com/</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="darkLight-searchBox">
+                    <button type="button" onclick="clickToOpenSearch()"
+                        class="btn border-0 mx-2 p-1 shadow-none rounded-0" data-bs-toggle="offcanvas"
+                        data-bs-target="#offcanvasSearch" aria-controls="offcanvasSearch">
+                        <i class="fas fa-search fa-lg"></i>
+                    </button>
+                    <button id="renderLoginUser" onclick="clickToLoginPage()" data-bs-target="#modal-login"
+                        data-bs-toggle="modal" type="button" class="btn mx-2 p-1 border-0 shadow-none rounded-0">
+                        <i class="fas fa-lg fa-user"></i>
+                    </button>
+                    <a onclick="clickToOpenMenuItems('profile.html')" id="renderLogOutUser" style="cursor: pointer;"
+                        class="d-none">
+                        <img id="enduserPhotoURL" src="https://cdn-icons-png.flaticon.com/512/1144/1144760.png"
+                            style="width: 30px; height: 30px; border-radius: 50%;" alt="">
+                    </a>
+                    <button type="button" class="btn mx-2 p-1 position-relative border-0 shadow-none rounded-0"
+                        data-bs-toggle="offcanvas" data-bs-target="#offcanvasCartData"
+                        aria-controls="offcanvasCartData">
+                        <i class="fas fa-lg fa-cart-shopping"></i>
+                        <div id="renderCartCount" class="d-none"
+                            style="width: 15px; height: 15px; border-radius: 100%; background-color: green; position: absolute; top: 0; right: 0; font-size: 10px; color: white; font-weight: 500;">
+                            0
+                        </div>
+                    </button>
+                </div>
+            </div>
+        </nav>
+        <div class="container-fluid p-0 m-0">
+            <div style="padding-top: 75px;"></div>
+            <div id="banner-section">
+                <div class="carousel">
+                    <div class="carousel-container">
+                        <img src="https://safal.odisha.gov.in/website/assets/images/banner_oscb_crop.jpg" alt="Slide 1"
+                            class="active">
+                        <img src="https://images.unsplash.com/photo-1575936123452-b67c3203c357?fm=jpg&q=60&w=3000&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D"
+                            alt="Slide 2">
+                        <img src="https://c.pxhere.com/photos/f1/8e/photographer_girl_lady_amateur_canon-100897.jpg!d"
+                            alt="Slide 3">
+                    </div>
+                    <button class="prevbutton">&#10094;</button>
+                    <button class="nextbutton">&#10095;</button>
+                </div>
+            </div>
+        </div>
+        <div class="container" style="margin-top: 20px; padding-bottom: 50px;">
+            <div class="mb-2 d-flex align-items-center justify-content-between">
+                <button type="button" onclick="ScrollCategory(-100)"
+                    class="btn btn-outline-dark rounded-pill btn-sm shadow-none rounded-0 border-0">
+                    <i class="fas fa-angle-left"></i>
+                </button>
+                <button type="button" onclick="ScrollCategory(100)"
+                    class="btn btn-outline-dark rounded-pill btn-sm shadow-none rounded-0 border-0">
+                    <i class="fas fa-angle-right"></i>
+                </button>
+            </div>
+            <div class="scroll-cateogies mb-2">
+                <div class="d-flex align-items-center justify-content-start mb-2" id="renderCategeoriesCollection">
+                </div>
+            </div>
+            <div class="product-section">
+                <div class="row" id="renderproductinfodata"></div>
+                <div class="row g-1" id="loadingMoreOption">
+                    <div class="col-12 text-center">
+                        <iframe src="https://lottie.host/embed/a611a932-e565-4c78-8a0e-72049a826e16/86aWUvSYOu.json"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section class="footer-section p-0 m-0">
+            <div class="container pt-5">
+                <div class="row g-2">
+                    <div class="col-12 col-xl-4 col-lg-4 col-md-4 col-sm-12 text-footer-color">
+                        <div class="footer-logo mb-3 mx-3">
+                            <img src="./img/logo-footer.png" style="width: auto; height: 50px;" alt="">
+                        </div>
+                        <div class="footer-contact-info" id="footer-contact-info">
+                            <div>Plot no. 99, Mohan Nagar, Mahabal Jalgaon.</div>
+                            <div>+91 8999809160</div>
+                            <div>appdroidtechsolution@gmail.com</div>
+                        </div>
+                        <div class="footer-social-media text-white">
+                            <h6>Follow Us On : </h6>
+                            <div class="mt-3 mb-1">
+                                <a href="#" target="_blank" type="button" id="facebookUrl"
+                                    class="btn btn-sm text-white border-0 shadow-none rounded-0">
+                                    <i class="fab fa-facebook-square fa-2xl"></i>
+                                </a>
+                                <a href="#" target="_blank" type="button" id="instagramUrl"
+                                    class="btn btn-sm text-white border-0 shadow-none rounded-0">
+                                    <i class="fab fa-instagram fa-2xl"></i>
+                                </a>
+                                <a href="#" target="_blank" type="button" id="youtubeUrl"
+                                    class="btn btn-sm text-white border-0 shadow-none rounded-0">
+                                    <i class="fab fa-youtube fa-2xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-xl-4 col-lg-4 col-md-4 col-sm-12 text-footer-color">
+                        <div class="footer-nav-links">
+                            <ul class="f-nav-items">
+                                <li><a style="cursor: pointer;" onclick="clickToOpenMenuItems('index.html')">Home</a>
+                                </li>
+                                <li><a style="cursor: pointer;"
+                                        onclick="clickToOpenMenuItems('products.html')">Products</a></li>
+                                <li><a style="cursor: pointer;" onclick="clickToOpenMenuItems('shop-info.html')">Shop
+                                        Info</a></li>
+                                <li><a style="cursor: pointer;"
+                                        onclick="clickToOpenMenuItems('contact.html')">Contact</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="col-12 col-xl-4 col-lg-4 col-md-4 col-sm-12 text-footer-color">
+                        <div class="footer-nav-links">
+                            <ul class="f-nav-items" id="policies-nav-items">
+                                <li><a href="#">About Us</a></li>
+                                <li><a href="#">Refund Policy</a></li>
+                                <li><a href="#">Privacy & Policy</a></li>
+                                <li><a href="#">Terms & Conditions</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <div style="width: 100%; display: flex; align-items: end; justify-content: end; flex-direction: column;">
+                        <div style="margin-right: 20px; font-size: 10px; font-weight: bold; color: white; margin-bottom: 2px;">Certified Store by</div>
+                        <img class="animate-logo" disabled src="./img/falt hellokrushi1.png"
+                            style="width: 75px; height: 35px;" alt=""> 
+                    </div>
+                </div>
+                <hr>
+                <div class="text-white text-center pb-3" id="copyright-footer">
+                    <span>&copy; Hello Krushi Services Pvt Ltd</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- <div class="modal" id="modal-login" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-0 border-success">
+                <div
+                    style="width: 25px; height: 25px; background-color: transparent; display: flex; align-items: center; justify-content: center; z-index: 9999; position: absolute; top: 10px; right: 10px;">
+                    <button type="button" class="btn border-0 shadow-none rounded-0 border-0" data-bs-dismiss="modal"
+                        aria-label="Close">
+                        <i class="fas fa-xmark fa-xl text-white"></i>
+                    </button>
+                </div>
+                <div
+                    style="background: url(./img/login.jpg) no-repeat center center; background-position: center; background-size: cover; width: 100%; height: 25vh; ">
+                </div>
+                <div class="modal-body" style="background-color: rgb(238, 255, 193);">
+                    <div class="row " id="SIGNIN-USER">
+                        <div class="col-12 mb-2 text-center">
+                            <h4>Sign In</h4>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <button type="button" id="clickToRegisterWIthGoogle"
+                                onclick="clickToRegisterWIthGoogle(this.id)"
+                                class="btn btn-sm border-success shadow-none rounded-pill p-2 w-100 btn-white">
+                                <span>
+                                    <i class="fab fa-google fa-sm mx-2"></i>
+                                    SIGN IN WITH GOOGLE
+                                </span>
+                            </button>
+                        </div>
+                        <div class="col-12 mb-2 text-center d-none">
+                            <h5>OR</h5>
+                        </div>
+                        <div class="col-12 mb-2 d-none">
+                            <input type="text" placeholder="Email.*"
+                                class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none" />
+                        </div>
+                        <div class="col-12 mb-2 d-none">
+                            <input type="password" placeholder="Password.*"
+                                class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none" />
+                        </div>
+                        <div class="col-12 mb-1 d-none">
+                            <button type="button" class="btn btn-success border-0 shadow-none rounded-0 w-100 btn-lg">
+                                SIGN IN
+                            </button>
+                        </div>
+                        <div class="col-12 mb-3 d-none text-center">
+                            <span style="font-size: 12px;">
+                                <span>Already you've account ?</span>
+                                <b onclick="clickToOpenCreateUser('create')">
+                                    Create new account
+                                </b>
+                            </span>
+                        </div>
+                    </div>
+                    <div class="row d-none" id="SIGNUP-USER">
+                        <div class="col-12 text-center mb-2">
+                            <h5>Create New Account</h5>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <input type="text" placeholder="First Name*"
+                                class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none"
+                                id="firstName" required />
+                            <div class="error-fn text-danger m-1 d-none" style="font-size: 12px;">This is a
+                                required field.</div>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <input type="text" placeholder="Last Name"
+                                class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none"
+                                id="lastName" />
+                        </div>
+                        <div class="col-12 mb-2">
+                            <div class="input-group">
+                                <span class="input-group-text bg-transparent border-success rounded-0 shadow-none"
+                                    style="font-size: 20px; border-right: none; border-radius: 7.5px 0px 0px 7.5px;">+91</span>
+                                <input type="text" placeholder="Mobile*"
+                                    class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none"
+                                    id="mobileNumber" required />
+                            </div>
+                            <div class="error-mobile text-danger m-1 d-none" style="font-size: 12px;">Please
+                                enter a valid mobile number</div>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <input type="email" placeholder="Email*"
+                                class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none"
+                                id="emailAddress" required />
+                            <div class="error-email text-danger m-1 d-none" style="font-size: 12px;">Please enter a
+                                valid email address e.g.appdroid@domain.com.</div>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <div class="input-group shadow-sm">
+                                <input type="password" placeholder="Password*"
+                                    class="form-control form-control-lg bg-transparent border-success rounded-0 shadow-none"
+                                    id="passwordCreate" required />
+                                <span class="input-group-text bg-transparent border-success rounded-0 shadow-none"
+                                    onclick="clickToShowHidePass(this.id)"
+                                    style="font-size: 20px; border-left: none; border-radius: 0px 7.5px 7.5px 0px;">
+                                    <i class="fas fa-eye fa-sm" id="eyeIcon"></i>
+                                </span>
+                            </div>
+                            <div class="error-pass text-danger m-1 d-none" style="font-size: 12px;">This is a
+                                required field.</div>
+                        </div>
+                        <div class="col-12 mb-2 text-center ">
+                            <button type="button" id="createEmailPassAccount"
+                                onclick="ClickToCreateEmailPassAccount(this.id)"
+                                class="btn btn-info border-0 shadow-none rounded-0 w-100 btn-lg">
+                                Create an Account
+                            </button>
+                        </div>
+                        <div class="col-12 mb-3 text-center">
+                            <span style="font-size: 12px;">
+                                <span>Have an account ?</span>
+                                <b onclick="clickToOpenCreateUser('signin')">
+                                    Sign In
+                                </b>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+    <script>
+
+        function ScrollCategory(scrollAmount) {
+            document.querySelector('.scroll-cateogies').scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        }
+
+    </script>
+
+
+    <!-- Google Sign-In Modal -->
+    <div class="modal fade" id="modal-login" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg rounded-4 position-relative" style="width: 24rem; height: auto;">
+                <div>
+                    <button type="button" style="position: absolute; top: -15px; right: -15px;" class="btn btn-danger shadow-sm btn-sm rounded-4 border-0" data-bs-dismiss="modal"
+                        aria-label="Close">
+                        <i class="fas fa-xmark"></i>
+                    </button>
+                </div>
+                
+                <!-- Modal Body -->
+                <div class="modal-body text-center p-4">
+
+                    <!-- Brand Logo -->
+                    <div class="mb-3">
+                        <img src="./img/logo.png" id="login-logo-update" alt="Logo" style="width: 120px; height: 120px;">
+                    </div>
+
+                    <!-- Title -->
+                    <h4 class="fw-bold">Sign In with Google</h4>
+                    <p class="text-muted">Quickly access your account with Google authentication.</p>
+
+                    <!-- Google Sign-In Button -->
+                    <button type="button" id="clickToRegisterWIthGoogle" onclick="clickToRegisterWIthGoogle(this.id)"
+                        class="btn btn-lg btn-success border-0 shadow rounded-pill px-5">
+                        <i class="fab fa-google ms-2"></i> Sign in with Google
+                    </button>
+
+                    <!-- Divider -->
+                    <div class="mt-3 mb-2">
+                        <hr class="w-75 mx-auto">
+                    </div>
+
+                    <!-- Footer - Powered by ChatGPT -->
+                    <small class="text-muted">Powered by <a target="_blank" href="https://hellokrushi.com/" style="list-style: none; text-decoration: none;"><span class="fw-bold text-success">Hello कृषी</span></a></small>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="./js/script.js?version=1.8"></script>
+    <script src="./js/index.js?version=1.8"></script>
+
+    <div class="modal fade" id="errorModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content text-center border-0 shadow-none rounded-0">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title"><i class="bi bi-exclamation-triangle-fill"></i> Missing Shop ID</h5>
+                </div>
+                <div class="modal-body pt-3 pb-3">
+                    <h5>Please check your URL. The shop ID is missing.</h5>
+                </div>
+                <div class="modal-footer text-center border-0 shadow-none rounded-0">
+                    <button type="button" class="btn btn-secondary shadow-none px-5 rounded-3"
+                        onclick="location.reload()">Retry</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+</body>
+
+</html>

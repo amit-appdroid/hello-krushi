@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "website-texted"
+  },
+  "targets": {
+    "website-texted": {
+      "hosting": {
+        "web-hello-krushi": [
+          "web-hello-krushi"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

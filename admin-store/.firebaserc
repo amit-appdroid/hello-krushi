@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "hkstore-admin"
+  },
+  "targets": {
+    "hkstore-admin": {
+      "hosting": {
+        "admin": [
+          "admin-hellokrushistore"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
