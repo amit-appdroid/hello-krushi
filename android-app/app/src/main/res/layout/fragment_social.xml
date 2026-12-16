@@ -1,0 +1,255 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Fragment.SocialFragment">
+
+    <ImageView
+        android:id="@+id/addPhoto"
+        android:layout_width="60dp"
+        android:layout_height="60dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentBottom="true"
+        android:layout_margin="15dp"
+        android:background="@drawable/circle"
+        android:elevation="10dp"
+        android:foreground="@drawable/ripple_effect"
+        android:src="@drawable/add_post_icon"
+        app:tint="@color/primaryDark" />
+
+    <androidx.swiperefreshlayout.widget.SwipeRefreshLayout
+        android:id="@+id/refreshPostLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/postShowingRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="10dp" />
+
+
+
+    </androidx.swiperefreshlayout.widget.SwipeRefreshLayout>
+
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progressBar"
+        android:visibility="visible"
+        app:lottie_speed="2"
+        app:lottie_rawRes="@raw/loading_anim"
+        app:lottie_autoPlay="true"
+        android:layout_centerHorizontal="true"
+        android:layout_centerInParent="true"
+        app:lottie_loop="true"
+        android:layout_width="70dp"
+        android:layout_height="70dp"/>
+
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progressBarBottom"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:lottie_speed="2"
+        android:layout_alignParentBottom="true"
+        app:lottie_rawRes="@raw/loading_anim"
+        app:lottie_autoPlay="true"
+        android:layout_centerHorizontal="true"
+        app:lottie_loop="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"/>
+
+
+
+
+</RelativeLayout>
+
+<!--
+ @Override
+    public void onBindViewHolder(@NonNull ViewHolder holder, int position) {
+        PostHolder postHolder = option.get(position);
+        user = postHolder.getUid();
+        holder.loadUserInfo(user, postHolder);
+        if (postHolder.getCaption().length() > 100){
+            holder.moreCaption.setVisibility(View.VISIBLE);
+        }
+        Glide.with(context).load(postHolder.getImgUri()).into(holder.postPic);
+        Date date = postHolder.getDate();
+        //String dateTxt = DateFormat.getDateTimeInstance().format(date);
+        String mainDate = DateFormat.getDateInstance().format(date);
+        holder.caption.setAnimationDuration(500L);
+
+        // set interpolators for both expanding and collapsing animations
+        holder.caption.setInterpolator(new OvershootInterpolator());
+
+        // or set them separately
+        holder.caption.setExpandInterpolator(new OvershootInterpolator());
+        holder.caption.setCollapseInterpolator(new OvershootInterpolator());
+
+        // toggle the ExpandableTextView
+        /*holder.moreCaption.setOnClickListener(new View.OnClickListener()
+        {
+            @Override
+            public void onClick(final View v)
+            {
+                holder.moreCaption.setText(holder.caption.isExpanded() ? R.string.expand : R.string.collapse);
+                holder.caption.toggle();
+            }
+        });
+        holder.caption.setOnClickListener(new View.OnClickListener()
+        {
+            @Override
+            public void onClick(final View v)
+            {
+                if (holder.caption.isExpanded())
+                {
+                    holder.caption.collapse();
+                    holder.moreCaption.setText(R.string.expand);
+                }
+                else
+                {
+                    holder.caption.expand();
+                    holder.moreCaption.setText(R.string.collapse);
+                }
+            }
+        });*/
+        final long holderTime = postHolder.getDate().getTime();
+        long todayTime = today.getTime();
+        long difference = todayTime - holderTime;
+
+        int numOfDay = (int) (difference/(1000*60*60*24));
+        int min = (int) (difference/(1000*60));
+        int hours = (int) (difference/(1000*60*60));
+
+        if (postHolder.getCaption().equals("")){
+            holder.caption.setVisibility(View.GONE);
+        }
+
+        if (min>=60){
+            if (hours >= 24){
+                if (numOfDay>=2){
+                    holder.dateTxt.setText(mainDate);
+                }else {
+                    holder.dateTxt.setText(numOfDay+" day ago");
+                }
+            }else {
+                holder.dateTxt.setText(hours+" hour ago");
+            }
+        }else if (min == 0){
+            holder.dateTxt.setText("a seconds ago");
+        }else if (min<10){
+            holder.dateTxt.setText(min+" minutes ago");
+        }
+
+        holder.share.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                holder.sharePost(postHolder.getImgUri(),postHolder.getCaption());
+            }
+        });
+
+        holder.countLikes(holder.likeCount,postHolder.getPostId());
+
+       /* holder.isLike(uid,postHolder.getPostId(),holder.likeButton);
+
+        holder.likeButton.setOnLikeListener(new OnLikeListener() {
+            @Override
+            public void liked(LikeButton likeButton) {
+                postLiked(postHolder.getPostId(), uid);
+                if (postHolder.getUid() != uid){
+                    String likeFlag = "like";
+                    if (!FirebaseAuth.getInstance().getUid().equals(postHolder.getUid())){
+                        //holder.sendNotification(uid, postHolder.getUid(), likeFlag, postHolder.getPostId(),name,postHolder.getCaption(),profileUri);
+                        //holder.addNotification(uid,postHolder.getUid(),postHolder.getPostId(),"like your post",profileUri,name,postHolder.getCaption(),postHolder);
+                    }else {
+                        Log.d("SSSSSSS", "postComment: equals");
+                    }
+                }
+            }
+            @Override
+            public void unLiked(LikeButton likeButton) {
+                postDisliked(postHolder.getPostId(), uid, likeButton);
+            }
+        });*/
+
+        getComments(postHolder.getPostId(), holder.viewComment);
+
+        /*holder.comment.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent i = new Intent(context, SoloPostActivity.class);
+                i.putExtra("postId",postHolder.getPostId());
+                i.putExtra("postUserId",postHolder.getUid());
+                i.putExtra("key", "fromPost");
+                i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                context.startActivity(i);
+            }
+        });
+
+        holder.viewComment.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent i = new Intent(context, SoloPostActivity.class);
+                i.putExtra("postId",postHolder.getPostId());
+                i.putExtra("postUserId",postHolder.getUid());
+                i.putExtra("key", "fromPost");
+                i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                context.startActivity(i);
+            }
+        });*/
+
+        holder.more.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String id = postHolder.getPostId();
+                showDialog(id, postHolder,position);
+            }
+        });
+
+        holder.proPic.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String postUser = postHolder.getUid();
+                String currentId = FirebaseAuth.getInstance().getCurrentUser().getUid();
+
+                /*if (postUser.equals(currentId)){
+                    AppCompatActivity activity = (AppCompatActivity) context;
+                    Fragment newFragment = new FragmentProfile();
+                    activity.getSupportFragmentManager().beginTransaction().replace(R.id.container, newFragment).addToBackStack(null).commit();
+                    //MainActivity.bottomNavigationView.setSelectedItemId(R.id.bottom_Timeline);
+                }else{
+                    Intent i = new Intent(context, UserProfile.class);
+                    i.putExtra("UserId",postHolder.getUid());
+                    i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                    context.startActivity(i);
+                }*/
+            }
+        });
+
+        holder.userName.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String postUser = postHolder.getUid();
+                String currentId = FirebaseAuth.getInstance().getCurrentUser().getUid();
+
+                /*if (postUser.equals(currentId)){
+                    AppCompatActivity activity = (AppCompatActivity) context;
+                    Fragment newFragment = new FragmentProfile();
+                    activity.getSupportFragmentManager().beginTransaction().replace(R.id.container, newFragment).addToBackStack(null).commit();
+                    //MainActivity.bottomNavigationView.setSelectedItemId(R.id.bottom_Timeline);
+                }else{
+                    Intent i = new Intent(context, UserProfile.class);
+                    i.putExtra("UserId",postHolder.getUid());
+                    i.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                    context.startActivity(i);
+                }*/
+            }
+        });
+
+    }
+-->

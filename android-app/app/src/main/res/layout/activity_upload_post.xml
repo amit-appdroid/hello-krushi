@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.UploadPost">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:background="@color/plainWhite"
+        android:elevation="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:text="@string/edit_post"
+                android:textColor="@color/primaryDark"
+                android:textSize="17dp"
+                android:fontFamily="@font/inter_medium"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <!--<TextView
+                android:id="@+id/upload"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"
+                android:layout_marginRight="20dp"
+                android:layout_marginLeft="10dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/upload"
+                android:textColor="@color/primaryDark"
+                android:textSize="16dp"/>-->
+
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_below="@id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <LinearLayout
+                    android:orientation="vertical"
+                    android:padding="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                <TextView
+                    android:text="@string/upload_image"
+                    android:textColor="@color/darkGrey"
+                    android:fontFamily="@font/inter"
+                    android:layout_centerVertical="true"
+                    android:layout_margin="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                    <LinearLayout
+                        android:id="@+id/uploadLayout"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:orientation="vertical"
+                        android:background="@drawable/upload_bg"
+                        android:gravity="center"
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp">
+                        <ImageView
+                            android:src="@drawable/add_post_icon"
+                            android:layout_width="50dp"
+                            android:layout_height="50dp"
+                            app:tint="@color/grey" />
+                        <TextView
+                            android:text="@string/click_here_to_select_file"
+                            android:textColor="@color/grey"
+                            android:textSize="18sp"
+                            android:fontFamily="@font/mukta_vaani_medium"
+                            android:layout_marginTop="15dp"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                    </LinearLayout>
+                    <com.makeramen.roundedimageview.RoundedImageView
+                        android:id="@+id/postPhoto"
+                        android:visibility="gone"
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp"
+                        android:scaleType="centerCrop"
+                        app:riv_corner_radius="10dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:src="@drawable/ic_asset_47"
+                        android:background="@color/plainWhite"
+                        android:layout_centerHorizontal="true"
+                        android:adjustViewBounds="true" />
+
+                <TextView
+                    android:text="@string/caption"
+                    android:textColor="@color/darkGrey"
+                    android:fontFamily="@font/inter"
+                    android:layout_centerVertical="true"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginBottom="-10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <RelativeLayout
+                    android:id="@+id/captionLayout"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/bg_grey_btn"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <EditText
+                        android:id="@+id/caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:minHeight="100dp"
+                        android:gravity="start"
+                        android:background="@color/transparent"
+                        android:hint="@string/write_caption_here"
+                        android:maxHeight="200dp"
+                        android:textColor="@color/accent"
+                        android:textColorHint="@color/darkGrey"
+                        android:textSize="16sp" />
+                </RelativeLayout>
+
+                    <Button
+                        android:id="@+id/upload"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="20dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginLeft="10dp"
+                        android:theme="@style/Theme.ForTextView"
+                        android:background="@drawable/login_btn"
+                        android:elevation="10dp"
+                        android:text="@string/upload_now"
+                        android:textColor="@color/white"
+                        android:fontFamily="@font/inter_medium"/>
+
+                </LinearLayout>
+
+        </RelativeLayout>
+    </ScrollView>
+    <!--<androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:background="@color/plainWhite"
+        android:elevation="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/primaryDark" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:text="@string/new_post"
+                android:textColor="@color/primaryDark"
+                android:textStyle="bold"
+                android:textSize="20dp"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_below="@id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/postPhoto"
+                android:layout_width="match_parent"
+                android:layout_height="300dp"
+                android:src="@drawable/upload_image"
+                android:background="@color/plainWhite"
+                android:layout_centerHorizontal="true"
+                android:adjustViewBounds="true" />
+
+            <EditText
+                android:id="@+id/caption"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@id/postPhoto"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="20dp"
+                android:layout_marginRight="10dp"
+                android:drawableLeft="@drawable/ic_edit"
+                android:drawablePadding="10dp"
+                android:hint="@string/fill_in_the_post_information"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/accent"
+                android:textStyle="normal" />
+
+            <Button
+                android:id="@+id/upload"
+                android:text="@string/upload_now"
+                android:textSize="18sp"
+                android:textColor="@color/plainWhite"
+                android:fontFamily="@font/mukta_vaani_bold"
+                android:background="@drawable/login_btn"
+                android:elevation="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginBottom="20dp"
+                android:layout_below="@id/caption"
+                android:layout_marginRight="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+    </ScrollView>-->
+
+</RelativeLayout>

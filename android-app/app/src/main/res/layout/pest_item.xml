@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/image"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:layout_width="match_parent"
+                android:layout_height="200dp" />
+
+            <TextView
+                android:id="@+id/tvPestName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="15dp"
+                android:textSize="18sp"
+                android:textColor="@color/primaryDark"
+                android:text="Leaf eating caterpillar" />
+
+            <TextView
+                android:text="@string/date"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="09-May-2024 to 13-May-2024" />
+
+            <TextView
+                android:text="@string/crop_name"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvCropName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Crop Name: Tomato" />
+
+            <TextView
+                android:text="@string/symptoms"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvSymptoms"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Symptoms: Masses appear golden brown. Larva- pale greenish with dark markings Gregarious in the early stages" />
+
+            <TextView
+                android:text="@string/affected_part"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvAffectedPart"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Affected Part: Leaves, Stem, Fruit" />
+
+            <TextView
+                android:text="@string/mode_of_spread"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvModeOfSpread"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Mode of Spread: Infected planting materials" />
+
+            <TextView
+                android:text="@string/stage_of_infection"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvStageOfInfection"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Stage of Infection: Vegetative stage/Flowering stage" />
+
+            <TextView
+                android:text="@string/pathogen"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvPathogen"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Pathogen: Spodoptera litur" />
+
+            <TextView
+                android:text="@string/solution"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvSolution"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Solution: Spray chloripyriphos 20 EC 2lit/ha. Spray SI NPV at1.5 X 1012 POBs / ha + 2.5 Kg crude sugar + 0.1 % teepol" />
+
+            <View
+                android:layout_marginTop="15dp"
+                android:background="@color/grey"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <TextView
+        android:text="Select Unit"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/accent"
+        android:layout_margin="10dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <RadioGroup
+        android:layout_margin="10dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/hectare"
+            android:text="Hectare(ha)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/acre"
+            android:text="Acre(ac)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/sq_meter"
+            android:text="Square Meter(m2)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/sq_km"
+            android:text="Square Kilometer(km2)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+
+        <RadioButton
+            android:id="@+id/sq_feet"
+            android:text="Square Feet(ft2)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/sq_yard"
+            android:text="Squarer Yard(yd2)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/sq_mile"
+            android:text="Square Mile(mi2)"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <RadioButton
+            android:id="@+id/guntha"
+            android:text="Guntha"
+            android:textStyle="bold"
+            android:textColor="@color/accent"
+            android:textSize="17dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/cancel"
+        android:text="Cancel"
+        android:textStyle="bold"
+        android:textSize="20dp"
+        android:textColor="@color/primaryDark"
+        android:layout_gravity="right"
+        android:layout_margin="15dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

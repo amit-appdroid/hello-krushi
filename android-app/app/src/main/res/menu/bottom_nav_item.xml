@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/main_tab"
+        android:icon="@drawable/ic_home"
+        android:title="@string/home"/>
+
+    <item
+        android:id="@+id/social_tab"
+        android:icon="@drawable/social"
+        android:title="@string/community"
+        android:iconTint="@color/white"/>
+
+    <item
+        android:id="@+id/menu_tab"
+        android:icon="@drawable/ic_shop"
+        android:title="@string/shop"
+        android:iconTint="@color/white"/>
+
+    <item
+        android:id="@+id/setting_tab"
+        android:icon="@drawable/ic_market_rate"
+        android:title="@string/bajar_bhav"/>
+
+    <item
+        android:id="@+id/banner_tab"
+        android:icon="@drawable/ic_asset_47"
+        android:title="@string/graphics"
+        android:iconTint="@color/white"/>
+
+</menu>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Walkthrough.Walkthrough1">
+    <ImageView
+        android:src="@drawable/img_walk_1"
+        android:adjustViewBounds="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <LinearLayout
+        android:orientation="vertical"
+        android:background="@color/white"
+        android:layout_alignParentBottom="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/making_difficult_tasks_easy"
+            android:textSize="24sp"
+            android:textColor="@color/accent"
+            android:fontFamily="@font/inter_semibold"
+            android:layout_margin="20dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <TextView
+            android:text="@string/easily_download_satbara_access_government_schemes_check_daily_market_prices_getweather_forecasts_measure_land_via_mobile_obtain_bhunaksha_and_ferfaar_copies"
+            android:textSize="16sp"
+            android:textColor="@color/darkGrey"
+            android:fontFamily="@font/inter_medium"
+            android:layout_marginLeft="20dp"
+            android:layout_marginRight="20dp"
+            android:layout_marginBottom="20dp"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:layout_marginTop="-15dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginBottom="10dp"
+            android:orientation="horizontal"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/back"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginRight="10dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter_medium"
+                android:gravity="center"
+                android:padding="10dp"
+                android:text="@string/back"
+                android:textColor="@color/primaryDark"
+                android:textSize="17sp" />
+
+            <Button
+                android:id="@+id/next"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_weight="1"
+                android:fontFamily="@font/inter"
+                android:padding="10dp"
+                android:text="@string/next"
+                android:textAllCaps="false"
+                android:textSize="16sp"
+                android:theme="@style/Theme.ForTextView" />
+        </LinearLayout>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_gravity="center"
+            android:layout_marginBottom="20dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <View
+                android:background="@drawable/highlight_circle"
+                android:layout_width="10dp"
+                android:layout_height="10dp"/>
+            <View
+                android:background="@drawable/border"
+                android:layout_marginLeft="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_width="10dp"
+                android:layout_height="10dp"/>
+            <View
+                android:background="@drawable/border"
+                android:layout_width="10dp"
+                android:layout_height="10dp"/>
+        </LinearLayout>
+
+    </LinearLayout>
+</RelativeLayout>

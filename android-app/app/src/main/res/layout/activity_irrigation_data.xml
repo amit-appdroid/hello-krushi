@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".satelliteFunctions.IrrigationData">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize"
+        android:background="@color/backgroundHome"
+        android:elevation="10dp">
+
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@drawable/ripple_effect"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/back"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/ripple_effect"
+                android:src="@drawable/ic_back"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/tvTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_toRightOf="@id/back"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/irrigation_data"
+                android:textColor="@color/accent"
+                android:textSize="18dp" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <TextView
+        android:id="@+id/tvMessage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/data_not_available"
+        android:layout_centerInParent="true"
+        android:layout_margin="15dp"
+        android:visibility="gone"
+        android:textSize="18sp"
+        android:fontFamily="@font/inter_medium"
+        android:textColor="@color/accent"/>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nested"
+        android:visibility="gone"
+        android:layout_below="@id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <ImageView
+                android:id="@+id/image"
+                android:src="@drawable/img_irrigation"
+                android:scaleType="centerCrop"
+                android:adjustViewBounds="true"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"/>
+
+            <TextView
+                android:id="@+id/date"
+                android:layout_marginTop="15dp"
+                android:layout_below="@id/image"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/irrigation_data"
+                android:textColor="@color/darkGrey"
+                android:fontFamily="@font/inter_medium"/>
+
+            <TableLayout
+                android:id="@+id/tableIrrigation"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/date">
+
+                <!-- Table headers -->
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:text="@string/method"
+                        android:textColor="@color/white"
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                    <TextView
+                        android:text="@string/gross_irrigation"
+                        android:textColor="@color/white"
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                    <TextView
+                        android:text="@string/irrigation_frequency"
+                        android:textColor="@color/white"
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                </TableRow>
+            </TableLayout>
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.facebook.shimmer.ShimmerFrameLayout
+        android:id="@+id/shimmerEffect"
+        android:layout_below="@id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/date1"
+                android:layout_width="80dp"
+                android:layout_height="wrap_content"
+                android:background="@color/grey"/>
+
+            <TableLayout
+                android:id="@+id/tableShimmer"
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_below="@+id/date1">
+
+                <!-- Table headers -->
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@drawable/rect_border"
+                        android:padding="8dp"/>
+                </TableRow>
+
+                <!-- Table headers -->
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+                <View
+                    android:background="@color/darkGrey"
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"/>
+
+                <TableRow
+                    android:background="@color/darkGrey">
+                    <TextView
+                        android:layout_weight="1"
+                        android:background="@color/grey"
+                        android:padding="8dp"/>
+                </TableRow>
+            </TableLayout>
+        </RelativeLayout>
+    </com.facebook.shimmer.ShimmerFrameLayout>
+
+</RelativeLayout>

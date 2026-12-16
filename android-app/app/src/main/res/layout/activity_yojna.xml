@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activities.YojnaActivity">
+
+    <RelativeLayout
+            android:id="@+id/backLayout"
+            android:padding="10dp"
+            android:orientation="horizontal"
+            android:background="@color/backgroundHome"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/accent" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:text=""
+                android:textColor="@color/accent"
+                android:textStyle="bold"
+                android:textSize="20dp"
+                android:layout_marginTop="5dp"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:id="@+id/card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_below="@id/back"
+                android:layout_marginTop="10dp"
+                android:layout_marginBottom="5dp">
+
+                <RelativeLayout
+                    android:id="@+id/searchLayout"
+                    android:layout_weight="1"
+                    android:layout_width="0dp"
+                    android:layout_height="55dp"
+                    android:orientation="horizontal"
+                    android:background="@drawable/green_3dp_border"
+                    android:paddingLeft="13dp">
+
+                    <ImageView
+                        android:id="@+id/searchIcon"
+                        android:layout_centerVertical="true"
+                        android:layout_width="20dp"
+                        android:layout_height="20dp"
+                        android:layout_gravity="center"
+                        android:src="@drawable/ic_search_green"
+                        app:tint="@color/darkGrey" />
+
+                    <TextView
+                        android:id="@+id/searchBar"
+                        android:imeOptions="actionSearch"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@color/transparent"
+                        android:layout_toRightOf="@id/searchIcon"
+                        android:layout_centerVertical="true"
+                        android:textSize="14sp"
+                        android:enabled="false"
+                        android:hint="@string/search"
+                        android:layout_marginLeft="13.6dp"
+                        android:layout_gravity="center"
+                        android:inputType="text"/>
+
+                    <ImageView
+                        android:id="@+id/search_voice_btn"
+                        android:src="@drawable/mic"
+                        android:padding="10dp"
+                        android:visibility="visible"
+                        android:layout_centerVertical="true"
+                        android:layout_alignParentRight="true"
+                        android:layout_marginRight="5dp"
+                        android:layout_width="40dp"
+                        android:layout_height="40dp"
+                        app:tint="@color/darkGrey" />
+                </RelativeLayout>
+
+
+                <ImageView
+                    android:id="@+id/filterByPrice"
+                    android:src="@drawable/ic_sort"
+                    android:background="@drawable/rectangle_search_gray"
+                    android:padding="10dp"
+                    android:visibility="gone"
+                    android:layout_marginRight="8dp"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    app:tint="@color/primary" />
+
+            </LinearLayout>
+
+        </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/layout3"
+        android:theme="@style/Theme.MaterialComponents.Light"
+        android:layout_below="@+id/backLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/searchChip"
+            android:clickable="false"
+            android:padding="2dp"
+            android:visibility="gone"
+            android:text="शोध :"
+            app:closeIcon="@android:drawable/ic_delete"
+            style="@style/Widget.MaterialComponents.Chip.Entry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/hotSearchRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/layout3"
+        android:clipToPadding="false"
+        android:nestedScrollingEnabled="false"
+        android:overScrollMode="never"
+        android:visibility="visible" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/yojnaRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_below="@+id/hotSearchRecyclerView"
+        android:layout_height="match_parent"/>
+
+    <RelativeLayout
+        android:id="@+id/progress_layout"
+        android:layout_centerHorizontal="true"
+        android:visibility="gone"
+        android:layout_centerInParent="true"
+        android:layout_alignParentBottom="true"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/empty"
+            android:layout_width="100dp"
+            android:layout_height="100dp"
+            android:layout_centerHorizontal="true"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_speed="1"
+            app:lottie_rawRes="@raw/loading_anim"/>
+
+    </RelativeLayout>
+
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progressBar"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:lottie_speed="2"
+        android:layout_alignParentBottom="true"
+        app:lottie_rawRes="@raw/loading_anim"
+        app:lottie_autoPlay="true"
+        android:layout_centerHorizontal="true"
+        app:lottie_loop="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"/>
+
+
+
+</RelativeLayout>

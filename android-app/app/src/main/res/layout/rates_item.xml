@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:cardCornerRadius="5dp"
+    app:cardElevation="5dp"
+    android:layout_weight="1"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="10dp"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    android:backgroundTint="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <RelativeLayout
+        android:id="@+id/cropInfo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/cropIcon"
+            android:layout_marginLeft="20dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            android:layout_width="80dp"
+            android:layout_height="80dp"/>
+
+        <RelativeLayout
+            android:layout_toRightOf="@id/cropIcon"
+            android:layout_marginLeft="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <TextView
+                android:id="@+id/commodity"
+                android:text=""
+                android:textColor="@color/accent"
+                android:textSize="16sp"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="5dp"
+                android:layout_marginTop="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/variety"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="5dp"
+                android:layout_marginTop="-5dp"
+                android:layout_below="@id/commodity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <LinearLayout
+                android:id="@+id/tempLayout"
+                android:orientation="horizontal"
+                android:layout_below="@id/variety"
+                android:layout_marginTop="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/district"
+                    android:text=""
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:includeFontPadding="false"
+                    android:layout_marginRight="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:text="--"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/mukta_vaani_bold"
+                    android:includeFontPadding="false"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/market"
+                    android:text=""
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:includeFontPadding="false"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/state"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="-5dp"
+                android:layout_below="@id/tempLayout"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/minPrice"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="10dp"
+                android:layout_below="@id/state"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/maxPrice"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="10dp"
+                android:layout_below="@id/minPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/avgPrice"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="5dp"
+                android:layout_below="@id/maxPrice"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/date"
+                android:text=""
+                android:textColor="@color/accent"
+                android:fontFamily="@font/mukta_vaani"
+                android:includeFontPadding="false"
+                android:layout_alignParentRight="true"
+                android:layout_below="@id/avgPrice"
+                android:layout_marginRight="10dp"
+                android:layout_marginTop="-10dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white"
+    tools:context=".Activities.PashupalanActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:background="@color/backgroundHome"
+        android:elevation="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:text="@string/animal_husbandry"
+                android:textColor="@color/accent"
+                android:textSize="18dp"
+                android:fontFamily="@font/inter_medium"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_below="@id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="175dp"
+                android:layout_gravity="center"
+                android:layout_margin="15dp"
+                app:cardElevation="5dp">
+                <RelativeLayout
+                    android:id="@+id/animalTrade"
+                    android:foreground="@drawable/ripple_effect"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+                    <ImageView
+                        android:id="@+id/animalImage"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:adjustViewBounds="true"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/img_animal_husbandry" />
+                    <TextView
+                        android:visibility="gone"
+                        android:text="@string/buy_and_sell_animals"
+                        android:textSize="25dp"
+                        android:textColor="@color/primaryDark"
+                        android:textStyle="bold"
+                        android:fontFamily="@font/mukta_vaani_bold"
+                        android:gravity="center"
+                        android:drawableRight="@drawable/ic_go"
+                        android:drawableTint="@color/primaryDark"
+                        android:layout_toRightOf="@id/animalImage"
+                        android:layout_marginRight="12.5dp"
+                        android:layout_centerVertical="true"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <RelativeLayout
+                android:id="@+id/sellAnimals"
+                android:layout_margin="15dp"
+                android:elevation="10dp"
+                android:background="@drawable/grey_border"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:layout_toLeftOf="@id/view7"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/sell_animals"
+                    android:textColor="@color/accent"
+                    android:textSize="18dp"/>
+                <TextView
+                    android:id="@+id/view7"
+                    android:text="@string/view"
+                    android:textSize="16dp"
+                    android:textColor="@color/primaryDark"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:background="@drawable/grey_border"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/buyAnimals"
+                android:layout_margin="15dp"
+                android:elevation="10dp"
+                android:background="@drawable/grey_border"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="20dp"
+                    android:fontFamily="@font/inter"
+                    android:layout_toLeftOf="@id/view8"
+                    android:text="@string/buy_animals"
+                    android:textColor="@color/accent"
+                    android:textSize="18dp"/>
+
+                <TextView
+                    android:id="@+id/view8"
+                    android:text="@string/view"
+                    android:textSize="16dp"
+                    android:textColor="@color/primaryDark"
+                    android:paddingTop="10dp"
+                    android:paddingBottom="10dp"
+                    android:paddingLeft="15dp"
+                    android:paddingRight="15dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:background="@drawable/grey_border"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="15dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="15dp">
+                <TextView
+                    android:visibility="gone"
+                    android:id="@+id/txtService1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/ripple_effect"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/animal_husbandry"
+                    android:textSize="17sp"
+                    android:textColor="@color/accent" />
+            </RelativeLayout>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <RelativeLayout
+        android:id="@+id/progress_layout"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:elevation="10dp">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/empty"
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            android:layout_alignParentBottom="true"
+            android:layout_centerHorizontal="true"
+            android:elevation="10dp"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_rawRes="@raw/loading_anim"
+            app:lottie_speed="1" />
+
+    </RelativeLayout>
+
+</RelativeLayout>

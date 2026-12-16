@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/layout"
+    android:padding="10dp"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="5dp"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@color/backgroundHome"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/newsHeadline"
+        android:textColor="@color/accent"
+        android:textSize="13sp"
+        android:maxLines="2"
+        android:layout_toRightOf="@id/cv"
+        android:layout_marginLeft="5dp"
+        android:fontFamily="@font/inter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/description"
+        android:textColor="@color/darkGrey"
+        android:textSize="12sp"
+        android:maxLines="2"
+        android:layout_toRightOf="@id/cv"
+        android:layout_below="@id/newsHeadline"
+        android:layout_marginTop="5dp"
+        android:layout_marginLeft="5dp"
+        android:fontFamily="@font/inter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:id="@+id/time"
+        android:visibility="gone"
+        android:text="12 Sep 2021"
+        android:textColor="@color/grey"
+        android:textSize="12dp"
+        android:maxLines="1"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="10dp"
+        android:layout_toRightOf="@id/cv"
+        android:layout_marginLeft="5dp"
+        android:layout_below="@id/description"
+        android:fontFamily="@font/mukta_vaani_bold"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <TextView
+        android:text="@string/read_more"
+        android:textColor="@color/primaryDark"
+        android:textSize="12dp"
+        android:maxLines="1"
+        android:layout_toRightOf="@id/cv"
+        android:layout_marginLeft="5dp"
+        android:layout_below="@id/description"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/mukta_vaani"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cv"
+        app:cardCornerRadius="3dp"
+        android:layout_width="130dp"
+        android:layout_height="100dp">
+
+        <com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/newsImg"
+            app:riv_border_color="@color/transparent"
+            app:riv_border_width="0dip"
+            app:riv_corner_radius="3dp"
+            app:riv_mutate_background="true"
+            app:riv_oval="false"
+            app:riv_tile_mode="clamp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:adjustViewBounds="true"
+            android:scaleType="centerCrop"
+            android:src="@drawable/ic_asset_47" />
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

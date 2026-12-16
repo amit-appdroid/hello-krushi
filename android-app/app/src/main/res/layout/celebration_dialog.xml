@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:padding="15dp"
+        android:layout_marginBottom="25dp"
+        android:background="@color/primaryDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/congratulation"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_medium"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/animationView"
+        android:visibility="gone"
+        android:layout_width="300dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="5dp"
+        app:lottie_speed="1.5"
+        app:lottie_rawRes="@raw/celebration"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"/>
+
+    <TextView
+        android:text="@string/coupon_applied_successfully"
+        android:fontFamily="@font/inter_medium"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center"
+        android:padding="10dp"
+        android:textStyle="bold"
+        android:textColor="@color/primaryDark"
+        android:textSize="18dp"
+        android:layout_height="wrap_content"/>
+    <TextView
+        android:id="@+id/massage"
+        android:text="@string/coupon_applied_successfully"
+        android:fontFamily="@font/inter_medium"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center"
+        android:layout_marginBottom="10dp"
+        android:padding="10dp"
+        android:textSize="14dp"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/okayBtn"
+        android:layout_below="@+id/massage"
+        android:text="@string/okay"
+        android:fontFamily="@font/inter_medium"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_marginBottom="20dp"
+        android:theme="@style/Theme.ForTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.UpdateProductService">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:background="@color/plainWhite"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/accent" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:text="@string/add_products_services"
+                android:textColor="@color/accent"
+                android:textStyle="bold"
+                android:textSize="18dp"
+                android:fontFamily="@font/inter_medium"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/toolbar"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/fill_out_the_information_below_to_add_your_products_or_services"
+                android:textColor="@color/accent"
+                android:textSize="16dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/select_the_type_of_product_or_service_below"
+                android:textColor="@color/accent" />
+
+            <Spinner
+                android:id="@+id/category"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:entries="@array/categoryList"
+                android:spinnerMode="dropdown" />
+
+            <TextView
+                android:id="@+id/shopTXT"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/select_shop"
+                android:textColor="@color/accent" />
+
+            <Spinner
+                android:id="@+id/shopsList"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:entries="@array/categoryList"
+                android:padding="10dp"
+                android:spinnerMode="dropdown" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/product_or_service_name"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/edTitle"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/product_or_service_name"
+                android:includeFontPadding="false"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/more_info"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/edDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:enabled="true"
+                android:focusable="true"
+                android:fontFamily="@font/inter"
+                android:foregroundGravity="top"
+                android:hint="@string/write_more_information_about_the_product_service"
+                android:includeFontPadding="false"
+                android:inputType="textMultiLine"
+                android:isScrollContainer="true"
+                android:overScrollMode="always"
+                android:padding="10dp"
+                android:scrollbarStyle="insideInset"
+                android:scrollbars="vertical"
+                android:scrollHorizontally="false"
+                android:selectAllOnFocus="true"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="18sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter"
+                    android:includeFontPadding="false"
+                    android:lineSpacingMultiplier="0.8"
+                    android:text="@string/quantity_available"
+                    android:textColor="@color/accent" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter"
+                    android:includeFontPadding="false"
+                    android:lineSpacingMultiplier="0.8"
+                    android:text="@string/unit"
+                    android:textColor="@color/accent" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <EditText
+                    android:id="@+id/edQuantity"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/grey_border"
+                    android:fontFamily="@font/inter"
+                    android:hint="@string/how_much_is_available"
+                    android:includeFontPadding="false"
+                    android:inputType="phone"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:textColor="@color/accent"
+                    android:textColorHint="@color/darkGrey"
+                    android:textSize="18sp" />
+
+                <Spinner
+                    android:id="@+id/unit"
+                    android:layout_width="0dp"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/border"
+                    android:entries="@array/unit"
+                    android:padding="10dp"
+                    android:spinnerMode="dropdown" />
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/per_unit_rate"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/edMRP"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/per_unit_rate"
+                android:imeOptions="actionNext"
+                android:includeFontPadding="false"
+                android:inputType="phone"
+                android:padding="10dp"
+                android:singleLine="true"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/discounted_rate"
+                android:textColor="@color/darkGrey" />
+
+            <EditText
+                android:id="@+id/edDiscountedMRP"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/how_much_rupees_will_you_pay_by_giving_discounted_rate"
+                android:includeFontPadding="false"
+                android:inputType="phone"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="18sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/discount_in_percentage"
+                android:textColor="@color/darkGrey" />
+
+            <EditText
+                android:id="@+id/edDiscountPer"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/border"
+                android:enabled="false"
+                android:fontFamily="@font/inter"
+                android:hint="@string/discount_in_percentage"
+                android:includeFontPadding="false"
+                android:inputType="phone"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="18sp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="15dp"
+                app:cardCornerRadius="10dp"
+                app:cardElevation="5dp">
+
+                <RelativeLayout
+                    android:id="@+id/uploadPhoto"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <ImageView
+                        android:id="@+id/imgProduct"
+                        android:layout_width="match_parent"
+                        android:layout_height="300dp"
+                        android:paddingTop="15dp"
+                        android:paddingBottom="50dp"
+                        android:adjustViewBounds="true"
+                        android:background="@color/darkGrey"
+                        android:scaleType="fitCenter"
+                        android:src="@drawable/ic_photo_library"
+                        app:tint="@color/white" />
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentBottom="true"
+                        android:fontFamily="@font/inter_semibold"
+                        android:gravity="center"
+                        android:includeFontPadding="false"
+                        android:padding="5dp"
+                        android:layout_margin="15dp"
+                        android:text="Upload from Gallery"
+                        android:textColor="@color/plainWhite"
+                        android:textSize="17sp" />
+                </RelativeLayout>
+            </androidx.cardview.widget.CardView>
+
+            <Button
+                android:id="@+id/upload"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="20dp"
+                android:background="@drawable/primary_3dp_bg"
+                android:textAllCaps="false"
+                android:elevation="10dp"
+                android:fontFamily="@font/inter_semibold"
+                android:text="@string/submit"
+                android:textColor="@color/plainWhite"
+                android:textSize="18sp" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</RelativeLayout>

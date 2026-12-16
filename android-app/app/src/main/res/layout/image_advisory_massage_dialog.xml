@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:padding="15dp"
+        android:layout_marginBottom="25dp"
+        android:background="@color/primaryDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/successful"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_medium"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/txt"
+        android:text="@string/your_query_has_been_submitted_successfully_our_advisory_team_will_study_it_and_will_get_back_to_you_as_soon_as_possible"
+        android:fontFamily="@font/inter_medium"
+        android:layout_width="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="15dp"
+        android:padding="10dp"
+        android:textSize="16dp"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/okButton"
+        android:layout_below="@+id/massage"
+        android:text="@string/okay"
+        android:fontFamily="@font/inter_medium"
+        android:layout_margin="20dp"
+        android:theme="@style/Theme.ForTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
+    <!--
+    <?xml version="1.0" encoding="utf-8"?>
+    <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <TextView
+            android:id="@+id/txt"
+            android:text="Thank you"
+            android:textSize="18dp"
+            android:layout_centerHorizontal="true"
+            android:padding="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:id="@+id/okButton"
+            android:layout_centerHorizontal="true"
+            android:text="OK"
+            android:layout_below="@+id/txt"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </RelativeLayout>-->

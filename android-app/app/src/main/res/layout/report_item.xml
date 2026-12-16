@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@+id/relativeLayout"
+    android:paddingTop="5dp"
+    android:paddingLeft="10dp"
+    android:paddingRight="10dp"
+    android:paddingBottom="5dp"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="@drawable/ripple_effect"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <TextView
+        android:id="@+id/headLine"
+        android:textColor="@color/black"
+        android:textSize="16sp"
+        android:maxLines="3"
+        android:layout_marginRight="5dp"
+        android:lineSpacingMultiplier="0.8"
+        android:includeFontPadding="false"
+        android:fontFamily="@font/mukta_vaani_bold"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+    <Button
+        android:id="@+id/download"
+        android:text="Download"
+        android:layout_below="@+id/headLine"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/view"
+        android:text="View"
+        android:layout_below="@+id/download"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_below="@+id/headLine"
+        android:layout_marginTop="10dp"
+        android:background="@color/grey" />
+</RelativeLayout>

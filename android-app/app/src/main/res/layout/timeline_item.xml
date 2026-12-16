@@ -1,0 +1,520 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginLeft="10dp"
+    android:layout_marginRight="10dp"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="5dp"
+    android:background="@drawable/grey_border"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:paddingBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@+id/profileLayout1"
+            android:layout_marginBottom="4dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/more"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/ripple_effect"
+                android:padding="2.5dp"
+                android:src="@drawable/icon_more"
+                app:tint="@color/black" />
+
+            <de.hdodenhof.circleimageview.CircleImageView
+                android:id="@+id/imgProfilePic"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="5dp"
+                android:src="@drawable/profile_1" />
+
+            <LinearLayout
+                android:id="@+id/profileNameLay"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="5dp"
+                android:layout_toRightOf="@+id/imgProfilePic"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/name"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/ripple_effect"
+                    android:fontFamily="@font/mukta_vaani_bold"
+                    android:text="User Name"
+                    android:textColor="@color/accent"
+                    android:textSize="16dp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/time"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:layout_marginTop="-5dp"
+                    android:text=""
+                    android:textColor="@color/accent"
+                    android:textSize="12dp" />
+
+            </LinearLayout>
+        </RelativeLayout>
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:id="@+id/textPostLay"
+                    android:visibility="gone"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:paddingTop="10dp"
+                    android:elevation="5dp"
+                    android:layout_margin="10dp"
+                    android:background="@drawable/grey_border"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                    <TextView
+                        android:id="@+id/text_post"
+                        android:padding="3dp"
+                        android:ellipsize="end"
+                        android:maxLines="15"
+                        android:text="Text Area for Post.. You'll be able to write post here.."
+                        android:textStyle="bold"
+                        android:textSize="17sp"
+                        android:layout_marginBottom="10dp"
+                        android:fontFamily="@font/mukta_vaani"
+                        android:includeFontPadding="false"
+                        android:lineSpacingMultiplier="0.8"
+                        android:textColor="@color/accent"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/moreTextPost"
+                        android:visibility="gone"
+                        android:layout_marginTop="-20dp"
+                        android:text="...अधिक वाचा"
+                        android:textSize="12dp"
+                        android:textColor="@color/darkGrey"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:padding="10dp"
+                        android:layout_below="@id/text_post"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </RelativeLayout>
+
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/post_img"
+                    android:layout_width="match_parent"
+                    android:layout_height="350dp"
+                    app:riv_corner_radius="5dp"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:adjustViewBounds="true"
+                    android:scaleType="centerCrop"
+                    android:src="@drawable/ic_asset_47"
+                    app:riv_border_color="@color/transparent"
+                    app:riv_border_width="0dp" />
+
+            </RelativeLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="-5dp"
+                android:layout_marginLeft="5dp"
+                android:layout_marginRight="5dp"
+                android:orientation="horizontal"
+                android:padding="5dp">
+
+                <RelativeLayout
+                    android:id="@+id/likeLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:gravity="center">
+
+                    <ImageView
+                        android:id="@+id/like"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:background="@drawable/ripple_effect"
+                        android:padding="2.5dp"
+                        android:src="@drawable/icon_like" />
+
+                    <TextView
+                        android:id="@+id/likesCount"
+                        android:layout_width="wrap_content"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="5dp"
+                        android:layout_toRightOf="@id/like"
+                        android:gravity="center"
+                        android:text="0"
+                        android:textColor="@color/black"
+                        android:textSize="15dp"
+                        android:textStyle="bold" />
+                </RelativeLayout>
+
+                <ImageView
+                    android:id="@+id/comment"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_toRightOf="@id/likesCount"
+                    android:background="@drawable/ripple_effect"
+                    android:padding="2.5dp"
+                    android:src="@drawable/ic_comment" />
+
+                <ImageView
+                    android:id="@+id/share"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_toRightOf="@id/comment"
+                    android:background="@drawable/ripple_effect"
+                    android:padding="2.5dp"
+                    android:src="@drawable/ic_sharepost" />
+
+            </LinearLayout>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView
+                    android:id="@+id/user_name"
+                    android:visibility="gone"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="User Name"
+                    android:textStyle="bold"
+                    android:textColor="@color/accent"
+                    android:layout_marginLeft="10dp"/>
+
+                <TextView
+                    android:id="@+id/caption"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginRight="15dp"
+                    android:layout_toRightOf="@id/user_name"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:includeFontPadding="false"
+                    android:lineSpacingMultiplier="0.8"
+                    android:maxLines="2"
+                    android:textColor="@color/accent"
+                    android:textSize="15dp" />
+
+                <TextView
+                    android:id="@+id/moreCaption"
+                    android:text="@string/read_more"
+                    android:textSize="12dp"
+                    android:textColor="@color/accent"
+                    android:textStyle="bold"
+                    android:visibility="gone"
+                    android:maxLines="2"
+                    android:layout_marginLeft="10dp"
+                    android:layout_below="@id/caption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/viewComments"
+                    android:text="@string/read_comments"
+                    android:textColor="@color/accent"
+                    android:textSize="12dp"
+                    android:textStyle="bold"
+                    android:maxLines="2"
+                    android:visibility="gone"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_below="@id/moreCaption"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+            </RelativeLayout>
+
+        </LinearLayout>
+        <View
+            android:visibility="gone"
+            android:layout_marginTop="5dp"
+            android:background="@color/grey"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"/>
+    </LinearLayout>
+
+        <!--<LinearLayout
+            android:orientation="vertical"
+            android:paddingBottom="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:id="@+id/profileLayout1"
+                android:layout_marginBottom="4dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/more"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="10dp"
+                    android:background="@drawable/ripple_effect"
+                    android:padding="2.5dp"
+                    android:src="@drawable/icon_more"
+                    app:tint="@color/black" />
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/imgProfilePic"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="5dp"
+                    android:src="@drawable/profile_1" />
+
+                <LinearLayout
+                    android:id="@+id/profileNameLay"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_toRightOf="@+id/imgProfilePic"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/ripple_effect"
+                        android:fontFamily="@font/mukta_vaani_bold"
+                        android:text="User Name"
+                        android:textColor="@color/accent"
+                        android:textSize="16dp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:id="@+id/time"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/mukta_vaani"
+                        android:layout_marginTop="-5dp"
+                        android:text=""
+                        android:textColor="@color/accent"
+                        android:textSize="12dp" />
+
+                </LinearLayout>
+            </RelativeLayout>
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <RelativeLayout
+                            android:id="@+id/textPostLay"
+                            android:visibility="gone"
+                            android:paddingLeft="10dp"
+                            android:paddingRight="10dp"
+                            android:paddingTop="10dp"
+                            android:elevation="5dp"
+                            android:layout_margin="10dp"
+                            android:background="@drawable/grey_border"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                            <TextView
+                                android:id="@+id/text_post"
+                                android:padding="3dp"
+                                android:ellipsize="end"
+                                android:maxLines="15"
+                                android:text="Text Area for Post.. You'll be able to write post here.."
+                                android:textStyle="bold"
+                                android:textSize="17sp"
+                                android:layout_marginBottom="10dp"
+                                android:fontFamily="@font/mukta_vaani"
+                                android:includeFontPadding="false"
+                                android:lineSpacingMultiplier="0.8"
+                                android:textColor="@color/accent"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"/>
+
+                            <TextView
+                                android:id="@+id/moreTextPost"
+                                android:visibility="gone"
+                                android:layout_marginTop="-20dp"
+                                android:text="...अधिक वाचा"
+                                android:textSize="12dp"
+                                android:textColor="@color/darkGrey"
+                                android:textStyle="bold"
+                                android:maxLines="2"
+                                android:padding="10dp"
+                                android:layout_below="@id/text_post"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"/>
+                        </RelativeLayout>
+
+                        <com.makeramen.roundedimageview.RoundedImageView
+                            android:id="@+id/post_img"
+                            android:layout_width="match_parent"
+                            android:layout_height="350dp"
+                            app:riv_corner_radius="5dp"
+                            android:layout_marginStart="10dp"
+                            android:layout_marginTop="10dp"
+                            android:layout_marginEnd="10dp"
+                            android:layout_marginBottom="10dp"
+                            android:adjustViewBounds="true"
+                            android:scaleType="centerCrop"
+                            android:src="@drawable/ic_asset_47"
+                            app:riv_border_color="@color/transparent"
+                            app:riv_border_width="0dp" />
+
+                    </RelativeLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginRight="5dp"
+                    android:orientation="horizontal"
+                    android:padding="5dp">
+
+                    <RelativeLayout
+                        android:id="@+id/likeLayout"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:gravity="center">
+
+                        <ImageView
+                            android:id="@+id/like"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:background="@drawable/ripple_effect"
+                            android:padding="2.5dp"
+                            android:src="@drawable/icon_like" />
+
+                        <TextView
+                            android:id="@+id/likesCount"
+                            android:layout_width="wrap_content"
+                            android:layout_height="30dp"
+                            android:layout_marginLeft="5dp"
+                            android:layout_toRightOf="@id/like"
+                            android:gravity="center"
+                            android:text="0"
+                            android:textColor="@color/black"
+                            android:textSize="15dp"
+                            android:textStyle="bold" />
+                    </RelativeLayout>
+
+                    <ImageView
+                        android:id="@+id/comment"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_toRightOf="@id/likesCount"
+                        android:background="@drawable/ripple_effect"
+                        android:padding="2.5dp"
+                        android:src="@drawable/icon_comment" />
+
+                    <ImageView
+                        android:id="@+id/share"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_toRightOf="@id/comment"
+                        android:background="@drawable/ripple_effect"
+                        android:padding="2.5dp"
+                        android:src="@drawable/ic_share" />
+
+                </LinearLayout>
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <TextView
+                        android:id="@+id/user_name"
+                        android:visibility="gone"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="sans-serif-medium"
+                        android:text="User Name"
+                        android:textStyle="bold"
+                        android:textColor="@color/accent"
+                        android:layout_marginLeft="10dp"/>
+
+                    <TextView
+                        android:id="@+id/caption"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="15dp"
+                        android:layout_marginRight="15dp"
+                        android:layout_toRightOf="@id/user_name"
+                        android:fontFamily="@font/mukta_vaani"
+                        android:includeFontPadding="false"
+                        android:lineSpacingMultiplier="0.8"
+                        android:maxLines="2"
+                        android:textColor="@color/accent"
+                        android:textSize="15dp" />
+
+                    <TextView
+                        android:id="@+id/moreCaption"
+                        android:text="@string/read_more"
+                        android:textSize="12dp"
+                        android:textColor="@color/accent"
+                        android:textStyle="bold"
+                        android:visibility="gone"
+                        android:maxLines="2"
+                        android:layout_marginLeft="10dp"
+                        android:layout_below="@id/caption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <TextView
+                        android:id="@+id/viewComments"
+                        android:text="@string/read_comments"
+                        android:textColor="@color/accent"
+                        android:textSize="12dp"
+                        android:textStyle="bold"
+                        android:maxLines="2"
+                        android:visibility="gone"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_below="@id/moreCaption"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                </RelativeLayout>
+
+            </LinearLayout>
+        </LinearLayout>-->
+
+</RelativeLayout>

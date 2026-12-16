@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    app:cardElevation="10dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:id="@+id/animationView"
+            android:layout_width="300dp"
+            android:layout_height="200dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginTop="5dp"
+            app:lottie_rawRes="@raw/update"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:layout_below="@id/animationView"
+            android:fontFamily="@font/inter_medium"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="@string/out_of_date_txt"
+            android:textColor="@color/primaryDark"
+            android:textSize="18sp" />
+
+            <Button
+                android:id="@+id/updateAppButton"
+                android:text="@string/update"
+                android:textColor="@color/white"
+                android:layout_margin="20dp"
+                android:fontFamily="@font/inter_medium"
+                android:theme="@style/Theme.ForTextView"
+                android:background="@drawable/login_btn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

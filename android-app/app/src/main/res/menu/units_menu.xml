@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/hectare"
+        android:icon="@drawable/default_map"
+        android:title="हेक्टर"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/acre"
+        android:icon="@drawable/satellite"
+        android:title="एकर"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/squareMeter"
+        android:icon="@drawable/layers"
+        android:title="चौरस मीटर"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/squareKilometer"
+        android:icon="@drawable/space"
+        android:title="चौरस किलोमीटर"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/squareFeet"
+        android:icon="@drawable/space"
+        android:title="चौरस फूट"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/squareYard"
+        android:icon="@drawable/space"
+        android:title="चौरस यार्ड"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/squareMile"
+        android:icon="@drawable/space"
+        android:title="चौरस मैल"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/guntha"
+        android:icon="@drawable/space"
+        android:title="गुंठा"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/bigha"
+        android:icon="@drawable/space"
+        android:title="बिघा"
+        android:iconTint="@color/primaryDark"/>
+
+</menu>

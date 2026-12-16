@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/image"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:layout_width="match_parent"
+                android:layout_height="200dp" />
+
+            <TextView
+                android:id="@+id/tvDiseaseName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="15dp"
+                android:textSize="18sp"
+                android:textColor="@color/primaryDark"
+                android:text="Bacterial Speck" />
+
+            <TextView
+                android:text="@string/date"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvDiseaseDate"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="09-May-2024 to 13-May-2024" />
+
+            <TextView
+                android:text="@string/crop_name"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvCropNameDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Crop Name: Tomato" />
+
+            <TextView
+                android:text="@string/symptoms"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvSymptomsDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Symptoms: Masses appear golden brown. Larva- pale greenish with dark markings Gregarious in the early stages" />
+
+            <TextView
+                android:text="@string/affected_part"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvAffectedPartDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Affected Part: Leaves, Stem, Fruit" />
+
+            <TextView
+                android:text="@string/mode_of_spread"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvModeOfSpreadDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Mode of Spread: Infected planting materials" />
+
+            <TextView
+                android:text="@string/stage_of_infection"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvStageOfInfectionDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Stage of Infection: Vegetative stage/Flowering stage" />
+
+            <TextView
+                android:text="@string/pathogen"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvPathogenDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Pathogen: Spodoptera litur" />
+
+            <TextView
+                android:text="@string/solution"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvSolutionDisease"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Solution: Spray chloripyriphos 20 EC 2lit/ha. Spray SI NPV at1.5 X 1012 POBs / ha + 2.5 Kg crude sugar + 0.1 % teepol" />
+
+            <View
+                android:layout_marginTop="15dp"
+                android:background="@color/grey"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>
+
+    <!--
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:app="http://schemas.android.com/apk/res-auto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp" />
+
+        <TextView
+            android:id="@+id/tvDiseaseName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:text="Bacterial Speck" />
+
+        <TextView
+            android:id="@+id/tvDiseaseDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Date: 09-May-2024 to 13-May-2024" />
+
+        <TextView
+            android:id="@+id/tvCropNameDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Crop Name: Tomato" />
+
+        <TextView
+            android:id="@+id/tvSymptomsDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Symptoms: Small spots that appear on the leaves of the tomato plant. These spots will be brown in the center surrounded by a yellow ring." />
+
+        <TextView
+            android:id="@+id/tvAffectedPartDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Affected Part: Leaves, stem, fruit" />
+
+        <TextView
+            android:id="@+id/tvModeOfSpreadDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Mode of Spread: The bacterium is spread in fields by wind-driven rain, workers, farm machinery, and aerosols." />
+
+        <TextView
+            android:id="@+id/tvStageOfInfectionDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Stage of Infection: At any stage of the growth." />
+
+        <TextView
+            android:id="@+id/tvPathogenDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Pathogen: Pseudomonas syringae pv" />
+
+        <TextView
+            android:id="@+id/tvSolutionDisease"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:text="Solution: Mancozeb and copper spray" />
+
+    </LinearLayout>
+    -->

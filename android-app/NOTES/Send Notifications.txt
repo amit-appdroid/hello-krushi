@@ -1,0 +1,50 @@
+
+1) शेत जोडणे
+Android Notification Channel : add_farm
+
+2) बातमी वर पाठवण्यासाठी 
+Android Notification Channel  : news
+Custom data 
+newslink : 18521 (news id)
+
+3) To send on Weather 
+Android Notification Channel : weather
+
+4) सरकारी योजना लिस्ट वर पाठवंणे 
+Android Notification Channel : sarkari_yojna
+
+5) सातबार काढण्यासाठी पाठवणे 
+Android Notification Channel : sent_to_saat_bara
+
+6) शेतकरी दुकान Market place वर पाठवावे (Home Screen) 
+Android Notification Channel : ecom_home_screen
+
+7) शेतकरी दुकान Market place एखाद्या कॅटेगरी वर पाठवण्यासाठी
+Android Notification Channel : ecom
+Custom data 
+category : शेतमाल (category name)
+
+8) shocial मीडिया वर पाठवण्यासाठी
+Android Notification Channel : social_media
+
+9) स्पेसिफीक पिकाचा बाजार भाव वर पाठवण्यासाठी
+Android Notification Channel : market_price
+Custom data : 
+
+flag :  (shetmaalNihayBajar,
+	bajarSamitiNihay,
+	shetmalJilhaNihay,
+	JilhaShetmalNihay,
+	shetmaalNihayThetKharedi,
+	ThetKharediThetBajarNihay) (कोणतेही एक)
+
+pikeName : अंजीर(पिकाचे नाव)
+value : 10027 (पिक क्रमांक)
+
+10) Sell Product on E Com
+ Android Notification Channel : sell_products_on_ecom
+
+
+
+
+

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".VideoLibrary.DetailVideo">
+
+    <RelativeLayout
+        android:id="@+id/toolbar"
+        android:background="@color/plainWhite"
+        android:elevation="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="?actionBarSize">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/courseName"
+                android:text="@string/detail_video"
+                android:textColor="@color/primaryDark"
+                android:textSize="17dp"
+                android:fontFamily="@font/inter_medium"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </RelativeLayout>
+    </RelativeLayout>
+
+    <com.pierfrancescosoffritti.androidyoutubeplayer.core.player.views.YouTubePlayerView
+        android:id="@+id/youtube_player_view"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@+id/toolbar"
+        app:autoPlay="true"
+        app:enableAutomaticInitialization="true"
+        app:videoId="" />
+
+    <ImageView
+        android:id="@+id/fullScreenBTNOut"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:padding="5dp"
+        android:layout_below="@+id/youtube_player_view"
+        android:layout_alignParentRight="true"
+        android:layout_marginLeft="10dp"
+        android:layout_marginTop="2.5dp"
+        android:layout_marginRight="10dp"
+        android:adjustViewBounds="true"
+        android:background="@drawable/ripple_effect"
+        android:src="@drawable/ic_exit_fullscreen"
+        app:tint="@color/black" />
+
+    <ImageView
+        android:id="@+id/pip_modeOut"
+        android:layout_width="25dp"
+        android:layout_below="@+id/youtube_player_view"
+        android:layout_height="25dp"
+        android:layout_marginTop="5dp"
+        android:padding="3dp"
+        android:layout_toLeftOf="@id/fullScreenBTNOut"
+        android:adjustViewBounds="true"
+        android:background="@drawable/ripple_effect"
+        android:src="@drawable/ic_pip"
+        app:tint="@color/black" />
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/pip_modeOut">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/courseTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="15dp"
+                android:text="Video Title"
+                android:textColor="@color/accent"
+                android:textSize="18sp"
+                android:fontFamily="@font/inter_medium"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="15dp"
+                android:padding="5dp"
+                android:text="Video Info -"
+                android:textColor="@color/darkGrey"
+                android:fontFamily="@font/inter_medium"/>
+
+            <at.blogc.android.views.ExpandableTextView
+                android:id="@+id/courseDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginRight="15dp"
+                android:ellipsize="end"
+                android:justificationMode="inter_word"
+                android:fontFamily="@font/inter"
+                android:maxLines="5"
+                android:textColor="@color/grey"
+                app:animation_duration="750" />
+
+            <TextView
+                android:id="@+id/readMore"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="right"
+                android:layout_marginRight="15dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/read_more"
+                android:textColor="@color/accent"
+                android:textSize="12sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="15dp"
+                android:layout_marginTop="15dp"
+                android:layout_marginRight="15dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/more_videos"
+                android:textColor="@color/accent" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/chaptersRecyclerView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:nestedScrollingEnabled="false" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:elevation="10dp"
+                android:layout_marginTop="-50dp"
+                android:layout_height="wrap_content">
+                <com.airbnb.lottie.LottieAnimationView
+                    android:id="@+id/loadingAnim"
+                    android:layout_width="45dp"
+                    android:layout_height="45dp"
+                    android:elevation="10dp"
+                    android:visibility="gone"
+                    android:layout_centerHorizontal="true"
+                    android:layout_alignParentBottom="true"
+                    app:lottie_autoPlay="true"
+                    app:lottie_loop="true"
+                    app:lottie_rawRes="@raw/loading_anim" />
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+
+</RelativeLayout>

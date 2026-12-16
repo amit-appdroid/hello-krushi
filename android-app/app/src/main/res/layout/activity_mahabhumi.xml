@@ -1,0 +1,368 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".mahabhumi.MahabhumiActivity">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize"
+            android:background="@color/backgroundHome"
+            android:elevation="10dp">
+
+                <RelativeLayout
+                    android:id="@+id/backLayout"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:background="@drawable/ripple_effect"
+                    android:orientation="horizontal">
+
+                        <ImageView
+                            android:id="@+id/back"
+                            android:layout_width="30dp"
+                            android:layout_height="30dp"
+                            android:layout_centerVertical="true"
+                            android:layout_marginRight="10dp"
+                            android:background="@drawable/ripple_effect"
+                            android:src="@drawable/ic_back"
+                            app:tint="@color/grey" />
+
+                        <TextView
+                            android:id="@+id/toolbarTitle"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerVertical="true"
+                            android:layout_marginRight="10dp"
+                            android:layout_toRightOf="@id/back"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/mahabhumilekh"
+                            android:textColor="@color/accent"
+                            android:textSize="18dp" />
+                </RelativeLayout>
+        </androidx.appcompat.widget.Toolbar>
+
+        <LinearLayout
+            android:id="@+id/type"
+            android:orientation="horizontal"
+            android:layout_below="@id/toolbar"
+            android:layout_marginLeft="10dp"
+            android:visibility="gone"
+            android:layout_marginRight="10dp"
+            android:padding="5dp"
+            android:background="@drawable/broad_border"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+                <RadioGroup
+                    android:id="@+id/radioGroup"
+                    android:orientation="horizontal"
+                    android:gravity="center"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+                        <RadioButton
+                            android:id="@+id/radio8A"
+                            android:text="8A"
+                            android:textSize="20dp"
+                            android:textStyle="bold"
+                            android:textColor="@color/primaryDark"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+
+                        <RadioButton
+                            android:id="@+id/radio712"
+                            android:text="7/12"
+                            android:textSize="20dp"
+                            android:textStyle="bold"
+                            android:layout_marginLeft="35dp"
+                            android:textColor="@color/primaryDark"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"/>
+                </RadioGroup>
+        </LinearLayout>
+
+        <androidx.core.widget.NestedScrollView
+            android:id="@+id/scrollView"
+            android:layout_below="@id/type"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="15dp">
+
+                        <WebView
+                            android:id="@+id/mahabhumiWebView"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:visibility="gone" />
+
+                        <TextView
+                            android:id="@+id/txtDistrict"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/choose_district"
+                            android:textColor="@color/accent"
+                            android:textSize="16sp" />
+
+                        <Spinner
+                            android:id="@+id/districtSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/grey_border"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textColorHint="@color/primary"
+                            android:textSize="20sp" />
+
+                        <TextView
+                            android:id="@+id/txtTaluka"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/choose_taluka"
+                            android:textColor="@color/accent"
+                            android:textSize="16sp"/>
+
+                        <Spinner
+                            android:id="@+id/talukaSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/grey_border"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textColorHint="@color/primary"
+                            android:textSize="20sp"  />
+
+                        <TextView
+                            android:id="@+id/txtVillage"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="10dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/choose_village"
+                            android:textColor="@color/accent"
+                            android:textSize="16sp"/>
+
+                        <Spinner
+                            android:id="@+id/villageSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="5dp"
+                            android:layout_marginBottom="10dp"
+                            android:background="@drawable/grey_border"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textColorHint="@color/primary"
+                            android:textSize="20sp"  />
+
+                        <LinearLayout
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:padding="10dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/broad_border"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content">
+                        <TextView
+                            android:id="@+id/txt"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="15dp"
+                            android:drawableRight="@drawable/ic_right_arrow"
+                            android:drawableTint="@color/primaryDark"
+                            android:fontFamily="@font/inter"
+                            android:text="@string/select_option"
+                            android:textColor="@color/primaryDark"
+                            android:textSize="18dp"/>
+
+                        <RadioGroup
+                            android:id="@+id/searchTypeGroup"
+                            android:layout_marginLeft="10dp"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_below="@+id/villageSpinner"
+                            android:orientation="vertical">
+
+                                <RadioButton
+                                    android:id="@+id/searchBySurveyNumber"
+                                    android:textColor="@color/accent"
+                                    android:buttonTint="@color/primaryDark"
+                                    android:fontFamily="@font/inter"
+                                    android:textSize="18dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="सर्वे नंबर / गट नंबर द्वारे शोधा" />
+
+                                <RadioButton
+                                    android:id="@+id/searchByFirstName"
+                                    android:textColor="@color/accent"
+                                    android:buttonTint="@color/primaryDark"
+                                    android:fontFamily="@font/inter"
+                                    android:textSize="18dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="पहिल्या नावाने शोधा" />
+
+                                <RadioButton
+                                    android:id="@+id/searchByMiddleName"
+                                    android:textColor="@color/accent"
+                                    android:buttonTint="@color/primaryDark"
+                                    android:fontFamily="@font/inter"
+                                    android:textSize="18dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="मधल्या नावाने शोधा" />
+
+                                <RadioButton
+                                    android:id="@+id/searchByLastName"
+                                    android:textColor="@color/accent"
+                                    android:buttonTint="@color/primaryDark"
+                                    android:fontFamily="@font/inter"
+                                    android:textSize="18dp"
+                                    android:layout_width="wrap_content"
+                                    android:layout_height="wrap_content"
+                                    android:text="आडनावाने शोधा" />
+                        </RadioGroup>
+
+                        <EditText
+                            android:id="@+id/searchInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="18sp"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:textColor="@color/accent"
+                            android:padding="10dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/grey_border"
+                            android:textColorHint="@color/darkGrey"
+                            android:hint="@string/type_here" />
+
+                        <Button
+                            android:id="@+id/searchButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginEnd="15dp"
+                            android:layout_marginBottom="10dp"
+                            android:textSize="20sp"
+                            android:theme="@style/Theme.ForTextView"
+                            android:background="@drawable/login_btn"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="शोधा" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/choose_type"
+                            android:textColor="@color/accent"
+                            android:textSize="16sp"/>
+
+                        <Spinner
+                            android:id="@+id/surveyResultSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="50dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/grey_border"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textColorHint="@color/primary"
+                            android:textSize="20sp"   />
+
+                        <ImageView
+                            android:id="@+id/captchaImageView"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_below="@+id/surveyResultSpinner"
+                            android:layout_marginTop="16dp"
+                            android:contentDescription="Captcha" />
+
+                        <EditText
+                            android:id="@+id/captchaInput"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:textSize="18sp"
+                            android:focusable="true"
+                            android:focusableInTouchMode="true"
+                            android:textColor="@color/accent"
+                            android:padding="10dp"
+                            android:layout_marginTop="10dp"
+                            android:background="@drawable/grey_border"
+                            android:textColorHint="@color/darkGrey"
+                            android:hint="@string/enter_captcha"
+                            android:inputType="text"
+                            android:maxLength="6" />
+
+                        <Button
+                            android:id="@+id/captchaSubmitButton"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="20dp"
+                            android:layout_marginEnd="15dp"
+                            android:layout_gravity="center"
+                            android:textSize="20sp"
+                            android:theme="@style/Theme.ForTextView"
+                            android:background="@drawable/login_btn"
+                            android:fontFamily="@font/inter_medium"
+                            android:text="@string/_7_12_utara" />
+
+
+                        <ImageView
+                            android:id="@+id/mainImage"
+                            android:layout_width="match_parent"
+                            android:layout_height="100dp"
+                            android:layout_below="@+id/surveyResultSpinner"
+                            android:layout_marginTop="16dp"
+                            android:contentDescription="Captcha" />
+
+
+                </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+        <RelativeLayout
+            android:id="@+id/imageZoomLayout"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="#000000"
+            android:visibility="gone">
+
+                <com.github.chrisbanes.photoview.PhotoView
+                    android:id="@+id/zoomImageView"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_above="@+id/zoomControls"
+                    android:scaleType="fitCenter" />
+
+                <LinearLayout
+                    android:id="@+id/zoomControls"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentBottom="true"
+                    android:background="#66000000"
+                    android:gravity="center"
+                    android:orientation="horizontal"
+                    android:padding="10dp">
+
+                        <Button
+                            android:id="@+id/btnPrintZoomImage"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="⬇️ Download" />
+
+                </LinearLayout>
+
+        </RelativeLayout>
+
+
+</RelativeLayout>

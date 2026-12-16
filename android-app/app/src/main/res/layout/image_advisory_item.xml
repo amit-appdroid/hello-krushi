@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:card_view="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <!--<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/image"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:scaleType="centerCrop" />
+
+        <TextView
+            android:id="@+id/tvCropName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Crop Name"
+            android:textAppearance="@style/TextAppearance.AppCompat.Large" />
+
+        <TextView
+            android:id="@+id/tvDiseaseName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disease Name"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/tvDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/diseaseSolution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disease Solution"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/tvNutrientDeficiency"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutrient Deficiency"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/tvNutrientManagement"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Nutrient Management"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/tvPestName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pest Name"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+        <TextView
+            android:id="@+id/tvPestSolution"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pest Solution"
+            android:textAppearance="@style/TextAppearance.AppCompat.Medium" />
+
+    </LinearLayout>-->
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <ImageView
+                android:id="@+id/image"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:layout_width="match_parent"
+                android:layout_height="200dp" />
+
+            <TextView
+                android:id="@+id/tvCropName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="15dp"
+                android:textSize="18sp"
+                android:textColor="@color/primaryDark"
+                android:text="Leaf eating caterpillar" />
+
+            <TextView
+                android:text="@string/disease_name"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvDiseaseName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="09-May-2024 to 13-May-2024" />
+
+            <TextView
+                android:text="@string/description"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Crop Name: Tomato" />
+
+            <TextView
+                android:text="@string/disease_solution"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/diseaseSolution"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Symptoms: Masses appear golden brown. Larva- pale greenish with dark markings Gregarious in the early stages" />
+
+            <TextView
+                android:text="@string/nutrient_deficiency"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvNutrientDeficiency"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Affected Part: Leaves, Stem, Fruit" />
+
+            <TextView
+                android:text="@string/nutrient_management"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvNutrientManagement"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Mode of Spread: Infected planting materials" />
+
+            <TextView
+                android:text="@string/pest_name"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvPestName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Stage of Infection: Vegetative stage/Flowering stage" />
+
+            <TextView
+                android:text="@string/pest_solution"
+                android:textSize="16sp"
+                android:textColor="@color/accent"
+                android:fontFamily="@font/inter_medium"
+                android:layout_marginTop="20dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+            <TextView
+                android:id="@+id/tvPestSolution"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textColor="@color/grey"
+                android:textSize="13sp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Pathogen: Spodoptera litur" />
+
+            <View
+                android:layout_marginTop="15dp"
+                android:background="@color/grey"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"/>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

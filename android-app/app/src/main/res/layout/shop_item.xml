@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_marginTop="5dp"
+    android:layout_marginBottom="8dp"
+    android:layout_marginLeft="5dp"
+    android:layout_marginRight="5dp"
+    android:elevation="10dp"
+    android:layout_width="170dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:id="@+id/shopItem"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:id="@+id/verifiedTag"
+            android:visibility="gone"
+            android:orientation="horizontal"
+            android:elevation="5dp"
+            android:gravity="center"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:src="@drawable/verify_tag"
+                android:layout_width="30dp"
+                android:layout_height="30dp" />
+            <TextView
+                android:text="Verified"
+                android:visibility="gone"
+                android:textColor="@color/white"
+                android:textSize="11dp"
+                android:layout_marginRight="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <RelativeLayout
+            android:id="@+id/image_layout"
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="110dp">
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/imgShop"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/rectangle_gray_box_home"
+                app:riv_border_color="@color/transparent"
+                app:riv_border_width="0dip"
+                app:riv_corner_radius="3dp"
+                app:riv_mutate_background="true"
+                app:riv_oval="false"
+                app:riv_tile_mode="clamp" />
+        </RelativeLayout>
+
+        <de.hdodenhof.circleimageview.CircleImageView
+            android:id="@+id/shopLogo"
+            android:scaleType="centerCrop"
+            android:layout_marginTop="10dp"
+            android:layout_centerHorizontal="true"
+            android:background="@drawable/circle"
+            android:elevation="5dp"
+            android:layout_width="110dp"
+            android:layout_height="110dp"/>
+        <TextView
+            android:id="@+id/txt_Title"
+            android:layout_width="match_parent"
+            android:layout_marginBottom="10dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:maxLines="2"
+            android:ellipsize="end"
+            android:layout_below="@id/shopLogo"
+            android:fontFamily="@font/inter_medium"
+            android:text="Product title will be here"
+            android:textColor="@color/txt_black" />
+
+    </RelativeLayout>
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="horizontal"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <ImageView
+        android:visibility="gone"
+        android:src="@drawable/ic_search_green"
+        android:layout_gravity="center"
+        android:layout_marginLeft="10dp"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        app:tint="@color/grey" />
+
+    <com.makeramen.roundedimageview.RoundedImageView
+        android:id="@+id/thumb"
+        android:layout_width="25dp"
+        android:layout_height="22dp"
+        app:riv_corner_radius="3dp"
+        android:layout_gravity="center"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="5dp"
+        android:scaleType="centerCrop" />
+
+    <TextView
+        android:id="@+id/recentSearch"
+        android:text="RecentSearch"
+        android:textSize="18sp"
+        android:textColor="@color/grey"
+        android:background="@drawable/ripple_effect"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:fontFamily="@font/mukta_vaani"
+        android:includeFontPadding="false"
+        android:drawableRight="@drawable/ic_go_green"
+        android:drawablePadding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</LinearLayout>

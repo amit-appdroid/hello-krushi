@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/default_map"
+        android:icon="@drawable/default_map"
+        android:title="Default"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/satellite"
+        android:icon="@drawable/satellite"
+        android:title="Satellite"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/terrain"
+        android:icon="@drawable/layers"
+        android:title="Terrain"
+        android:iconTint="@color/primaryDark"/>
+
+    <item
+        android:id="@+id/hybrid"
+        android:icon="@drawable/space"
+        android:title="Hybrid"
+        android:iconTint="@color/primaryDark"/>
+
+</menu>

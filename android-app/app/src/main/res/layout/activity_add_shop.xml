@@ -1,0 +1,665 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    tools:context=".ECommers.AddShop">
+
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:background="@color/plainWhite"
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:background="@drawable/ripple_effect"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_marginLeft="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/toolbarTitle"
+                android:visibility="gone"
+                android:text="@string/add_shop"
+                android:textColor="@color/primaryDark"
+                android:textStyle="bold"
+                android:textSize="20dp"
+                android:layout_centerVertical="true"
+                android:layout_toRightOf="@id/back"
+                android:layout_marginRight="10dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+
+            <TextView
+                android:id="@+id/UploadBTN"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="20dp"
+                android:padding="7dp"
+                android:fontFamily="@font/inter_medium"
+                android:background="@drawable/ripple_effect"
+                android:text="@string/save"
+                android:textColor="@color/primaryDark"
+                android:textSize="17dp" />
+        </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_below="@id/backLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:padding="15dp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:id="@+id/shopImage"
+                    android:src="@drawable/img_shop_bg"
+                    android:scaleType="centerCrop"
+                    android:adjustViewBounds="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="225dp"/>
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/profilePhotoImageView"
+                    android:layout_width="130dp"
+                    android:layout_height="130dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="100dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:elevation="10dp"
+                    android:src="@drawable/profile_1" />
+
+                <ImageView
+                    android:id="@+id/buttonSelectProfilePhoto"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:layout_alignRight="@id/profilePhotoImageView"
+                    android:layout_alignBottom="@id/profilePhotoImageView"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/highlight_circle"
+                    android:elevation="10dp"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_camera"
+                    app:tint="@color/plainWhite" />
+
+                <TextView
+                    android:text="@string/add_logo"
+                    android:textColor="@color/txt_black"
+                    android:layout_marginTop="-10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_below="@id/profilePhotoImageView"
+                    android:layout_centerHorizontal="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"/>
+
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/shop_name"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextShopName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_shop_name"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/select_shop_category"
+                android:textColor="@color/accent" />
+
+            <Spinner
+                android:id="@+id/category"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:entries="@array/categoryList"
+                android:padding="10dp"
+                android:spinnerMode="dropdown" />
+
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/shop_owner_name"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextFounderName"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_shop_owner_name"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/shop_description"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_shop_description"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/shop_email"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextEmail"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:inputType="textEmailAddress"
+                android:hint="@string/enter_shop_email"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/shop_address"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextAddress"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:inputType="textEmailAddress"
+                android:hint="@string/enter_shop_address"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/facebook_url_optional"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextFacebook"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_facebook_url"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/instagram_url_optional"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextInstagram"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_instagram_url"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/contact_no"
+                    android:textColor="@color/accent" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/whatsapp_no"
+                    android:textColor="@color/accent" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="5dp"
+                android:orientation="horizontal"
+                android:weightSum="2">
+
+                <EditText
+                    android:id="@+id/editTextContactNo"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginRight="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/grey_border"
+                    android:fontFamily="@font/inter"
+                    android:hint="@string/enter_contact"
+                    android:inputType="phone"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:textColor="@color/accent"
+                    android:textColorHint="@color/darkGrey"
+                    android:textSize="16sp" />
+
+                <EditText
+                    android:id="@+id/editTextWhatsappNo"
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_marginRight="5dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/grey_border"
+                    android:fontFamily="@font/inter"
+                    android:hint="@string/enter_whatsapp"
+                    android:inputType="phone"
+                    android:padding="10dp"
+                    android:singleLine="true"
+                    android:textColor="@color/accent"
+                    android:textColorHint="@color/darkGrey"
+                    android:textSize="16sp" />
+
+            </LinearLayout>
+
+            <RelativeLayout
+                android:layout_marginTop="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <Button
+                    android:id="@+id/buttonSelectLocation"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/login_btn"
+                    android:theme="@style/Theme.ForTextView"
+                    android:drawableLeft="@drawable/ic_location"
+                    android:drawableTint="@color/white"
+                    android:elevation="10dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/select_location"
+                    android:textSize="12dp"
+                    android:textColor="@color/plainWhite" />
+
+                <TextView
+                    android:id="@+id/locationCord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@id/buttonSelectLocation"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginLeft="10dp"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="13sp"
+                    android:textStyle="bold"/>
+            </RelativeLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter"
+                android:text="@string/video_url"
+                android:textColor="@color/accent" />
+
+            <EditText
+                android:id="@+id/editTextYouTube"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:fontFamily="@font/inter"
+                android:hint="@string/enter_video_url"
+                android:padding="10dp"
+                android:textColor="@color/accent"
+                android:textColorHint="@color/darkGrey"
+                android:textSize="16sp" />
+
+
+
+
+            <LinearLayout
+                android:gravity="center"
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:id="@+id/uploadLayout1"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginTop="15dp"
+                    android:orientation="vertical"
+                    android:layout_marginRight="10dp"
+                    android:padding="5dp"
+                    android:background="@drawable/upload_bg"
+                    android:gravity="center"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp">
+                    <ImageView
+                        android:src="@drawable/add_post_icon"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:tint="@color/grey" />
+                    <TextView
+                        android:text="@string/click_here_to_select_file"
+                        android:textColor="@color/grey"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/inter_medium"
+                        android:lineSpacingMultiplier="0.8"
+                        android:gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/banner1"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    app:riv_corner_radius="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/ic_asset_47"
+                    android:background="@color/plainWhite"
+                    android:layout_centerHorizontal="true"
+                    android:adjustViewBounds="true" />
+
+                <Button
+                    android:id="@+id/uploadBanner1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/login_btn"
+                    android:paddingRight="10dp"
+                    android:paddingLeft="10dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginLeft="10dp"
+                    android:elevation="10dp"
+                    android:fontFamily="@font/mukta_vaani_bold"
+                    android:includeFontPadding="false"
+                    android:text="Upload Banner"
+                    android:textColor="@color/plainWhite" />
+            </LinearLayout>
+            <LinearLayout
+                android:gravity="center"
+                android:visibility="gone"
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <LinearLayout
+                    android:id="@+id/uploadLayout2"
+                    android:layout_marginBottom="10dp"
+                    android:layout_marginTop="15dp"
+                    android:orientation="vertical"
+                    android:layout_marginRight="10dp"
+                    android:padding="5dp"
+                    android:background="@drawable/upload_bg"
+                    android:gravity="center"
+                    android:layout_width="150dp"
+                    android:layout_height="100dp">
+                    <ImageView
+                        android:src="@drawable/add_post_icon"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="30dp"
+                        android:layout_height="30dp"
+                        app:tint="@color/grey" />
+                    <TextView
+                        android:text="@string/click_here_to_select_file"
+                        android:textColor="@color/grey"
+                        android:textSize="14sp"
+                        android:fontFamily="@font/mukta_vaani_medium"
+                        android:lineSpacingMultiplier="0.8"
+                        android:gravity="center"
+                        android:layout_marginTop="5dp"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+                </LinearLayout>
+                <com.makeramen.roundedimageview.RoundedImageView
+                    android:id="@+id/banner2"
+                    android:visibility="gone"
+                    android:layout_width="match_parent"
+                    android:layout_height="300dp"
+                    android:scaleType="centerCrop"
+                    app:riv_corner_radius="10dp"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:src="@drawable/ic_asset_47"
+                    android:background="@color/plainWhite"
+                    android:layout_centerHorizontal="true"
+                    android:adjustViewBounds="true" />
+
+                <Button
+                    android:id="@+id/uploadBanner2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/login_btn"
+                    android:paddingRight="10dp"
+                    android:paddingLeft="10dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginLeft="10dp"
+                    android:elevation="10dp"
+                    android:fontFamily="@font/mukta_vaani_bold"
+                    android:includeFontPadding="false"
+                    android:text="Upload Banner"
+                    android:textColor="@color/plainWhite" />
+            </LinearLayout>
+
+            <Button
+                android:visibility="gone"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/login_btn"
+                android:layout_marginTop="15dp"
+                android:elevation="10dp"
+                android:fontFamily="@font/inter"
+                android:theme="@style/Theme.ForTextView"
+                android:includeFontPadding="false"
+                android:text="@string/submit_details"
+                android:textSize="17dp"
+                android:textColor="@color/plainWhite" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <!--<androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+    <EditText
+        android:id="@+id/editTextShopName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Store Name" />
+
+    <EditText
+        android:id="@+id/editTextFounderName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Founder's Name" />
+
+    <EditText
+        android:id="@+id/editTextDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Description" />
+
+
+    <EditText
+        android:id="@+id/editTextContactNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Contact Number"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/editTextWhatsappNo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="WhatsApp Number"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/editTextEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Email" />
+
+    <EditText
+        android:id="@+id/editTextAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Address" />
+
+    <EditText
+        android:id="@+id/editTextYouTube"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Video URL" />
+    <EditText
+        android:id="@+id/editTextFacebook"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Facebook URL" />
+
+    <EditText
+        android:id="@+id/editTextInstagram"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Instagram URL" />
+
+    <Button
+        android:id="@+id/buttonSelectLocation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Location" />
+
+    <Button
+        android:id="@+id/buttonSelectCoverPhoto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Select Cover Photo" />
+
+    <ImageView
+        android:id="@+id/coverPhotoImageView"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="16dp"
+        android:src="@mipmap/ic_launcher" /> &lt;!&ndash; Placeholder image &ndash;&gt;
+
+    <ImageView
+        android:id="@+id/profilePhotoImageView"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginTop="16dp"
+        android:src="@mipmap/ic_launcher" /> &lt;!&ndash; Placeholder image &ndash;&gt;
+
+    <Button
+        android:id="@+id/buttonSelectProfilePhoto"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Select Profile Photo" />
+
+    <Button
+        android:id="@+id/UploadBTN"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="Submit" />
+    </LinearLayout>
+    </androidx.core.widget.NestedScrollView>-->
+</RelativeLayout>

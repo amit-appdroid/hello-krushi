@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/recentSearch"
+        android:text="RecentSearch"
+        android:textSize="18sp"
+        android:textColor="@color/grey"
+        android:background="@drawable/ripple_effect"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:paddingTop="5dp"
+        android:paddingBottom="5dp"
+        android:fontFamily="@font/mukta_vaani"
+        android:includeFontPadding="false"
+        android:drawableTint="@color/grey"
+        android:drawableLeft="@drawable/ic_recent"
+        android:drawableRight="@drawable/ic_go"
+        android:drawablePadding="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+</RelativeLayout>

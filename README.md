@@ -20,6 +20,7 @@ There is no build step. Every site is plain HTML, CSS and JavaScript in a `publi
 
 | Folder | What it is | Status |
 |---|---|---|
+| [`android-app/`](android-app) | Hello Krushi farmer Android app (Gradle project). Add `app/google-services.json` from the Firebase console and the signing key locally before building; neither is in the repo | Current |
 | [`website-shop/`](website-shop) | Customer shop: browse products and shops, check out, view orders | Current |
 | [`admin-store/`](admin-store) | Store admin: products, orders, banners for the shop | Current |
 | [`admin-upgraded/`](admin-upgraded) | Main Hello Krushi admin panel, latest version, with Cloud Functions | Current (Sept 2025) |

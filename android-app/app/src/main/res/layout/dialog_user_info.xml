@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:padding="15dp"
+        android:layout_marginBottom="20dp"
+        android:background="@color/primaryDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/user_details"
+            android:textColor="@color/white"
+            android:textSize="17sp"
+            android:fontFamily="@font/inter_medium"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+    <ImageView
+        android:id="@+id/userImage"
+        android:src="@drawable/ic_user_profile"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_gravity="center_horizontal"/>
+
+    <EditText
+        android:id="@+id/userNameInput"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/grey_border"
+        android:padding="10dp"
+        android:hint="@string/user_name" />
+
+    <EditText
+        android:id="@+id/userContactInput"
+        android:layout_marginLeft="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/grey_border"
+        android:padding="10dp"
+        android:layout_below="@id/dialogUserName"
+        android:hint="@string/contact_no"
+        android:inputType="phone" />
+
+    <EditText
+        android:id="@+id/userAddressInput"
+        android:layout_margin="15dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/grey_border"
+        android:padding="10dp"
+        android:layout_below="@id/dialogUserContact"
+        android:hint="@string/address" />
+
+    <Button
+        android:id="@+id/saveUserInfo"
+        android:theme="@style/Theme.ForTextView"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:layout_margin="25dp"
+        android:text="@string/save"
+        android:fontFamily="@font/inter_medium" />
+
+</LinearLayout>

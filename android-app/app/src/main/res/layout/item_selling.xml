@@ -1,0 +1,314 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="170dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_margin="5dp"
+    android:id="@+id/productItem"
+    android:background="@drawable/rectangle_gray_border_home">
+
+    <LinearLayout
+        android:id="@+id/itemLayout"
+        android:orientation="vertical"
+        android:paddingBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:layout_marginTop="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/save"
+                android:layout_width="29dp"
+                android:layout_height="29dp"
+                android:background="@drawable/rectangle_green_border"
+                android:padding="6dp"
+                android:src="@drawable/save_holo"
+                app:tint="@color/primary" />
+
+            <TextView
+                android:id="@+id/perOff"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_green_border"
+                android:layout_toRightOf="@id/save"
+                android:layout_marginLeft="5dp"
+                android:fontFamily="@font/mukta_vaani_semibold"
+                android:paddingLeft="10dp"
+                android:paddingTop="6dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="6dp"
+                android:text="20% OFF"
+                android:textColor="@color/primary"
+                android:textSize="11sp" />
+
+            <ImageView
+                android:id="@+id/moreOptions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/ripple_effect"
+                android:layout_alignParentRight="true"
+                android:src="@drawable/icon_more" />
+
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="120dp">
+            <TextView
+                android:id="@+id/txtOutOfStock"
+                android:text="@string/out_of_stock"
+                android:textStyle="bold"
+                android:textColor="#000000"
+                android:textSize="22sp"
+                android:gravity="center"
+                android:elevation="10dp"
+                android:visibility="gone"
+                android:background="@drawable/out_of_stock_box"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+
+            <com.makeramen.roundedimageview.RoundedImageView xmlns:app="http://schemas.android.com/apk/res-auto"
+                android:id="@+id/img_product"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="fitXY"
+                android:src="@drawable/rectangle_gray_box_home"
+                app:riv_border_color="@color/transparent"
+                app:riv_border_width="0dip"
+                app:riv_corner_radius="10dp"
+                app:riv_mutate_background="true"
+                app:riv_oval="false"
+                app:riv_tile_mode="clamp" />
+        </RelativeLayout>
+
+        <TextView
+            android:id="@+id/unitQuantity"
+            android:visibility="gone"
+            android:layout_width="match_parent"
+            android:layout_marginRight="10dp"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="7dp"
+            android:gravity="center_vertical"
+            android:drawableRight="@drawable/ic_baseline_arrow_drop_down_24"
+            android:background="@drawable/rounded_grey_stroke"
+            android:paddingLeft="10dp"
+            android:paddingRight="10dp"
+            android:drawablePadding="2dp"
+            android:fontFamily="@font/mukta_vaani_semibold"
+            android:text="1 kg"
+            android:textColor="@color/primary"
+            android:textSize="12sp" />
+
+        <LinearLayout
+            android:id="@+id/verifiedTag"
+            android:padding="2.5dp"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@drawable/login_btn"
+            android:layout_marginLeft="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <ImageView
+                android:src="@drawable/ic_check"
+                android:padding="5dp"
+                android:layout_width="20dp"
+                android:layout_height="20dp"
+                app:tint="@color/white" />
+            <TextView
+                android:text="Verified"
+                android:textColor="@color/white"
+                android:textSize="12dp"
+                android:layout_marginRight="2dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/txt_Title"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="7dp"
+            android:maxLines="1"
+            android:fontFamily="@font/mukta_vaani_semibold"
+            android:text="Product title will be here"
+            android:textColor="@color/txt_black" />
+
+
+        <!--<LinearLayout
+            android:id="@+id/priceLayout"
+            android:layout_below="@id/itemLayout"
+            android:weightSum="2"
+            android:orientation="horizontal"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginBottom="-5dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <RelativeLayout
+                android:paddingRight="5dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/txtMrp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:background="@drawable/strike_line"
+                    android:text="₹"
+                    android:gravity="end"
+                    android:textColor="@color/grey"
+                    android:textSize="12sp" />
+                <TextView
+                    android:id="@+id/mrp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:background="@drawable/strike_line"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:layout_toRightOf="@id/txtMrp"
+                    android:text="15"
+                    android:textColor="@color/grey"
+                    android:textSize="12sp" />
+            </RelativeLayout>
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:text="|"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:textSize="16dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView
+                    android:id="@+id/txtPrice"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:ellipsize="end"
+                    android:singleLine="true"
+                    android:layout_marginLeft="8dp"
+                    android:fontFamily="@font/mukta_vaani_semibold"
+                    android:includeFontPadding="false"
+                    android:text="₹"
+                    android:textColor="@color/primary"
+                    android:textSize="16dp" />
+
+                <TextView
+                    android:id="@+id/txt_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_toRightOf="@id/txtPrice"
+                    android:fontFamily="@font/mukta_vaani_semibold"
+                    android:includeFontPadding="false"
+                    android:text="12"
+                    android:textColor="@color/primary"
+                    android:textSize="16dp" />
+            </RelativeLayout>
+        </LinearLayout>-->
+        <RelativeLayout
+            android:id="@+id/priceLayout"
+            android:layout_alignParentRight="true"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <LinearLayout
+                android:id="@+id/txtMrpLayout"
+                android:orientation="horizontal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:background="@drawable/strike_line"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:text="₹"
+                    android:textColor="@color/darkGrey"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/mrp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:layout_marginRight="10dp"
+                    android:fontFamily="@font/mukta_vaani"
+                    android:foreground="@drawable/strike_line"
+                    android:text="15"
+                    android:textColor="@color/darkGrey"
+                    android:textSize="12sp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:id="@+id/txtRealPrice"
+                android:layout_below="@id/txtMrpLayout"
+                android:orientation="horizontal"
+
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content">
+                <TextView
+                    android:id="@+id/rupeySymbol"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:fontFamily="@font/mukta_vaani_semibold"
+                    android:text="₹"
+                    android:textColor="@color/primary"
+                    android:textSize="16sp" />
+
+                <TextView
+                    android:id="@+id/txt_price"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="bottom"
+                    android:fontFamily="@font/mukta_vaani_semibold"
+                    android:text="12"
+                    android:textColor="@color/primary"
+                    android:textSize="16sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/villageCity"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:visibility="visible"
+                android:layout_alignParentRight="true"
+                android:layout_below="@+id/distance"
+                android:fontFamily="@font/mukta_vaani_semibold"
+                android:text="city"
+                android:textColor="@color/txt_black"
+                android:textSize="12sp" />
+
+            <TextView
+                android:id="@+id/distance"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:maxLines="1"
+                android:layout_alignParentRight="true"
+                android:visibility="visible"
+                android:layout_below="@+id/txtRealPrice"
+                android:fontFamily="@font/mukta_vaani_semibold"
+                android:text="Distance Away"
+                android:textColor="@color/txt_black"
+                android:textSize="12sp" />
+
+        </RelativeLayout>
+    </LinearLayout>
+</RelativeLayout>

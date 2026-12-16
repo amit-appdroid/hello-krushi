@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    app:cardElevation="10dp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:backgroundTint="@color/white"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/txt"
+            android:text="@string/do_you_want_to_delete_this_item"
+            android:textSize="18sp"
+            android:textColor="@color/black"
+            android:layout_marginTop="20sp"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_margin="10dp"
+            android:layout_gravity="right"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <Button
+                android:id="@+id/yes"
+                android:text="@string/yes"
+                android:textStyle="bold"
+                android:textColor="@color/plainWhite"
+                android:elevation="10dp"
+                android:layout_margin="7dp"
+                android:theme="@style/Theme.ForTextView"
+                android:background="@drawable/login_btn"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"/>
+
+            <Button
+                android:id="@+id/no"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:layout_margin="7dp"
+                android:theme="@style/Theme.ForTextViewRed"
+                android:background="@drawable/red_btn"
+                android:text="@string/no"
+                android:textColor="@color/plainWhite"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

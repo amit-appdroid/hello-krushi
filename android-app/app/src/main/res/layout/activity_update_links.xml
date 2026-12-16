@@ -1,0 +1,377 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ECommers.UpdateLinks">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:background="@color/backgroundHome"
+        android:elevation="10dp">
+
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:background="@drawable/ripple_effect"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:id="@+id/back"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:background="@drawable/ripple_effect"
+                android:src="@drawable/ic_back"
+                app:tint="@color/grey" />
+
+            <TextView
+                android:id="@+id/title"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:layout_marginRight="10dp"
+                android:layout_toRightOf="@id/back"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/update_shop"
+                android:textColor="@color/accent"
+                android:textSize="18dp" />
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_below="@id/toolbar"
+        android:layout_above="@id/updateButton"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <LinearLayout
+            android:padding="16sp"
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:layout_toRightOf="@id/back"
+                android:layout_below="@id/title"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/to_update_shop_info_click_update_button"
+                android:textColor="@color/darkGrey" />
+
+            <Button
+                android:id="@+id/updateShop"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="20dp"
+                android:layout_gravity="right"
+                android:theme="@style/Theme.ForTextView"
+                android:background="@drawable/primary_3dp_bg"
+                android:elevation="10dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/update_shop"
+                android:textSize="13sp"
+                android:textColor="@color/plainWhite" />
+
+            <View
+                android:layout_marginBottom="20dp"
+                android:background="@color/grey"
+                android:layout_width="match_parent"
+                android:layout_height="1dp"/>
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="10dp"
+                android:layout_toRightOf="@id/back"
+                android:layout_below="@id/title"
+                android:fontFamily="@font/inter_medium"
+                android:text="@string/fill_out_the_links_below_to_update_shop_social_media_links"
+                android:textColor="@color/darkGrey" />
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <de.hdodenhof.circleimageview.CircleImageView
+                    android:id="@+id/profilePhotoImageView"
+                    android:layout_width="130dp"
+                    android:layout_height="130dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:elevation="10dp"
+                    android:src="@drawable/profile_1" />
+
+                <ImageView
+                    android:id="@+id/buttonSelectProfilePhoto"
+                    android:layout_width="35dp"
+                    android:layout_height="35dp"
+                    android:layout_alignRight="@id/profilePhotoImageView"
+                    android:layout_alignBottom="@id/profilePhotoImageView"
+                    android:layout_marginStart="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginEnd="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:adjustViewBounds="true"
+                    android:background="@drawable/highlight_circle"
+                    android:elevation="10dp"
+                    android:padding="10dp"
+                    android:src="@drawable/ic_camera"
+                    app:tint="@color/plainWhite" />
+
+                <TextView
+                    android:text="@string/change_image"
+                    android:textColor="@color/txt_black"
+                    android:layout_marginTop="-10dp"
+                    android:layout_marginBottom="10dp"
+                    android:layout_below="@id/profilePhotoImageView"
+                    android:layout_centerHorizontal="true"
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"/>
+
+            </RelativeLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/nameInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:visibility="visible"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/shop_name">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/nameEditText"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/contactInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_marginTop="15dp"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/shop_contact">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/contactEditText"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:inputType="phone"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                android:fontFamily="@font/inter"
+                android:includeFontPadding="false"
+                android:lineSpacingMultiplier="0.8"
+                android:text="@string/select_shop_category"
+                android:textColor="@color/accent" />
+
+            <Spinner
+                android:id="@+id/category"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/grey_border"
+                android:entries="@array/categoryList"
+                android:padding="10dp"
+                android:spinnerMode="dropdown" />
+
+
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/addressInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_marginTop="15dp"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/shop_address">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/addressEditText"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/facebookInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                android:layout_marginTop="15dp"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/enter_facebook_url">
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/facebookEditText"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:includeFontPadding="false"
+                    android:singleLine="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/instagramInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/enter_instagram_url">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/instagramEditText"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:singleLine="true"
+                    android:includeFontPadding="false"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/youtubeInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/enter_youtube_url">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/youtubeEditText"
+                    android:layout_width="match_parent"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:singleLine="true"
+                    android:includeFontPadding="false"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/whatsappInputLayout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="15dp"
+                style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                app:hintAnimationEnabled="true"
+                app:hintTextColor="@color/grey"
+                android:hint="@string/whatsapp_no">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/whatsappEditText"
+                    android:layout_width="match_parent"
+                    android:inputType="phone"
+                    android:textSize="18sp"
+                    android:textColor="@color/accent"
+                    android:fontFamily="@font/inter"
+                    android:enabled="true"
+                    android:padding="15dp"
+                    android:singleLine="true"
+                    android:includeFontPadding="false"
+                    android:layout_height="wrap_content" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <RelativeLayout
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+                <Button
+                    android:id="@+id/buttonSelectLocation"
+                    android:layout_width="150dp"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/primary_3dp_bg"
+                    android:textAllCaps="false"
+                    android:theme="@style/Theme.ForTextView"
+                    android:drawableLeft="@drawable/ic_location"
+                    android:drawableTint="@color/white"
+                    android:elevation="10dp"
+                    android:fontFamily="@font/inter_semibold"
+                    android:text="@string/select_location"
+                    android:textSize="12dp"
+                    android:textColor="@color/plainWhite" />
+
+                <TextView
+                    android:id="@+id/locationCord"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@id/buttonSelectLocation"
+                    android:layout_alignParentRight="true"
+                    android:fontFamily="@font/inter"
+                    android:layout_marginLeft="10dp"
+                    android:textColor="@color/accent"
+                    android:textSize="12sp"/>
+            </RelativeLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <Button
+        android:id="@+id/updateButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:layout_marginBottom="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginRight="20dp"
+        android:layout_alignParentBottom="true"
+        android:theme="@style/Theme.ForTextView"
+        android:background="@drawable/primary_3dp_bg"
+        android:elevation="10dp"
+        android:fontFamily="@font/inter_medium"
+        android:text="@string/update"
+        android:textColor="@color/plainWhite"
+        android:textSize="16sp" />
+
+</RelativeLayout>

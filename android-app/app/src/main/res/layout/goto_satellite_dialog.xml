@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <RelativeLayout
+        android:background="@color/primaryDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginTop="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginBottom="10dp"
+            android:fontFamily="@font/inter_medium"
+            android:padding="5dp"
+            android:text="@string/unlock_premium_features"
+            android:textColor="@color/white"
+            android:textSize="18sp" />
+
+        <TextView
+            android:text="@string/pro"
+            android:textColor="@color/accent"
+            android:textSize="16sp"
+            android:fontFamily="@font/inter_semibold"
+            android:paddingLeft="7dp"
+            android:paddingRight="7dp"
+            android:paddingTop="2.5dp"
+            android:paddingBottom="2.5dp"
+            android:layout_alignParentRight="true"
+            android:background="@color/yellowShade"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+    <LinearLayout
+        android:background="@drawable/green_grey_bg_border"
+        android:orientation="vertical"
+        android:paddingBottom="15dp"
+        android:layout_margin="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/farmArea"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="10dp"
+            android:fontFamily="@font/inter_medium"
+            android:padding="5dp"
+            android:text="@string/if_you_wish_you_can_also_register_for_our_satellite_service_and_avail_the_following_services"
+            android:textColor="@color/accent"
+            android:textSize="18sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/get_soil_moisture_crop_health"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/image_advisory_1"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/get_soil_health_report"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/get_weather_forecast"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/get_crop_calender"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/details_of_pest_and_disease"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/priority_call_support"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="-5dp"
+            android:fontFamily="@font/inter"
+            android:padding="5dp"
+            android:text="@string/valid_for_six_months"
+            android:textColor="@color/accent"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_marginTop="25dp"
+        android:layout_marginLeft="10dp"
+        android:layout_marginRight="10dp"
+        android:layout_marginBottom="15dp"
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/visit"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_weight="1"
+            android:layout_marginRight="5dp"
+            android:gravity="center"
+            android:text="@string/visit"
+            android:textSize="16sp"
+            android:textColor="@color/white"
+            android:fontFamily="@font/inter_medium"
+            android:theme="@style/Theme.ForTextView"
+            android:background="@drawable/login_btn"/>
+
+        <TextView
+            android:id="@+id/cancel"
+            android:layout_width="match_parent"
+            android:layout_height="45dp"
+            android:layout_marginLeft="5dp"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="@string/cancel"
+            android:textSize="16sp"
+            android:textColor="@color/primaryDark"
+            android:fontFamily="@font/inter_medium"
+            android:theme="@style/Theme.ForTextView"
+            android:background="@drawable/green_border"/>
+
+    </LinearLayout>
+
+</LinearLayout>

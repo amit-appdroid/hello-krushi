@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:padding="15dp"
+        android:layout_marginBottom="25dp"
+        android:background="@color/primaryDark"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/congratulation"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_medium"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/massage"
+        android:text="@string/congratulation_your_is_payment_successful"
+        android:fontFamily="@font/inter_semibold"
+        android:layout_width="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:layout_margin="15dp"
+        android:padding="10dp"
+        android:textSize="18dp"
+        android:layout_height="wrap_content"/>
+
+    <Button
+        android:id="@+id/goToShop"
+        android:layout_below="@+id/massage"
+        android:text="@string/go_to_shop"
+        android:fontFamily="@font/inter_medium"
+        android:layout_margin="20dp"
+        android:theme="@style/Theme.ForTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>
+<!--
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <TextView
+        android:id="@+id/massage"
+        android:textStyle="bold"
+        android:text="Payment successful.."
+        android:layout_width="wrap_content"
+        android:layout_centerHorizontal="true"
+        android:padding="10dp"
+        android:textSize="19dp"
+        android:layout_height="wrap_content"/>
+    <Button
+        android:id="@+id/goToShop"
+        android:layout_below="@+id/massage"
+        android:text="Go To Shop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</RelativeLayout>-->

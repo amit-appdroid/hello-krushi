@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="7.5dp"
+    android:id="@+id/cropItem"
+    android:foreground="@drawable/ripple_effect"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="150dp"
+        android:layout_marginBottom="15dp"
+        android:layout_weight="1"
+        app:cardCornerRadius="3dp"
+        app:cardElevation="5dp">
+        <RelativeLayout
+            android:id="@+id/shetmaal"
+            android:foreground="@drawable/ripple_effect"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <com.makeramen.roundedimageview.RoundedImageView
+                android:id="@+id/cropImage"
+                android:src="@drawable/agricultural_goods"
+                android:adjustViewBounds="true"
+                android:scaleType="centerCrop"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"/>
+            <TextView
+                android:id="@+id/cropName"
+                android:text="Crop Name"
+                android:textColor="@color/plainWhite"
+                android:textStyle="bold"
+                android:padding="6dp"
+                android:elevation="5dp"
+                android:singleLine="true"
+                android:layout_alignParentBottom="true"
+                android:fontFamily="@font/mukta_vaani_bold"
+                android:lineSpacingMultiplier="0.7"
+                android:gravity="center"
+                android:background="@drawable/bottom_rounded_primary_bg"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"/>
+        </RelativeLayout>
+        <!--<com.makeramen.roundedimageview.RoundedImageView
+            android:id="@+id/shetmaal"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:elevation="5dp"
+            app:riv_border_color="@color/transparent"
+            app:riv_border_width="0dip"
+            app:riv_corner_radius="10dp"
+            app:riv_mutate_background="true"
+            app:riv_oval="false"
+            app:riv_tile_mode="clamp"
+            android:adjustViewBounds="true"
+            android:foreground="@drawable/ripple_effect"
+            android:scaleType="fitXY"
+            android:src="@drawable/shetmaal" />-->
+    </androidx.cardview.widget.CardView>
+
+</RelativeLayout>

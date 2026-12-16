@@ -6,3 +6,18 @@ node_modules/
 serviceKey*.json
 *-service.json
 *-firebase-adminsdk-*.json
+
+# Android app: signing keys, release builds, local config — never commit
+android-app/Keys/
+*.jks
+*.keystore
+*.pepk
+*.aab
+*.apk
+android-app/app/release/
+android-app/app/google-services.json
+android-app/local.properties
+android-app/.gradle/
+android-app/.idea/
+android-app/**/build/
+*.iml

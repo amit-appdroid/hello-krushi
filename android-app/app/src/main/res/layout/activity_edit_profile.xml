@@ -1,0 +1,432 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.EditProfile">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.Toolbar
+            android:id="@+id/toolbar"
+            android:background="@color/plainWhite"
+            android:elevation="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="?actionBarSize">
+            <RelativeLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <ImageView
+                    android:id="@+id/back"
+                    android:layout_width="30dp"
+                    android:layout_height="30dp"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="10dp"
+                    android:background="@drawable/ripple_effect"
+                    android:src="@drawable/ic_back"
+                    app:tint="@color/grey" />
+
+                <TextView
+                    android:id="@+id/toolbarTitle"
+                    android:visibility="gone"
+                    android:text="@string/edit_profile"
+                    android:textColor="@color/primaryDark"
+                    android:textStyle="bold"
+                    android:textSize="20dp"
+                    android:layout_centerVertical="true"
+                    android:layout_toRightOf="@id/back"
+                    android:layout_marginRight="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <TextView
+                    android:id="@+id/save"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignParentRight="true"
+                    android:layout_centerVertical="true"
+                    android:layout_marginRight="20dp"
+                    android:padding="7dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:background="@drawable/ripple_effect"
+                    android:text="@string/save"
+                    android:textColor="@color/primaryDark"
+                    android:textSize="17dp" />
+            </RelativeLayout>
+        </androidx.appcompat.widget.Toolbar>
+
+        <androidx.core.widget.NestedScrollView
+            android:layout_below="@id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <RelativeLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <ImageView
+                        android:id="@+id/profileBG"
+                        android:scaleType="centerCrop"
+                        android:background="@color/backgroundHome"
+                        android:src="@drawable/img_profile_bg"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"/>
+
+                    <de.hdodenhof.circleimageview.CircleImageView
+                        android:id="@+id/proPic"
+                        android:layout_width="150dp"
+                        android:layout_height="150dp"
+                        android:layout_centerHorizontal="true"
+                        android:layout_marginStart="20dp"
+                        android:layout_marginTop="85dp"
+                        android:layout_marginEnd="20dp"
+                        android:layout_marginBottom="20dp"
+                        android:elevation="10dp"
+                        android:src="@drawable/farmer_profile" />
+
+                    <ImageView
+                        android:id="@+id/editPhoto"
+                        android:layout_width="35dp"
+                        android:layout_height="35dp"
+                        android:layout_alignRight="@id/proPic"
+                        android:layout_alignBottom="@id/proPic"
+                        android:layout_marginStart="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginEnd="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:adjustViewBounds="true"
+                        android:background="@drawable/highlight_circle"
+                        android:elevation="10dp"
+                        android:padding="10dp"
+                        android:src="@drawable/ic_camera"
+                        app:tint="@color/plainWhite" />
+
+                    <Button
+                        android:id="@+id/uploadData"
+                        android:text="@string/upload"
+                        android:visibility="gone"
+                        android:layout_below="@+id/editPhoto"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"/>
+
+
+                </RelativeLayout>
+
+                <LinearLayout
+                    android:padding="15dp"
+                    android:orientation="vertical"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <RelativeLayout
+                        android:paddingTop="5dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/nameIcon"
+                            android:visibility="gone"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:layout_marginTop="15dp"
+                            android:src="@drawable/ic_person"
+                            app:tint="@color/primaryDark" />
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:id="@+id/txtName"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_toRightOf="@id/nameIcon"
+                            app:boxStrokeColor="@color/grey"
+                            app:boxStrokeWidth="1dp"
+                            app:hintAnimationEnabled="true"
+                            app:hintTextColor="@color/grey"
+                            android:hint="@string/enter_your_name">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/edName"
+                                android:textSize="17sp"
+                                android:textColor="@color/accent"
+                                android:fontFamily="@font/inter"
+                                android:padding="10dp"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:paddingTop="5dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/ageIcon"
+                            android:visibility="gone"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:layout_marginTop="15dp"
+                            android:src="@drawable/ic_age"
+                            app:tint="@color/primaryDark" />
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:id="@+id/txtAge"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_toRightOf="@id/ageIcon"
+                            app:boxStrokeColor="@color/grey"
+                            app:boxStrokeWidth="1dp"
+                            app:hintAnimationEnabled="true"
+                            android:hint="@string/enter_your_age">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/edAge"
+                                android:textSize="17sp"
+                                android:textColor="@color/accent"
+                                android:fontFamily="@font/inter"
+                                android:padding="10dp"
+                                android:includeFontPadding="false"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+                    </RelativeLayout>
+
+                    <RelativeLayout
+                        android:paddingTop="5dp"
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <ImageView
+                            android:id="@+id/contactIcon"
+                            android:visibility="gone"
+                            android:layout_width="25dp"
+                            android:layout_height="25dp"
+                            android:layout_marginTop="15dp"
+                            android:src="@drawable/ic_call"
+                            app:tint="@color/primaryDark" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:id="@+id/txtContact"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_toRightOf="@id/contactIcon"
+                            app:boxStrokeColor="@color/grey"
+                            app:boxStrokeWidth="1dp"
+                            app:hintAnimationEnabled="true"
+                            android:hint="@string/enter_your_contact_no">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/edContact"
+                                android:textSize="17sp"
+                                android:textColor="@color/accent"
+                                android:fontFamily="@font/inter"
+                                android:inputType="number"
+                                android:padding="10dp"
+                                android:includeFontPadding="false"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </RelativeLayout>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginLeft="10dp"
+                        android:fontFamily="@font/inter"
+                        android:text="@string/occupation"
+                        android:textColor="@color/darkGrey"
+                        android:textSize="12sp" />
+
+                    <Spinner
+                        android:id="@+id/userTypeSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="55dp"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginTop="5dp"
+                        android:layout_marginRight="10dp"
+                        android:background="@drawable/grey_border"
+                        android:padding="10dp"
+                        android:textColor="@color/accent"
+                        android:textColorHint="@color/accent"
+                        android:textSize="17sp" />
+
+
+                    <LinearLayout
+                        android:id="@+id/stateLayout"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginTop="10dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/choose_state"
+                            android:textColor="@color/primaryDark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/stateSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_marginTop="5dp"
+                            android:spinnerMode="dialog"
+                            android:background="@drawable/rounded_rect_bg"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/districtLayoutENG"
+                        android:layout_marginLeft="10dp"
+                        android:visibility="gone"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginTop="10dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/choose_district"
+                            android:textColor="@color/primaryDark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/districtSpinnerENG"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/rounded_rect_bg"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/talukaLayout"
+                        android:layout_marginLeft="10dp"
+                        android:layout_marginRight="10dp"
+                        android:visibility="gone"
+                        android:layout_marginTop="10dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/choose_taluka"
+                            android:textColor="@color/primaryDark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/talukaSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/rounded_rect_bg"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+
+
+                    <LinearLayout
+                        android:id="@+id/villageLayout"
+                        android:layout_marginLeft="10dp"
+                        android:visibility="gone"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginTop="10dp"
+                        android:orientation="vertical"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/choose_village"
+                            android:textColor="@color/primaryDark"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <Spinner
+                            android:id="@+id/villageSpinner"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            android:layout_marginTop="5dp"
+                            android:background="@drawable/rounded_rect_bg"
+                            android:padding="10dp"
+                            android:textColor="@color/primary"
+                            android:textSize="18sp" />
+                    </LinearLayout>
+
+                    <RelativeLayout
+                        android:paddingLeft="10dp"
+                        android:paddingRight="10dp"
+                        android:layout_marginTop="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content">
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
+                            android:id="@+id/txtAddress"
+                            android:layout_width="match_parent"
+                            android:layout_height="55dp"
+                            app:boxStrokeColor="@color/grey"
+                            app:boxStrokeWidth="1dp"
+                            app:hintAnimationEnabled="true"
+                            app:hintTextColor="@color/grey"
+                            android:hint="@string/enter_your_address">
+
+                            <com.google.android.material.textfield.TextInputEditText
+                                android:id="@+id/edAddress"
+                                android:textSize="17sp"
+                                android:textColor="@color/accent"
+                                android:fontFamily="@font/inter"
+                                android:padding="10dp"
+                                android:includeFontPadding="false"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content" />
+
+                        </com.google.android.material.textfield.TextInputLayout>
+
+                    </RelativeLayout>
+
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/plainWhite"
+    tools:context=".Activities.ProductList">
+
+    <RelativeLayout
+        android:id="@+id/backLayout"
+        android:padding="10dp"
+        android:orientation="horizontal"
+        android:background="@color/backgroundHome"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <ImageView
+            android:id="@+id/back"
+            android:src="@drawable/ic_back"
+            android:background="@drawable/ripple_effect"
+            android:layout_marginRight="10dp"
+            android:layout_marginTop="5dp"
+            android:layout_width="30dp"
+            android:layout_height="30dp"
+            app:tint="@color/accent" />
+
+        <TextView
+            android:id="@+id/toolbarTitle"
+            android:text=""
+            android:textColor="@color/accent"
+            android:textStyle="bold"
+            android:textSize="20dp"
+            android:layout_marginTop="5dp"
+            android:layout_toRightOf="@id/back"
+            android:layout_marginRight="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_below="@id/back"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp">
+
+            <RelativeLayout
+                android:id="@+id/searchLayout"
+                android:layout_weight="1"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:orientation="horizontal"
+                android:background="@drawable/green_3dp_border"
+                android:layout_marginRight="8dp"
+                android:paddingLeft="13dp">
+
+                <ImageView
+                    android:id="@+id/searchIcon"
+                    android:layout_centerVertical="true"
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:layout_gravity="center"
+                    android:src="@drawable/ic_search_green"
+                    app:tint="@color/darkGrey" />
+
+                <TextView
+                    android:id="@+id/searchBar"
+                    android:imeOptions="actionSearch"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@color/transparent"
+                    android:layout_toRightOf="@id/searchIcon"
+                    android:layout_centerVertical="true"
+                    android:textSize="14sp"
+                    android:enabled="false"
+                    android:hint="@string/search"
+                    android:layout_marginLeft="13.6dp"
+                    android:layout_gravity="center"
+                    android:inputType="text"/>
+
+                <ImageView
+                    android:id="@+id/search_voice_btn"
+                    android:src="@drawable/mic"
+                    android:padding="10dp"
+                    android:visibility="visible"
+                    android:layout_centerVertical="true"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginRight="5dp"
+                    android:layout_width="40dp"
+                    android:layout_height="40dp"
+                    app:tint="@color/darkGrey" />
+            </RelativeLayout>
+
+
+            <ImageView
+                android:id="@+id/filterByPrice"
+                android:src="@drawable/ic_sort"
+                android:background="@drawable/rectangle_search_gray"
+                android:padding="10dp"
+                android:visibility="gone"
+                android:layout_marginRight="8dp"
+                android:layout_width="40dp"
+                android:layout_height="40dp"
+                app:tint="@color/primary" />
+
+            <ImageView
+                android:id="@+id/filter"
+                android:src="@drawable/ic_filter_holo"
+                android:background="@drawable/primary_3dp_bg"
+                android:padding="17dp"
+                android:visibility="visible"
+                android:layout_width="55dp"
+                android:layout_height="55dp"
+                app:tint="@color/white" />
+
+        </LinearLayout>
+
+    </RelativeLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/nestedScrollView"
+        android:layout_below="@id/backLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+
+
+    <RelativeLayout
+        android:id="@+id/shoplayout"
+        android:layout_width="match_parent"
+        android:visibility="gone"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/shopTxt"
+            android:text="Shops"
+            android:textColor="@color/accent"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_semibold"
+            android:layout_marginTop="15dp"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="10dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:id="@+id/seeMoreShops"
+            android:text="@string/see_more"
+            android:textColor="@color/primaryDark"
+            android:fontFamily="@font/inter_medium"
+            android:layout_marginLeft="15dp"
+            android:layout_marginRight="15dp"
+            android:layout_marginBottom="10dp"
+            android:layout_alignParentRight="true"
+            android:layout_marginTop="18dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/shopRecyclerView"
+            android:background="@color/backgroundHome"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/shopTxt"
+            android:clipToPadding="false"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="10dp"
+            android:overScrollMode="never"
+            android:visibility="visible" />
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/lay1"
+        android:layout_below="@id/shoplayout"
+        android:layout_marginTop="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/hotSearchRecyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:clipToPadding="false"
+            android:nestedScrollingEnabled="false"
+            android:overScrollMode="never"
+            android:visibility="visible" />
+
+        <RelativeLayout
+            android:id="@+id/searchQueryLayout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/hotSearchRecyclerView"
+            android:padding="10dp">
+
+            <TextView
+                android:id="@+id/searchTitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerVertical="true"
+                android:text="@string/search_results_for"
+                android:visibility="gone"
+                android:textColor="@color/accent"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/clearButton"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_alignParentRight="true"
+                android:background="@drawable/ripple_effect"
+                android:padding="5dp"
+                android:text="@string/clear"
+                android:visibility="gone"
+                android:textColor="@color/accent"
+                android:textSize="13sp"
+                android:textStyle="bold" />
+        </RelativeLayout>
+
+        <RelativeLayout
+            android:id="@+id/chipsLayout"
+            android:theme="@style/Theme.MaterialComponents.Light"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="-5dp"
+            android:layout_marginLeft="5dp"
+            android:layout_marginRight="5dp"
+            android:layout_below="@id/searchQueryLayout">
+
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:scrollbars="none"
+                android:layout_height="wrap_content">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/districtChip"
+                        android:clickable="false"
+                        android:padding="2dp"
+                        android:visibility="gone"
+                        android:text="@string/district_name"
+                        app:closeIcon="@android:drawable/ic_delete"
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/tahsilChip"
+                        android:padding="2dp"
+                        android:visibility="gone"
+                        android:clickable="false"
+                        android:text="@string/taluka_name"
+                        app:closeIcon="@android:drawable/ic_delete"
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                    <com.google.android.material.chip.Chip
+                        android:id="@+id/villageChip"
+                        android:padding="2dp"
+                        android:visibility="gone"
+                        android:clickable="false"
+                        android:text="@string/village_name"
+                        app:closeIcon="@android:drawable/ic_delete"
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"/>
+
+                </LinearLayout>
+
+            </HorizontalScrollView>
+        </RelativeLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recyclerView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/chipsLayout"
+            android:clipToPadding="false"
+            android:nestedScrollingEnabled="false"
+            android:layout_marginBottom="10dp"
+            android:overScrollMode="never"
+            android:visibility="visible" />
+
+        <RelativeLayout
+            android:id="@+id/loadingAnim"
+            android:layout_centerInParent="true"
+            android:visibility="gone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/animationView1"
+                android:layout_width="300dp"
+                android:layout_height="200dp"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="5dp"
+                app:lottie_autoPlay="true"
+                android:visibility="visible"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/not_found_anim" />
+
+            <TextView
+                android:text="@string/not_available"
+                android:textSize="18sp"
+                android:textColor="@color/primaryDark"
+                android:gravity="center"
+                android:layout_below="@id/animationView1"
+                android:layout_margin="10dp"
+                android:fontFamily="@font/mukta_vaani_bold"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </RelativeLayout>
+
+    </RelativeLayout>
+
+    <LinearLayout
+        android:id="@+id/linearLayoutNotGettingLocation"
+        android:visibility="gone"
+        android:orientation="vertical"
+        android:layout_centerInParent="true"
+        android:gravity="center"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <com.airbnb.lottie.LottieAnimationView
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:layout_margin="10dp"
+            app:lottie_autoPlay="true"
+            app:lottie_loop="true"
+            app:lottie_speed="1"
+            app:lottie_rawRes="@raw/location_anim"/>
+        <TextView
+            android:text="@string/please_enable_location_to_view_products"
+            android:textSize="18sp"
+            android:textColor="@color/primaryDark"
+            android:gravity="center"
+            android:layout_margin="10dp"
+            android:fontFamily="@font/mukta_vaani"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <Button
+            android:id="@+id/enableLocation"
+            android:text="@string/enable_location"
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:layout_marginBottom="10dp"
+            android:background="@drawable/login_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+    </LinearLayout>
+
+    <com.airbnb.lottie.LottieAnimationView
+        android:id="@+id/progressBar"
+        android:layout_gravity="center"
+        android:visibility="gone"
+        app:lottie_speed="2"
+        android:layout_alignParentBottom="true"
+        app:lottie_rawRes="@raw/loading_anim"
+        app:lottie_autoPlay="true"
+        android:layout_centerHorizontal="true"
+        app:lottie_loop="true"
+        android:layout_width="50dp"
+        android:layout_height="50dp"/>
+
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="350dp"
+    android:layout_height="wrap_content">
+
+    <RelativeLayout
+        android:padding="15dp"
+        android:layout_marginBottom="25dp"
+        android:background="@color/darkGrey"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:text="@string/no_active_plan"
+            android:textColor="@color/white"
+            android:textSize="18sp"
+            android:fontFamily="@font/inter_medium"
+            android:layout_centerVertical="true"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+    </RelativeLayout>
+
+    <TextView
+        android:id="@+id/massage"
+        android:text="@string/you_have_no_active_plan_if_you_want_to_use_this_feature_you_need_to_purchase_satellite_plan_or_shop_plan"
+        android:fontFamily="@font/inter_medium"
+        android:layout_width="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="15dp"
+        android:padding="10dp"
+        android:textSize="18dp"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:weightSum="2"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="10dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <Button
+            android:id="@+id/shopPlan"
+            android:layout_below="@+id/massage"
+            android:text="@string/online_nshop"
+            android:fontFamily="@font/inter_medium"
+            android:layout_marginLeft="10dp"
+            android:layout_marginRight="5dp"
+            android:layout_weight="1"
+            android:theme="@style/Theme.ForTextView"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"/>
+        <Button
+            android:id="@+id/satPlan"
+            android:layout_below="@+id/massage"
+            android:text="@string/satellite_service"
+            android:fontFamily="@font/inter_medium"
+            android:layout_marginRight="10dp"
+            android:layout_marginLeft="5dp"
+            android:layout_weight="1"
+            android:theme="@style/Theme.ForTextView"
+            android:layout_width="match_parent"
+            android:layout_height="70dp"/>
+    </LinearLayout>
+
+</LinearLayout>

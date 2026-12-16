@@ -1,0 +1,2298 @@
+<resources>
+    <string name="app_name">हॅलो कृषी</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="text_collapsed">collapsed</string>
+    <string name="text_expanded">expanded</string>
+    <string name="text_aankhi">आणखी</string>
+    <string name="text_taluke">महाराष्ट्र</string>
+    <string name="reduce_costs_by_up_to_5">शेतीमधील खर्च ५ % कमी होण्यास मदत</string>
+
+    <string name="OPEN_WEATHER_MAP_API_KEY">54e05dec4ff9b2d2b85fcf0e4644ac9a</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="applink">https://play.google.com/store/apps/details?com.appdroid.hellokrushi</string>
+
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="fistTenPostForAllCategories">https://hellokrushi.com/wp-json/wp/v2/posts?categories=6</string>
+
+    <string name="tts_wait_msg">हे आर्टिकल वाचले जात आहे कृपया थोडा वेळ प्रतीक्षा करा.</string>
+    <string name="tts_install_msg">Please install English package from here</string>
+    <string name="native_ads_unit_id">169311741684829_169311941684809</string>
+
+
+    <string name="Facebook_Native_placement">IMG_16_9_APP_INSTALL#YOUR_PLACEMENT_ID</string>
+    <string name="rajkiya">https://hellokrushi.com/wp-json/wp/v2/posts?categories=8</string>
+
+    <string name="brecking_cat">https://hellokrushi.com/wp-json/wp/v2/posts</string>
+    <string name="vishesh_lekh">https://hellokrushi.com/wp-json/wp/v2/posts?categories=9</string>
+    <string name="yashogatha">https://hellokrushi.com/wp-json/wp/v2/posts?categories=7</string>
+    <string name="pik_mahiti">https://hellokrushi.com/wp-json/wp/v2/posts?categories=4</string>
+
+    <string name="prashasan">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1137</string>
+
+    <string name="corona">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+
+    <string name="gunhe">https://hellokrushi.com/wp-json/wp/v2/posts?categories=1135</string>
+
+    <string name="shaikshanik">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+    <string name="samajik">https://hellokrushi.com/wp-json/wp/v2/posts?categories=4</string>
+
+    <string name="mahila">https://hellokrushi.com/wp-json/wp/v2/posts?categories=1</string>
+    <string name="sarkariYojna">https://hellokrushi.com/wp-json/wp/v2/posts?categories=11</string>
+
+    <string name="aarogya">https://hellokrushi.com/wp-json/wp/v2/posts?categories=754</string>
+
+    <string name="collectorOffice">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1138</string>
+    <string name="jilhaParishad">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1260</string>
+    <string name="nagarpalika">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1259</string>
+    <string name="mahapalika">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1258</string>
+    <string name="jalsampada">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1142</string>
+    <string name="tahsil">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1208</string>
+    <string name="policeKhat">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1257</string>
+    <string name="panchayat">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+    <string name="trending">https://hellokrushi.com/wp-json/wp/v2/posts?categories=3</string>
+    <string name="health">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+    <string name="women">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+    <string name="video">https://lokshahilive.com/wp-json/wp/v2/posts?categories=18</string>
+
+    <string name="rajya">https://hellokrushi.com/wp-json/wp/v2/posts?categories=7</string>
+
+    <string name="rashtriya">https://hellokrushi.com/wp-json/wp/v2/posts?categories=2</string>
+    <string name="jalgoanShahar">https://lokshahilive.com/wp-json/wp/v2/posts?categories=16</string>
+
+    <string name="jilhadhikariKaryalay">https://lokshahilive.com/wp-json/wp/v2/posts?categories=1256</string>
+
+    <string name="jalgaon">https://lokshahilive.com/wp-json/wp/v2/posts?categories=7</string>
+    <string name="jalgaonJilha">https://lokshahilive.com/wp-json/wp/v2/posts</string>
+    <string name="bhusaval">https://lokshahilive.com/wp-json/wp/v2/posts?categories=436</string>
+    <string name="chalisgaon">https://lokshahilive.com/wp-json/wp/v2/posts?categories=12</string>
+
+    <string name="raver">https://lokshahilive.com/wp-json/wp/v2/posts?categories=6</string>
+    <string name="yaval">https://lokshahilive.com/wp-json/wp/v2/posts?categories=380</string>
+    <string name="chopla">https://lokshahilive.com/wp-json/wp/v2/posts?categories=210</string>
+    <string name="bhadgaon">https://lokshahilive.com/wp-json/wp/v2/posts?categories=218</string>
+    <string name="jamner">https://lokshahilive.com/wp-json/wp/v2/posts?categories=214</string>
+
+    <string name="parola">https://lokshahilive.com/wp-json/wp/v2/posts?categories=212</string>
+    <string name="pachora">https://lokshahilive.com/wp-json/wp/v2/posts?categories=213</string>
+
+    <string name="dharngaon">https://lokshahilive.com/wp-json/wp/v2/posts?categories=220</string>
+
+    <string name="erandol">https://lokshahilive.com/wp-json/wp/v2/posts?categories=219</string>
+    <string name="bodvad">https://lokshahilive.com/wp-json/wp/v2/posts?categories=216</string>
+    <string name="amalner">https://lokshahilive.com/wp-json/wp/v2/posts?categories=211</string>
+
+    <string name="muktainager">https://lokshahilive.com/wp-json/wp/v2/posts?categories=217</string>
+    <string name="related_news">संबंधित बातम्या : </string>
+    <string name="open">Open</string>
+    <string name="close">Close</string>
+    <string name="no_active_internet_connection">इंटरनेट कनेक्शन बंद आहे...</string>
+    <string name="retry">पुन्हा प्रयत्न करा</string>
+    <string name="jalgaon_live_news_is_a_leading_media_agency_of_jalgaon_district_we_focus_on_all_type_of_news_covering_jalgaon_city_and_rural_areas_of_the_district_as_well_currently_we_are_focusing_on_web_based_video_based_amp_app_based_news_amp_info_content_soon_we_will_be_expanding_our_horizons"><![CDATA[Jalgaon Live News is a leading media agency of Jalgaon district. We focus on all type of news, covering Jalgaon city and Rural areas of the district as well. Currently we are focusing on Web based, Video based & App based news & info content. Soon we will be expanding our horizons.]]></string>
+    <string name="tajya">ताज्या बतम्या</string>
+
+
+    <string name="net1">773904763563715_882315006056023</string>
+    <string name="net2">773904763563715_882315006056023</string>
+    <string name="banner">476645363474577_476687420137038</string>
+    <string name="mainBanner">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="bannerForGoogle1">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="bannerForGoogle3">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="bannerForGoogle2">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="bannerForGoogle4">ca-app-pub-3940256099942544/6300978111</string>
+
+    <string name="hint_discounted_mrp_kamgar">Minimum acceptable amount</string>
+    <string name="test">https://lokshahilive.com/wp-json/wp/v2/posts</string>
+    <string name="emailIds">adarshazad2018@gmail.com</string>
+    <string name="sliderCat">https://hellokrushi.com/wp-json/wp/v2/posts</string>
+    <string name="rateUrl">https://api.data.gov.in/resource/9ef84268-d588-465a-a308-a864a43d0070?api-key=579b464db66ec23bdd000001c12bbb5c09e54f546d7d7833291bb56e&amp;format=json&amp;offset=0&amp;</string>
+    <string name="riceImg">https://img.etimg.com/thumb/msid-79993865,width-1200,height-900,imgsize-340122,overlay-economictimes/photo.jpg</string>
+    <string name="tomatoImg">https://vegprime.in/wp-content/uploads/2021/05/istockphoto-941825878-612x612-1.jpg</string>
+    <string name="appleImg">https://5.imimg.com/data5/LM/DU/MY-22954806/apple-fruit-500x500.jpg</string>
+    <string name="expand">...अधिक वाचा</string>
+    <string name="collapse">बंद करा</string>
+
+    <string-array name="string_array_vibhag">
+        <item>पश्चिम महाराष्ट्र</item>
+        <item>उत्तर महाराष्ट्र</item>
+        <item>मराठवाडा</item>
+        <item>विदर्भ</item>
+        <item>कोकण</item>
+    </string-array>
+
+    <string-array name="string_array_aankhi">
+        <item>क्रीडा</item>
+        <item>लेख</item>
+        <item>सामाजिक</item>
+        <item>शैक्षणिक</item>
+        <item>निधन वार्ता</item>
+    </string-array>
+    <string name="title_activity_land_mesurement">जमीन मोजणी</string>
+    <!-- Strings used for fragments for navigation -->
+    <string name="first_fragment_label">First Fragment</string>
+    <string name="second_fragment_label">Second Fragment</string>
+    <string name="next">पुढे</string>
+    <string name="previous">मागे</string>
+
+    <string name="hello_first_fragment">Hello first fragment</string>
+    <string name="hello_second_fragment">Hello second fragment. Arg: %1$s</string>
+    <string name="title_activity_emarket_place">E_MarketPlace</string>
+    <string name="shetiShetra" />
+    <string name="about_us">हॅलो कृषी हे मोबाईल ॲप खास शेतकर्‍यांना अधिक प्रगल्भ अन् प्रगतशील शेती करता यावी यासाठी बनवण्यात आलेले आहे. इथे आपल्याला बातम्या, सरकारी योजना, बाजारभाव, हवामान अंदाज याबाबत माहिती मिळते. तसेच शेतकरी स्वत:चे शेत मोजू शकतो. सातबारा, डिजिटल सातबारा, भु नकाशा आदी बाबी शेतकरी सहज डाऊनलोड करु शकतो. यासोबत आपल्याकडील शेतमाल, गाय-म्हैस, जुनी यंत्रे, वाहने यांची विक्री करु शकतो. आपल्या भागातील रोपवाटीका, खते/कृषी सेवा केंद्रे यांच्याशी संपर्क करु शकतो. यासोबतच शेतकर्‍यांचा एकमेकांशी संवाद व्हावा यासाठी हॅलो कृषीवर खास शेतकरी संवादाची सुविधाही देण्यात आली आहे. अशा प्रकारे हॅलो कृषी शेतकर्‍यांना अधिक सक्षम बनवून त्यांचे उत्पादन वाढवण्यास मदत करते.</string>
+    <string name="contact_us">हॅलो कृषीसोबत कोणत्याहीप्रकारचा संपर्क करण्याकरता तुम्ही आम्हाला ई-मेल करु शकता. contact@hellokrushi.com हा आमचा ई मेल पत्ता आहे.</string>
+    <string name="सेव्ह_प्रोडक्टस">सेव्ह प्रोडक्टस</string>
+    <string name="फिल्टर">फिल्टर</string>
+    <string name="किंमत"> किंमती नुसार </string>
+    <string name="लोकेशन">फिल्टर लोकेशन नुसार</string>
+    <string name="low_to_high">किंमत: कमी ते जास्त</string>
+    <string name="high_to_low">किंमत: जास्त ते कमी</string>
+    <string name="लोकेशन_पहा">लोकेशन पहा</string>
+    <string name="भू_नकाशा">भू-नकाशा</string>
+    <string name="तालुका_निवडा">तालुका निवडा :</string>
+    <string name="जिल्हा_निवडा">जिल्हा निवडा :</string>
+    <string name="विभाग">विभाग :</string>
+    <string name="ग्रामीण">ग्रामीण</string>
+    <string name="शहरी">शहरी</string>
+    <string name="गाव_निवडा">गाव निवडा</string>
+    <string name="प्लॉट_नं_निवडा">प्लॉट नं. निवडा</string>
+    <string name="सेव_करा">सेव करा</string>
+    <string name="bajarbhav">https://hellokrushi.com/wp-json/wp/v2/posts?categories=5</string>
+    <string name="फिल्टर_करा">फिल्टर करा</string>
+    <string name="फिल्टर_किंमतीनुसार_नुसार">फिल्टर किंमतीनुसार नुसार</string>
+    <string name="जास्तीत_जास्त_घेतले_जाणारे_शोध">जास्तीत जास्त घेतले जाणारे शोध:</string>
+    <string name="मागील_शोध">मागील शोध:</string>
+    <string name="please_login">लॉगिन करा !</string>
+    <string name="enter_mobile_no">तुमचा मोबाइल नं.</string>
+    <string name="by_continue_you_agree_to_our_privacy_policy">तुम्ही आमच्या गोपनीयता धोरणाला सहमती दर्शवता..</string>
+    <string name="about">आमच्या बद्दल</string>
+    <string name="for_more_details_contact_hellokrushi_com">अधिक माहिती साठी संपर्क करा : contact@hellokrushi.com</string>
+    <string name="bajar_bhav">बाजारभाव</string>
+    <string name="income_and_market_price_information">आवक व बाजारभाव माहिती</string>
+    <string name="agriculturally">शेतमालनिहाय</string>
+    <string name="according_to_market_committee">बाजार समिती निहाय भाव</string>
+    <string name="agricultural_district_wise">शेतमाल जिल्हा निहाय भाव</string>
+    <string name="district_wise">जिल्हा शेतमाल निहाय भाव</string>
+    <string name="according_to_the_private_market">खासगी बाजार निहाय</string>
+    <string name="direct_market_wise">थेट बाजार निहाय</string>
+    <string name="contact">आमच्याशी संपर्क साधा</string>
+    <string name="you_can_also_contact_us_on_social_media_below">तुम्ही आम्हाला खाली दिलेल्या सोशल मीडियावर सुद्धा संपर्क करू शकता.</string>
+    <string name="telegram">टेलेग्राम</string>
+    <string name="facebook">फेसबूक</string>
+    <string name="twitter">ट्वीटर</string>
+    <string name="youtube">यूट्यूब</string>
+    <string name="detailed_news">सविस्तर बातमी</string>
+    <string name="follow_us_to_get_updates_of_hello_krushi_news">हॅलो कृषि न्यूजचे अपडेटस् मिळवण्यासाठी आम्हाला फॉलो करा !</string>
+    <string name="breaking_news">ठळक बातम्या :</string>
+    <string name="satbara_utara">सातबारा उतारा</string>
+    <string name="zone">विभाग :</string>
+    <string name="name_of_zone">विभागाचे नाव</string>
+    <string name="choose_district">जिल्हा निवडा :</string>
+    <string name="edit_post">पोस्टमध्ये बदल करा</string>
+    <string name="write_post_caption">पोस्टची माहिती भरा</string>
+    <string name="upload">बदल करा</string>
+    <string name="edit_profile">प्रोफाइल बदल</string>
+    <string name="save">जतन करा</string>
+    <string name="enter_your_name">तुमचे नाव</string>
+    <string name="enter_your_age">तुमचे वय</string>
+    <string name="enter_your_contact_no">तुमचा संपर्क</string>
+    <string name="occupation">कामाचा प्रकार</string>
+    <string name="choose_taluka">तालुका निवडा</string>
+    <string name="choose_village">गांव निवडा</string>
+    <string name="register_the_farm">शेती रजिस्टर करा</string>
+    <string name="fill_in_information_about_your_farm">आपल्या शेतीविषयी माहिती भरा</string>
+    <string name="agricultural_area">शेती क्षेत्र</string>
+    <string name="write_agricultural_area">क्षेत्रफळ लिहा</string>
+    <string name="land_type">जमिनीचा प्रकार</string>
+    <string name="click_here_to_select_crop">पिक निवडण्यासाठी येथे क्लिक करा.</string>
+    <string name="choose_crop">पिक निवडा</string>
+    <string name="crop_name">शेताचे नाव</string>
+    <string name="date_of_planting">लागवडीची तारीख</string>
+    <string name="fill_in_the_date_of_planting">लागवड कधी केली ते भरा</string>
+    <string name="skip">स्कीप</string>
+    <string name="continue_now">पुढे चला</string>
+    <string name="verify_captcha">कॅप्चा सत्यापित कराa</string>
+    <string name="zone_name">विभागाचे नाव</string>
+    <string name="district">जिल्हा :</string>
+    <string name="district_name">जिल्ह्याचे नाव</string>
+    <string name="taluka">तालुका :</string>
+    <string name="taluka_name">तालुक्याचे नाव</string>
+    <string name="captcha_is_being_filled_automatically_please_wait_for_some_time">Captcha आपोआप भरला जात आहे, काही वेळ वाट पहावी.</string>
+    <string name="enter_captcha">कॅप्चा प्रविष्ट करा</string>
+    <string name="download_utara">डाउनलोड उतारा</string>
+    <string name="loading_information">माहिती मिळवत आहे...</string>
+    <string name="loading_captcha">कॅपचा मिळवत आहे...</string>
+    <string name="version">व्हर्जन</string>
+    <string name="aadarsh_patil">हेलो कृषी सर्व्हिसेस प्रा. लि.</string>
+    <string name="owner">मालक</string>
+    <string name="land_measurement">जमीन मोजणी</string>
+    <string name="select_the_corners_of_your_boundary">आपल्याकडच्या हद्दीची कोपरे निवडा</string>
+    <string name="calculate">मोजा</string>
+    <string name="area">क्षेत्रफळ :</string>
+    <string name="length">लांबी :</string>
+    <string name="more_info">अधिक माहिती</string>
+    <string name="search_results_for">साठी शोध परिणाम</string>
+    <string name="mahabhumilekh">महाभूमिलेख</string>
+    <string name="saatbara">सातबारा</string>
+    <string name="digital_saatbara">डिजिटल सातबारा</string>
+    <string name="bhu_naksha">भू-नकाशा</string>
+    <string name="e_chavdi">ई-चावडी</string>
+    <string name="land_records">भूमी अभिलेख</string>
+    <string name="land_market_value">जागेचे बाजारमूल्य</string>
+    <string name="home">होम</string>
+    <string name="community">संवाद</string>
+    <string name="shop">दुकान</string>
+    <string name="village">गांव :</string>
+    <string name="select_option">पर्याय निवडा :</string>
+    <string name="select_utara">उतारा निवडा :</string>
+    <string name="_7_12">७/१२</string>
+    <string name="_8a">८अ</string>
+    <string name="srv_no_g_no">सर्वे नंबर / गट नंबर</string>
+    <string name="first_name">पहिले नाव</string>
+    <string name="middle_name">मधील नाव</string>
+    <string name="surname">आडनाव</string>
+    <string name="complete_name">संपूर्ण नाव</string>
+    <string name="saatbara_note">टीप : जर आपले मधले नाव मिळत नसेल तर आपल्या मधल्यानावाची काही अक्षरे टाइप करून शोधा. (उदा. Abhishek साठी Abhi शोधा.)</string>
+    <string name="search">शोधा</string>
+    <string name="notification">नोटिफिकेशन</string>
+    <string name="notification_is_not_available">नोटिफिकेशन उपलब्ध नाही आहे...</string>
+    <string name="saved_products">सेव्ह प्रोडक्टस</string>
+    <string name="there_are_no_products_saved">कुठलाही प्रॉडक्ट सेव्ह नाही आहे...</string>
+    <string name="animal_husbandry">पशुपालन</string>
+    <string name="buy_and_sell_animals">पशू खरेदी विक्री</string>
+    <string name="crop_management">पिक व्यवस्थापन</string>
+    <string name="search_crop">पिक शोधा</string>
+    <string name="crop_management_facility_is_coming_soon_for_you">पिक व्यवस्थापन सुविधा लवकरच आपल्यासाठी सुरू होत आहे.</string>
+    <string name="clear">क्लियर</string>
+    <string name="village_name">गावाचे नाव</string>
+    <string name="not_available">उपलब्ध नाही आहे...</string>
+    <string name="out_of_stock">स्टॉक संपला</string>
+    <string name="product_service_name">उत्पादन/सेवेचे नाव</string>
+    <string name="quantity_available">उपलब्ध प्रमाण :</string>
+    <string name="place">ठिकाण :</string>
+    <string name="the_seller_s_information_is_as_follows">विक्रेत्याची माहिती खालील प्रमाणे</string>
+    <string name="user_name">वापरकर्ताचे नाव</string>
+    <string name="contact_no">संपर्क</string>
+    <string name="call_us">कॉल करा</string>
+    <string name="do_whatsapp">व्हाट्सअँप करा</string>
+    <string name="share">शेअर करा</string>
+    <string name="do_register">नोंदणी करा !</string>
+    <string name="male">पुरुष</string>
+    <string name="female">स्त्री</string>
+    <string name="your_contact">तुमचा संपर्क</string>
+    <string name="register_now">नोंद करा..</string>
+    <string name="you_have_not_saved_any_products">तुम्ही कुठलाही प्रॉडक्ट सेव्ह केलेला नाही आहे...</string>
+    <string name="setting">सेटिंग</string>
+    <string name="share_app">शेअर अँप</string>
+    <string name="share_with_your_friends_and_family">तुमच्या परिवार आणि मित्रांसोबत अँप शेअर करा.</string>
+    <string name="privacy_policy">प्रायवसी पॉलिसी</string>
+    <string name="if_you_have_any_query_you_can_view_our_privacy_policy">काही त्रुटि असल्यास आमची प्रायवसी पॉलिसी पाहू शकता...</string>
+    <string name="click_here_to_contact_us_and_give_your_feedback">आमच्याशी संपर्क करण्यासाठी कीव तुमचा फीडबॅक देण्यासाठी येथे क्लिक करा...</string>
+    <string name="who_are_we">आम्ही कोण आहोत..?</string>
+    <string name="app_info">अँपची माहिती</string>
+    <string name="version_and_app_owner_contact">व्हर्जन आणि अँप मालकाचा संपर्क...</string>
+    <string name="logout">लॉगआउट</string>
+    <string name="click_here_to_log_out_and_exit_the_app">लॉगआउट करून अँप बाहेर पडण्यासाठी येथे क्लिक क्लिक करा....</string>
+    <string name="complete_post">संपूर्ण पोस्ट</string>
+    <string name="no_comments_yet">अद्याप टिप्पण्या नाहीत...</string>
+    <string name="be_first_to_comment">टिप्पणी करण्यासाठी प्रथम व्हा</string>
+    <string name="read_comments">टिप्पण्या वाचा..</string>
+    <string name="add_comment">टिप्पणी करा</string>
+    <string name="add_products_services">उत्पादने/सेवा जोडा</string>
+    <string name="fill_out_the_information_below_to_add_your_products_or_services">आपली उत्पादने किंवा सेवा जोडण्यासाठी खालील माहिती भरा.</string>
+    <string name="select_the_type_of_product_or_service_below">खालीलपैकी उत्पादन किंवा सेवेचा प्रकार निवडा.</string>
+    <string name="product_or_service_name">उत्पादन किंवा सेवेचे नाव.</string>
+    <string name="write_more_information_about_the_product_service">उत्पादन/सेवेची अधिक माहिती लिहा</string>
+    <string name="unit">यूनिट</string>
+    <string name="how_much_is_available">किती प्रमाणात उपलब्ध आहे</string>
+    <string name="per_unit_rate">प्रति युनिट दर</string>
+    <string name="discounted_rate">डिस्काउंटेड दर</string>
+    <string name="how_much_rupees_will_you_pay_by_giving_discounted_rate">Discounted देऊन किती रुपये दर द्याल.?</string>
+    <string name="discount_in_percentage">डिस्काउंट टक्केवारीत</string>
+    <string name="click_here_to_upload_photos">फोटो अपलोड करण्यासाठी येथे करा</string>
+    <string name="submit">सबमिट करा --></string>
+    <string name="new_post">नवीन पोस्ट</string>
+    <string name="fill_in_the_post_information">पोस्टची माहिती भरा</string>
+    <string name="upload_now">अपलोड करा</string>
+    <string name="type_of_soil_water_road_arrangement_etc">(मातीचा प्रकार,पाण्याची,रस्त्याची व्यवस्ता आदी.)</string>
+    <string name="name_of_manufacturer">उत्पादकाचे नाव</string>
+    <string name="mobile_no_of_manufacturer">उत्पादकचा मोबाइल नंबरr</string>
+    <string name="where_is_the_land_select_village_taluka_district">जमीन कुठे आहे.? गाव/तालुका/जिल्हा निवडा.</string>
+    <string name="select_location">लोकेशन जोडा</string>
+    <string name="profile">प्रोफाइल</string>
+    <string name="name">नाव</string>
+    <string name="city">गाव</string>
+    <string name="my_farm">माझी शेती</string>
+    <string name="enable_location">लोकेशन सुरू करा</string>
+    <string name="products">उत्पादने</string>
+    <string name="login">लॉगिन !</string>
+    <string name="fill_six_digit_otp_no">सहा अंकी OTP नं. टाका</string>
+    <string name="choose_zone">विभाग निवडा :</string>
+    <string name="your_farm">तुमची शेती</string>
+    <string name="register_your_farm_today">आजच शेती रजिस्टर करा</string>
+    <string name="weather">हवामान</string>
+    <string name="scheme">योजना</string>
+    <string name="detailed_scheme">सविस्तर योजना</string>
+    <string name="apply_now">अर्ज करा</string>
+    <string name="choose_crop_category">पिकाचा प्रकार निवडा</string>
+    <string name="do_you_want_to_delete_this_item">तुम्हाला ही वस्तु डिलीट करायची आहे का?</string>
+    <string name="yes">होय</string>
+    <string name="no">नाही</string>
+    <string name="bajar_samiti">बाजार समिती</string>
+    <string name="private_market">खासगी समिती</string>
+    <string name="result_for_pin_code">पिन कोडसाठी परिणाम</string>
+    <string name="farmers_own_shop">शेतकऱ्यांचे आपले दुकान</string>
+    <string name="shetmaal">शेतमाल</string>
+    <string name="bhadetatvavar_seva">भाडेतत्वावर सेवा</string>
+    <string name="khat_dukan_krushi_kendra">कृषी सेवा केंद्र - कीटकनाशक,खते</string>
+    <string name="ropvatika">रोपवाटिका</string>
+    <string name="sendriya_jaivik_khate">सेंद्रिय व जैविक खते</string>
+    <string name="avjare_vahane_irrigation">अवजारे, वाहने व इरीगेशन</string>
+    <string name="jamin_kharedi_vikri">जमीन खरेदी व विक्री</string>
+    <string name="prani_khari_vikri">प्राणी खरेदी व विक्री</string>
+    <string name="majur_kamgar_chitboy">मजूर कामगार व चिटबॉय</string>
+    <string name="plumber_wiremen">प्लंबर व वायरमन</string>
+    <string name="pashu_chikitsak">पशू चिकित्सक</string>
+    <string name="poultry_farm">पोल्ट्री फार्म</string>
+    <string name="sheli_mendhi_palan">शेळी व मेंढी पालन</string>
+    <string name="dugdh_vyavsay">दुग्ध व्यवसाय</string>
+    <string name="bi_biyane_kharedi_vikri">बी-बियाणे खरेदी व विक्री</string>
+    <string name="shetipurak_vyavsay">शेतीपुरक व्यवसाय</string>
+    <string name="shetivishayak_seva">शेतीविषयक सेवा</string>
+    <string name="krushi_prakriya_udyog">कृषि प्रक्रिया उद्योग</string>
+    <string name="krushi_paryatan_kendra">कृषि पर्यटन केंद्र</string>
+    <string name="please_enable_location_to_view_products">उत्पादने पाहण्यासाठी कृपया लोकेशन सुरू करा...</string>
+    <string name="itar_vyavsay">इतर व्यवसाय</string>
+    <string name="news">बातम्या</string>
+    <string name="more">अधिक</string>
+    <string name="rajkaran">राजकारण</string>
+    <string name="financial">आर्थिक</string>
+    <string name="click_here_to_see_the_next_weather_forecast">पुढील हवामानाचे अंदाज पाहण्यासाठी येथे क्लिक करा..</string>
+    <string name="refresh_weather">हवामान रीफ्रेश करा</string>
+    <string name="available_services">उपलब्ध सेवा</string>
+    <string name="krushi_batmya">कृषि बातम्या</string>
+    <string name="krushi_yojna">कृषि योजना</string>
+    <string name="jamin_mojni">जमीन मोजणी</string>
+    <string name="pik_vyavasthapan">पीक व्यवस्थापन</string>
+    <string name="pashu_palan">पशूपालन</string>
+    <string name="hawaman">हवामान</string>
+    <string name="saatbara_bhu_naksha">सातबारा व भू-नकाशा</string>
+    <string name="agriculture_related_updates">शेती विषयक अपडेटस्</string>
+    <string name="no_search_history">सर्च हिस्टरी नाही.</string>
+    <string name="out_of_date_txt">आम्ही नवीन वैशिष्ट्ये सादर केली आहेत, \nकृपया तुमचे ॲप अपडेट करा.</string>
+    <string name="update">अपडेट</string>
+    <string name="please_enter_pin_code">कृपया पिन कोड प्रविष्ट करा</string>
+    <string name="report_post">पोस्टची तक्रार करा</string>
+    <string name="delete_post">पोस्ट डिलीट करा</string>
+    <string name="do_you_really_want_to_quit">तुम्हाला नक्की बाहेर पडायचा आहे का?</string>
+    <string name="report">तक्रार दाखल करा</string>
+    <string name="reason_for_reporting_this_post">या पोस्टची तक्रार करण्याचे कारण?</string>
+    <string name="this_post_is_spam">ही पोस्ट स्पॅम आहे.</string>
+    <string name="this_post_is_inappropriate">ही पोस्ट अयोग्य आहे.</string>
+    <string name="saatbara_is_loading_please_wait">सातबारा लोड होत आहे, कृपया प्रतीक्षा करा....</string>
+    <string name="read_more">...अधिक वाचा</string>
+    <string name="application_is_under_maintenance">अँप मेंटेनेंस मध्ये आहे...</string>
+    <string name="select_unit">यूनिट निवडा</string>
+    <string name="hectare_ha">हेक्टर(ha)</string>
+    <string name="acre_ac">एकर(ac)</string>
+    <string name="delete">डिलीट</string>
+    <string name="meter">मीटर</string>
+    <string name="kilometer">किलोमीटर</string>
+    <string name="feet">फूट</string>
+    <string name="edit">एडिट</string>
+    <string name="view_bajar_bhav">बाजारभाव पहा</string>
+    <string name="change_language">भाषा बदला</string>
+    <string name="choose_language">भाषा निवडा</string>
+    <string name="click_here_to_change_language">भाषा बदलण्यासाठी येथे क्लिक करा.</string>
+    <string name="please_wait">कृपया प्रतीक्षा करा.</string>
+    <string name="registration_click_here"><![CDATA[जर तुम्ही अगोदर नोंदणी केली नसेल तर रजिस्ट्रेशन साठी <u>येथे क्लिक</u> करा.]]></string>
+    <string name="login_click_here_txt"><![CDATA[जर तुम्ही अगोदर नोंदणी केली असेल तर लॉगिन साठी <u>येथे क्लिक</u> करा.]]></string>
+    <string name="allow">परवानगी द्या</string>
+    <string name="please_give_permission_to_access_your_storage">कृपया तुमचे स्टोरेजचा वापर करण्याची परवानगी द्या.</string>
+    <string name="verify_otp_number">ओटीपी नंबर तपासा</string>
+    <string name="enter_otp">ओटीपी लिहा</string>
+    <string name="create_an_account_to_get_registered">नोंदणी करण्यासाठी खाते उघडा.</string>
+    <string name="choose_type">प्रकार निवडा</string>
+    <string name="choose_division">विभाग निवडा :</string>
+    <string name="caption">अधिक माहिती</string>
+    <string name="upload_image">फोटो निवडा</string>
+    <string name="click_here_to_select_file">फोटो निवडण्यासाठी येथे क्लिक करा..</string>
+    <string name="write_caption_here">येथे अधिक माहिती लिहा...</string>
+    <string name="click_below_button_to_login_with_google">गूगलने लॉगिन करण्यासाठी खाली दिलेल्या बटन वर क्लिक करा.</string>
+    <string name="welcome_back">वेलकम...!</string>
+    <string name="submit_details">पुढे जा</string>
+    <string name="buy_now">विकत घ्या</string>
+    <string name="shop_name">Shop Name</string>
+    <string name="enter_shop_name">दुकानाचे नाव भरा</string>
+    <string name="shop_owner_name">दुकान मालकाचे नाव</string>
+    <string name="enter_shop_owner_name">दुकान मालकाचे नाव भरा</string>
+    <string name="shop_description">दुकानाची माहिती</string>
+    <string name="enter_shop_description">दुकानाची माहिती भरा</string>
+    <string name="shop_email">दुकानाचा ईमेल</string>
+    <string name="whatsapp_no">व्हॉट्सअप नंबर</string>
+    <string name="enter_contact">मोबाईल नंबर भरा</string>
+    <string name="enter_whatsapp">व्हॉट्सअप नंबर भरा</string>
+    <string name="enter_video_url">वीडियोचा URL भरा</string>
+    <string name="video_url">वीडियोचा URL(ऑप्शनल)</string>
+    <string name="view_shop">दुकान बघा</string>
+    <string name="shop_details">दुकानाची माहिती</string>
+    <string name="add_shop">दुकान बनवा</string>
+    <string name="edit_shop_profile">दुकानाची माहिती एडिट करा</string>
+    <string name="you_ve_no_leads_till_now">कुठलीही माहिती उपलब्ध नाही...</string>
+    <string name="facebook_url_optional">फेसबुक URL(ऑप्शनल)</string>
+    <string name="enter_facebook_url">फेसबुक URL भरा</string>
+    <string name="instagram_url_optional">इन्स्टाग्राम URL(ऑप्शनल)</string>
+    <string name="enter_shop_email">दुकानाचा ईमेल भरा</string>
+    <string name="enter_shop_address">दुकानाचा पत्ता लिहा</string>
+    <string name="shop_address">दुकानाचा पत्ता</string>
+    <string name="click_here_to_select_cover_image">कव्हर फोटो सेलेक्ट करण्यासाठी येथे क्लिक करा..</string>
+    <string name="enter_instagram_url">इन्स्टाग्राम URL भरा</string>
+    <string name="more_graphics">अधिक ग्राफ़िक्स</string>
+    <string name="category_name">कॅटेगरीचे नाव</string>
+    <string name="download">डाउनलोड</string>
+    <string name="graphics">ग्राफ़िक्स</string>
+    <string name="edit_content">माहिती एडिट करा</string>
+    <string name="explore">सर्व प्रकार</string>
+    <string name="see_more">अधिक पाहा</string>
+    <string name="change_image">फोटो बदला</string>
+    <string name="register_yourself_and_create_your_account">नोंदणी करा आणि तुमचे अकाऊंट तयार करा.</string>
+    <string name="_8_a_utara">8 अ उतारा</string>
+    <string name="_7_12_utara">7/12 उतारा</string>
+    <string name="digital_7_12_utara">डिजिटल 7/12 उतारा</string>
+    <string name="ferfar_prat">फेरफार प्रत</string>
+    <string name="malmatta_patrak_utara">मालमत्ता पत्रक उतारा</string>
+    <string name="_7_12_utara_e_application">7/12 उतारा: E-Application</string>
+    <string name="milkat_patrika_ferfar_arj">मिळकत पत्रिका फेरफार अर्ज</string>
+    <string name="ferfar_sthiti">फेरफार स्थिती</string>
+    <string name="know_your_adhikar_kshetra">अधिकार क्षेत्राची माहिती</string>
+    <string name="pralambit_diwani_court_case">प्रलंबित दिवाणी कोर्ट केस</string>
+    <string name="abhilekh_padtalni">अभिलेख पडताळणी</string>
+    <string name="e_abhilekh">ई: अभिलेख</string>
+    <string name="e_mojni">ई-मोजणी</string>
+    <string name="e_nakasha_bhu_nakasha">ई-नकाशा/भू-नकाशा</string>
+    <string name="e_chawdi">ई-चावडी</string>
+    <string name="e_crop_inspection">ई-पीक निरीक्षण</string>
+    <string name="mahabhumi_api">महाभूमी API</string>
+    <string name="e_chawdi_mahsul_bharna">ई-चावडी महसूल भरणा</string>
+    <string name="add_new_farm">नवीन शेत नोंदवा</string>
+    <string name="no_farm_added_please_add_your_farm">तुम्ही शेत नोंदवलेले नाही आहे, कृपया नवीन शेत नोंदवा.</string>
+    <string name="contact_number_must_be_10_digits">येथे १० अंकी मोबाईल नंबर टाकाव.</string>
+    <string name="please_choose_your_profile_type">कृपया तुमचा प्रोफाइल टाइप निवडा.!</string>
+    <string name="please_select_district">कृपया जिल्हा निवडा.</string>
+    <string name="please_select_state">कृपया राज्य निवडा.</string>
+    <string name="please_select_taluka">कृपया तालुका निवडा.</string>
+    <string name="please_select_village">कृपया गाव निवडा.</string>
+    <string name="please_enter_your_address">कृपया पत्ता लिहा.</string>
+    <string name="profile_is_updated">प्रोफाइल अपडेट झाली आहे...</string>
+    <string name="please_select_crop">कृपया पिक निवडा.!</string>
+    <string name="your_selected_crop">तुम्ही निवडलेले पिक</string>
+    <string name="information_not_submitted_please_refill_the_info">माहिती जमा नाही झाली, कृपया पुन्हा प्रयत्न करा..</string>
+    <string name="information_submitted">माहिती जमा..</string>
+    <string name="sq_mt">चौ.मी</string>
+    <string name="sq_km">चौ.किलोमीटर</string>
+    <string name="sq_ft">चौ.फूट</string>
+    <string name="sq_yard">चौ.यार्ड</string>
+    <string name="sq_mile">चौ.मैल</string>
+    <string name="guntha">"गुंठा"</string>
+    <string name="bigha">बिघा</string>
+    <string name="you_are_here">" तुम्ही इथे आहात.!"</string>
+    <string name="please_enter_valid_mobile_number">कृपया वैध मोबाईल नंबर लिहा.</string>
+    <string name="politics">राजकारण</string>
+    <string name="government_schemes">सरकारी योजना</string>
+    <string name="success_story">यशोगाथा</string>
+    <string name="economic">आर्थिक</string>
+    <string name="technology">तंत्रज्ञान</string>
+    <string name="crops">पीक लागवड</string>
+    <string name="animal_farming">पशुधन</string>
+    <string name="fruits">फलोत्पादन</string>
+    <string name="agro_business">कृषि व्यवसाय</string>
+    <string name="please_turn_on_the_gps">कृपया जीपीएस लोकेशन ऑन करा.!</string>
+    <string name="name_is_required">कृपया नाव लिहा</string>
+    <string name="contact_number_is_required">कृपया मोबाईल नंबर लिहा.</string>
+    <string name="address_is_required">कृपया पत्ता लिहा.</string>
+    <string name="km_distance">" किमी अंतरावर"</string>
+    <string name="less_than_1_km_distance">१ किमी पेक्षा कमी अंतरावर</string>
+    <string name="please_select_gender">कृपया लिंग निवडा.!</string>
+    <string name="commented_on_your_post">"तुमच्या पोस्ट वर कमेंट केली आहे, "</string>
+    <string name="liked_your_post">"लाइक केलेले आहे "</string>
+    <string name="day_ago"> दिवस आधी</string>
+    <string name="hour_ago"> तास अगोदर</string>
+    <string name="a_seconds_ago">काही सेकंड्स आधी</string>
+    <string name="minutes_ago">काही मिनिट्स पूर्वी</string>
+    <string name="cost_per">दर प्रति </string>
+    <string name="discounted_cost_per">डिस्काउंटेड दर प्रति</string>
+    <string name="discounted_cost_per_unit">डिस्काउंटेड दर प्रति यूनिट</string>
+    <string name="latitude">अक्षांश: </string>
+    <string name="longitude">,\n\nरेखांश: </string>
+    <string name="if_you_ve_not_registered_yet_then_u_click_here_u_to_get_registered"><![CDATA[जर तुम्ही अगोदर नोंदणी केली नसेल तर रजिस्ट्रेशन साठी <u>येथे क्लिक</u> करा.]]></string>
+    <string name="monday">सोमवार, </string>
+    <string name="tuesday">"मंगळवार, "</string>
+    <string name="wednesday">"बुधवार, "</string>
+    <string name="thursday">"गुरुवार, "</string>
+    <string name="friday">"शुक्रवार, "</string>
+    <string name="saturday">"शनिवार, "</string>
+    <string name="sunday">"रविवार, "</string>
+    <string name="january_weather">" जानेवारीचे हवामान :"</string>
+    <string name="february_weather">" फेब्रुवरीचे हवामान :"</string>
+    <string name="march_weather">" मार्चचे हवामान :"</string>
+    <string name="april_weather">" एप्रिलचे हवामान :"</string>
+    <string name="may_weather">" मे चे हवामान :"</string>
+    <string name="june_weather">" जुनचे हवामान :"</string>
+    <string name="july_weather">" जुलैचे हवामान :"</string>
+    <string name="august_weather">" ऑगस्टचे हवामान :"</string>
+    <string name="september_weather">" सप्टेंबरचे हवामान :"</string>
+    <string name="october_weather">" ऑक्टोबरचे हवामान :"</string>
+    <string name="november_weather">" नोव्हेंबरचे हवामान :"</string>
+    <string name="december_weather">" डिसेंबरचे हवामान :"</string>
+    <string name="price">"किंमत: "</string>
+    <string name="discounted_price">"किमतीत सुट: "</string>
+    <string name="do_you_really_want_to_delete_post">तुम्हाला ही पोस्ट नक्की डिलीट करायची आहे का?</string>
+    <string name="teh">" | ता: "</string>
+    <string name="do_you_want_to_delete_farm">तुम्हाला शेती डिलीट करायची आहे ..?</string>
+    <string name="cloudy">ढगाळ वातावरण</string>
+    <string name="mostly_sunny">लख्ख सूर्यप्रकाश</string>
+    <string name="heavy_rain">वादळी पाऊस</string>
+    <string name="light_sprinkles">रिमझिम पाऊस</string>
+    <string name="min">"कि.: "</string>
+    <string name="max">"क.: "</string>
+    <string name="km_hr">" कि.मी./तास"</string>
+    <string name="humidity">" % आद्रता"</string>
+    <string name="after">" वाजेनंतर"</string>
+    <string name="information_about_market_inflows_and_market_prices_in_terms_of_agricultural_commodities">शेतमाल निहाय बाजारातील आवक व बाजार भाव बाबत माहीती</string>
+    <string name="agri_goods">"शेतमाल : "</string>
+    <string name="market_committee">"बाजार समिती : "</string>
+    <string name="private_market_comitee">"खाजगी बाजार : "</string>
+    <string name="permit_holder">"परवाना धारक : "</string>
+    <string name="information_about_the_arrivals_and_market_prices_in_the_wholesale_market_according_to_the_market_committee">बाजार समिती निहाय घाऊक बाजारातील आवक व बाजार भाव बाबत माहीती</string>
+    <string name="information_about_arrivals_and_market_prices_of_agricultural_products_district_wise_in_the_wholesale_market">शेतमाल जिल्हा निहाय घाऊक बाजारातील आवक व बाजार भाव बाबत माहीती</string>
+    <string name="information_about_the_arrivals_and_market_prices_in_the_wholesale_market_district_wise">जिल्हा शेतमाल निहाय घाऊक बाजारातील आवक व बाजार भाव बाबत माहीती</string>
+    <string name="purchases_made_by_direct_license_holders_and_rates_commodity_wise">थेट परवाना धारकांनी केलेली खरेदी व दर - शेतमाल निहाय</string>
+    <string name="purchases_made_directly_by_license_holders_and_rates_license_holder_wise">थेट परवाना धारकांनी केलेली खरेदी व दर - परवाना धारक निहाय</string>
+    <string name="inflows_and_market_prices_in_private_market_in_terms_of_agricultural_commodities">शेतमाल निहाय खाजगी बाजारातील आवक व बाजारभाव</string>
+    <string name="information_about_private_market_wise_income_and_market_price">खाजगी बाजार निहाय आवक व बाजार भाव बाबत माहीती</string>
+    <string name="date">दिनांक</string>
+    <string name="scale">परिमाण</string>
+    <string name="inflow">आवक</string>
+    <string name="rate">दर</string>
+    <string name="company">कंपनी</string>
+    <string name="min_rate">किमान दर</string>
+    <string name="max_rate">कमाल दर</string>
+    <string name="avg_rate">सर्वसाधारण दर</string>
+    <string name="type">जात/प्रत</string>
+    <string name="please_select_a_division">कृपया विभाग निवडा.</string>
+    <string name="address_line_1_is_required">पत्ता टाकणे बंधनकारक</string>
+    <string name="pincode_is_required">पिनकोड टाकणे बंधनकारक</string>
+    <string name="mobile_number_is_required">मोबाईल नंबर टाकणे बंधनकारक</string>
+    <string name="for_per">"प्रति "</string>
+    <string name="please_enter_a_valid_farm_area">कृपया वैध शेती क्षेत्र टाकणे.</string>
+    <string name="shop_name_is_required">दुकानाचे नाव आवश्यक आहे</string>
+    <string name="founder_s_name_is_required">संस्थापकाचे नाव आवश्यक आहे</string>
+    <string name="description_is_required">माहिती आवश्यक आहे</string>
+    <string name="whatsapp_number_is_required">व्हॉट्सअप नंबर टाकणे आवश्यक आहे</string>
+    <string name="whatsapp_number_must_be_10_digits">व्हॉट्सअप नंबर १० अंकी असणे आवश्यक आहे</string>
+    <string name="please_select_a_logo_for_shop">कृपया दुकानसाठी लोगो सेलेक्ट करा</string>
+    <string name="please_select_a_location">कृपया जागा निवडा</string>
+    <string name="to_know_the_current_weather_please_turn_on_location_service_and_then_click_on_refresh_weather_button">हवामान जाणून घेण्यासाठी कृपया लोकेशन चालू करा आणि वरील Refresh Weather ह्या बटणावर क्लिक करा.</string>
+    <string name="humidity_per">"आर्द्रता : "</string>
+    <string name="weather_city">"शहर : "</string>
+    <string name="wind_speed">"वाऱ्याची गती : "</string>
+    <string name="are_you_sure_you_want_to_delete_this_farm">तुमची खात्री आहे की तुम्ही हे फार्म डिलीट करू इच्छिता?</string>
+    <string name="cancel">रद्द करा</string>
+    <string name="day_of_showing">" पेरणी ची दिनांक"</string>
+    <string name="showing_today">पेरणी आज</string>
+    <string name="days_of_showing">" पेरणीचे दिवस"</string>
+    <string name="corresponding_data_is_not_available">संबंधित डेटा उपलब्ध नाही..!</string>
+    <string name="farm_unlocked_successfully">शेत यशस्वीरित्या अनलॉक केले!</string>
+    <string name="failed_to_unlock_farm">फार्म अनलॉक करण्यात अयशस्वी!</string>
+    <string name="please_select_an_image_first">कृपया एक फोटो निवडा</string>
+    <string name="comment_cannot_be_empty">कृपया प्रश्न लिहावा</string>
+    <string name="contact_details">संपर्काची माहिती:</string>
+    <string name="address_details">पत्ता तपशील:</string>
+    <string name="address_line_1">पत्ता ओळ 1</string>
+    <string name="address_line_2_optional">पत्ता ओळ 2 (पर्यायी)</string>
+    <string name="add_new_address">नवीन पत्ता जोडा</string>
+    <string name="add_complete_address_for_submitting_enquiry">चौकशी सबमिट करण्यासाठी पूर्ण पत्ता जोडा.</string>
+    <string name="add_logo">लोगो जोडा</string>
+    <string name="please_select_the_agricultural_product">कृपया कृषी उत्पादन निवडा</string>
+    <string name="agricultural_product">शेतमाल निहाय बाजारभाव</string>
+    <string name="view">पहा</string>
+    <string name="please_select_your_preferable_language_option">कृपया तुमचा सोयीस्कर भाषा पर्याय निवडा</string>
+    <string name="marathi_language">मराठी भाषा</string>
+    <string name="english_language">English Language</string>
+    <string name="drone_service_confirmation">ड्रोन सेवा पुष्टीकरण</string>
+    <string name="you_can_book_drone_for_agricultural_use">कृषी वापरासाठी तुम्ही ड्रोन बुक करू शकता.</string>
+    <string name="farm_details">शेतीचा तपशील:</string>
+    <string name="add_new_change_details">नवीन / बदल तपशील जोडा +</string>
+    <string name="_1_item_selected_for_order">ऑर्डरसाठी 1 आयटम निवडला गेला आहे</string>
+    <string name="bill_summery_1_item">बिल सारांश (1 आयटम)</string>
+    <string name="total_mrp">एकूण MRP</string>
+    <string name="discount_on_mrp">MRP वर सूट</string>
+    <string name="conveience_fee">सुविधा शुल्क</string>
+    <string name="free">मोफत</string>
+    <string name="sub_total">एकूण:</string>
+    <string name="crop_calender">क्रॉप कॅलेंडर</string>
+    <string name="crop_details">पीक तपशील</string>
+    <string name="land">जमीन</string>
+    <string name="season_time_of_sowing">हंगाम/ पेरणीची वेळ</string>
+    <string name="land_preparation">जमिनीची तयारी</string>
+    <string name="sowing_distance">पेरणीचे अंतर</string>
+    <string name="seeding_process">बीजप्रक्रिया</string>
+    <string name="intercrops">आंतरपिके</string>
+    <string name="manure_management">खत व्यवस्थापन</string>
+    <string name="spraying_of_soluble_fertilizers">विद्राव्य खतांची फवारणी</string>
+    <string name="micronutrients">सूक्ष्म अन्नद्रव्ये</string>
+    <string name="weed_control_intercropping">तण नियंत्रण /आंतरमशागत</string>
+    <string name="mulsthani_water_conservation">मुलस्थानी जलसंधारण</string>
+    <string name="water_management">पाणी व्यवस्थापन</string>
+    <string name="collection_and_storage">वेचणी व साठवण</string>
+    <string name="please_enter_your_contact_details_in_order_to_login_account">खाते लॉग इन करण्यासाठी कृपया आपले संपर्क तपशील प्रविष्ट करा.</string>
+    <string name="please_enter_six_digit_otp_number_sent_on_your_registered_mobile_number">कृपया तुमच्या नोंदणीकृत मोबाईल नंबरवर पाठवलेला सहा अंकी ओटीपी क्रमांक टाका.</string>
+    <string name="remaining_time_30_sec">उर्वरित वेळ: 30 से</string>
+    <string name="satellite_service">शक्तिमान \nसेवा</string>
+    <string name="drone_service">कृषी ड्रोन सेवा</string>
+    <string name="our_services">आमच्या सेवा</string>
+    <string name="youtube_channel">यूट्यूब चैनल</string>
+    <string name="e_paper">ई-पेपर</string>
+    <string name="view_leads">लीड्स पहा</string>
+    <string name="crop_health">पीक आरोग्य</string>
+    <string name="more_images">अधिक प्रतिमा</string>
+    <string name="detail_video">तपशीलवार व्हिडिओ</string>
+    <string name="more_videos">आणखी व्हिडिओ</string>
+    <string name="shop_address_add"></string>
+    <string name="data_not_available">डेटा उपलब्ध नाही</string>
+    <string name="irrigation_data">सिंचन डेटा</string>
+    <string name="method">पद्धत</string>
+    <string name="gross_irrigation">सकल सिंचन</string>
+    <string name="irrigation_frequency">सिंचन वारंवारता</string>
+    <string name="image_advisory">प्रतिमा सल्ला</string>
+    <string name="no_image_advisory_found_if_you_have_any_query_you_can_click_below_button">कोणतीही इमेज ॲडव्हायझरी आढळली नाही, तुम्हाला काही प्रश्न असल्यास तुम्ही खाली + बटण क्लिक करू शकता.</string>
+    <string name="farm_name">शेतीचे नाव</string>
+    <string name="crop_type">पीकाचा प्रकार</string>
+    <string name="farm_area">शेतीचे क्षेत्र</string>
+    <string name="crop_age">पीकाचे वय</string>
+    <string name="sowing_date">पेरणीची तारीख</string>
+    <string name="registration_date">नोंदणी दिनांक</string>
+    <string name="location">स्थान</string>
+    <string name="soil_health">मातीचे आरोग्य</string>
+    <string name="soil_moisture">माती ओलावा</string>
+    <string name="irrigation">सिंचन</string>
+    <string name="pest_and_disease_forewarning">कीटक आणि रोग पूर्वसूचना</string>
+    <string name="weather_forecast">हवामान अंदाज</string>
+    <string name="soil_health_report">माती आरोग्य अहवाल</string>
+    <string name="pest_management">किड व्यवस्थापन :</string>
+    <string name="pest_name">किडी/आजाराची माहिती</string>
+    <string name="pesticides">नियंत्रणाचे उपाय :</string>
+    <string name="prevention">प्रतिबंधात्मक उपाय :</string>
+    <string name="description">माहिती:</string>
+    <string name="enter_farm_area">शेतीचे क्षेत्र :</string>
+    <string name="minimum_1_acre_is_required">किमान २ एकर आवश्यक</string>
+    <string name="in_acres">एकूण किती क्षेत्रात फवारणी करायची आहे? (एकर मध्ये)</string>
+    <string name="select_search_crop">पीक निवडा</string>
+    <string name="variety">जाती</string>
+    <string name="enter_your_address">पत्ता लिहा</string>
+    <string name="registration_description" >तुमच्या पिकाला योग्य मूल्य मिळण्यासाठी तुमच्या शेताची नोंदणी करा आणि नोंदणीनंतर अधिक फायदे मिळवा.</string>
+    <string name="personal_frame">वैक्तिक फ्रेम्स</string>
+    <string name="business_frame">व्यावसायिक फ्रेम्स</string>
+    <string name="sell_animals">पशू विक्री</string>
+    <string name="buy_animals">पशू खरेदी</string>
+    <string name="package_details">पॅकेज तपशील</string>
+    <string name="features">वैशिष्ट्ये :</string>
+    <string name="distance">अंतर :</string>
+    <string name="customers_queries">ग्राहकांचे प्रश्न</string>
+    <string name="payment">पेमेंट</string>
+    <string name="unlock_premium_features">प्रीमियम वैशिष्ट्ये अनलॉक करा</string>
+    <string name="pro">प्रो</string>
+    <string name="farm_id">फार्म आयडी:</string>
+    <string name="area_of_farm">शेताचे क्षेत्रफळ:</string>
+    <string name="including_18_gst">18% GST सह</string>
+    <string name="get_soil_moisture_crop_health">- जमिनीत ओलावा, पीक आरोग्य मिळवा.</string>
+    <string name="image_advisory_1">- फोटोद्वारे कृषी डॉक्टरांचा सल्ला.</string>
+    <string name="get_soil_health_report">- माती आरोग्य अहवाल मिळवा.</string>
+    <string name="get_weather_forecast">- हवामान अंदाज मिळवा.</string>
+    <string name="get_crop_calender">- क्रॉप कॅलेंडर मिळवा.</string>
+    <string name="details_of_pest_and_disease">- कीटक आणि रोग तपशील.</string>
+    <string name="priority_call_support">- कॉलवर समाधान मिळवा.</string>
+    <string name="valid_for_six_months">- सहा महिन्यांसाठी वैध.</string>
+    <string name="details">माहिती</string>
+    <string name="phone_8806336033">फ़ोन: 8806336033</string>
+    <string name="email_contact_hellokrushi_com">ईमेल: contact@hellokrushi.com</string>
+    <string name="website_www_hellokrushi_com">वेबसाइट: www.hellokrushi.com</string>
+    <string name="pay">पैसे भरा</string>
+    <string name="plot_no">भूखंड क्र.</string>
+    <string name="no_shop_added_please_add_your_shop">कोणतेही दुकान जोडले नाही, कृपया तुमचे दुकान जोडा.</string>
+    <string name="update_shop">दुकान अपडेट करा</string>
+    <string name="to_update_shop_info_click_update_button">दुकानाची माहिती अपडेट करण्यासाठी अपडेट बटणावर क्लिक करा.</string>
+    <string name="fill_out_the_links_below_to_update_shop_social_media_links">शॉप सोशल मीडिया लिंक अपडेट करण्यासाठी खालील लिंक भरा.</string>
+    <string name="shop_contact">दुकान संपर्क</string>
+    <string name="enter_youtube_url">यूट्यूब URL भरा</string>
+    <string name="upload_image_advisory">प्रतिमा सल्ला अपलोड करा</string>
+    <string name="enter_your_comment_here">तुमची प्रतिक्रिया इथे द्या...</string>
+    <string name="today">आज</string>
+    <string name="upcoming_weather">आगामी हवामान</string>
+    <string name="submit_lead">लीड सबमिट करा</string>
+    <string name="enter_farm_name">शेताचे नाव भरा</string>
+    <string name="add_text">मजकूर जोडा</string>
+    <string name="enter_text_to_change">बदलण्यासाठी मजकूर प्रविष्ट करा</string>
+    <string name="user_details">वापरकर्त्याची माहिती</string>
+    <string name="address">पत्ता </string>
+    <string name="symptoms">लक्षणे</string>
+    <string name="affected_part">प्रभावित भाग</string>
+    <string name="mode_of_spread">प्रसार माध्यम</string>
+    <string name="stage_of_infection">संक्रमणाचा टप्पा</string>
+    <string name="pathogen">रोगकारक</string>
+    <string name="solution">उपाय</string>
+    <string name="thank_you">धन्यवाद !!</string>
+    <string name="thank_you_your_request_has_been_submitted_our_team_will_contact_surely">धन्यवाद! तुमची विनंती सबमिट केली गेली आहे, आमची टीम नक्कीच संपर्क करेल.</string>
+    <string name="okay">ठीक आहे</string>
+    <string name="product_filter">प्रोडक्ट फिल्टर</string>
+    <string name="disease_solution">रोग उपाय</string>
+    <string name="disease_name">रोगाचे नाव</string>
+    <string name="nutrient_deficiency">पोषक तत्वांची कमतरता</string>
+    <string name="nutrient_management">पोषक व्यवस्थापन</string>
+    <string name="pest_solution">कीटक उपाय</string>
+    <string name="successful">यशस्वी...</string>
+    <string name="your_query_has_been_submitted_successfully_our_advisory_team_will_study_it_and_will_get_back_to_you_as_soon_as_possible">तुमची क्वेरी यशस्वीरित्या सबमिट केली गेली आहे, आमची सल्लागार टीम त्याचा अभ्यास करेल आणि शक्य तितक्या लवकर तुमच्याशी संपर्क साधेल...</string>
+    <string name="links_are_updated_successfully">लिंक्स यशस्वीरित्या अपडेट केले आहेत.....</string>
+    <string name="go_to_shop">दुकानात जा</string>
+    <string name="no_active_plan">प्रीमियम मेंबरशीप घ्या</string>
+    <string name="you_have_no_active_plan_if_you_want_to_use_this_feature_you_need_to_purchase_satellite_plan_or_shop_plan">ग्राफिक्स सेवा केवळ प्रीमियम मेंबर्सकरता उपलब्ध आहे. तुम्हाला याचा लाभ घ्यायचा असेल तर खालीलपैकी कोणतीही एक सेवा सक्रिय करावी लागेल.</string>
+    <string name="congratulation">अभिनंदन...</string>
+    <string name="congratulation_your_is_payment_successful">अभिनंदन तुमचे पेमेंट यशस्वी झाले.....</string>
+    <string name="attention">लक्ष द्या...</string>
+    <string name="please_select_which_profile_you_want_to_update_personal_profile_or_shop_profile">कृपया तुम्हाला वैयक्तिक प्रोफाइल किंवा शॉप प्रोफाइल अपडेट करायचे असलेले प्रोफाइल निवडा....</string>
+    <string name="service_name">सेवेचे नाव</string>
+    <string name="for_solutions_please_contact_us_or_purchase_pro_service">उपायांसाठी, कृपया आमच्याशी संपर्क साधा किंवा प्रो सेवा खरेदी करा</string>
+    <string name="congratulation_your_shop_ready_now_you_can_explore_it">अभिनंदन तुमचे दुकान तयार आहे, आता तुम्ही ते एक्सप्लोर करू शकता...</string>
+    <string name="customer_message">ग्राहक संदेश</string>
+    <string name="if_you_wish_you_can_also_register_for_our_satellite_service_and_avail_the_following_services">तुमची इच्छा असल्यास, तुम्ही आमच्या उपग्रह सेवेसाठी देखील नोंदणी करू शकता आणि खालील सेवांचा लाभ घेऊ शकता.</string>
+    <string name="visit">बघूया</string>
+    <string name="daily_graphics">- दैनिक ग्राफिक्स</string>
+    <string name="click_here_to_add_address">नवीन पत्ता लिहिण्यासाठी येथे क्लिक करा.</string>
+    <string name="enter_farm_name_ex_shevga_farm1_etc">शेताला नाव द्या (उदा. शेवगा, मळा)</string>
+    <string name="enter_crop_variety">जात कोणती आहे ते लिहा.</string>
+    <string name="select_sowing_date">पेरणीची तारीख निवडा</string>
+    <string-array name="categoryList">
+        <item>उत्पादन किंवा सेवेचा प्रकार निवडा.</item>
+        <item>शेतमाल</item>
+        <item>कृषी सेवा केंद्र - कीटकनाशक,खते</item>
+
+        <item>भाडेतत्वावर सेवा</item>
+        <item>रोपवाटीका</item>
+        <item>सेंद्रीय/जैविक खते</item>
+        <item>अवजारे व वाहने</item>
+
+        <item>जमीन खरेदी विक्री</item>
+        <item>पशू खरेदी विक्री</item>
+        <item>बी-बियाणे खरेदी विक्री</item>
+        <item>शेतीपूरक व्यवसाय</item>
+        <item>कृषी पर्यटन केंद्र</item>
+
+        <item>मजूर/कामगार/चिटबाॅय</item>
+        <item>प्लंबर/वायरमन</item>
+        <item>पशू चिकित्सक</item>
+        <item>पोल्ट्री फार्म</item>
+        <item>शेळी/मेंढीपालन</item>
+        <item>दुग्धव्यवसाय</item>
+        <item>शेतीविषयक सेवा</item>
+        <item>कृषी प्रक्रीया उद्योग</item>
+        <item>इतर व्यवसाय</item>
+    </string-array>
+
+    <string-array name="landSellingUnits">
+        <item>एकर</item>
+        <item>गुंठा</item>
+        <item>बिघा</item>
+        <item>चौरस फूट</item>
+    </string-array>
+
+    <string-array name="unit">
+
+        <item>तास</item>
+        <item>दिवस</item>
+        <item>किलो मीटर</item>
+        <item>किलो ग्राम</item>
+        <item>मिली</item>
+        <item>मीटर</item>
+        <item>लिटर</item>
+        <item>युनिट</item>
+        <item>क्विंटल</item>
+        <item>टन</item>
+        <item>बॅग</item>
+        <item>बोनी</item>
+        <item>पीस</item>
+    </string-array>
+
+
+    <string-array name="array_default_state">
+        <item>कृपया राज्य निवडा</item>
+    </string-array>
+
+    <string-array name="array_indian_states">
+        <item>कृपया राज्य निवडा</item>
+        <item>Andaman and Nicobar Islands</item>
+        <item>Andhra Pradesh</item>
+        <item>Arunachal Pradesh</item>
+        <item>Assam</item>
+        <item>Bihar</item>
+        <item>Chandigarh</item>
+        <item>Chhattisgarh</item>
+        <item>Dadra and Nagar Haveli</item>
+        <item>Daman and Diu</item>
+        <item>Delhi</item>
+        <item>Goa</item>
+        <item>Gujarat</item>
+        <item>Haryana</item>
+        <item>Himachal Pradesh</item>
+        <item>Jammu and Kashmir</item>
+        <item>Jharkhand</item>
+        <item>Karnataka</item>
+        <item>Kerala</item>
+        <item>Ladakh</item>
+        <item>Lakshadweep</item>
+        <item>Madhya Pradesh</item>
+        <item>Maharashtra</item>
+        <item>Manipur</item>
+        <item>Meghalaya</item>
+        <item>Mizoram</item>
+        <item>Nagaland</item>
+        <item>Orissa</item>
+        <item>Puducherry</item>
+        <item>Punjab</item>
+        <item>Rajasthan</item>
+        <item>Sikkim</item>
+        <item>Tamil Nadu</item>
+        <item>Telangana</item>
+        <item>Tripura</item>
+        <item>Uttarakhand</item>
+        <item>Uttar Pradesh</item>
+        <item>West Bengal</item>
+    </string-array>
+
+    <string-array name="array_default_districts">
+        <item>कृपया जिल्हा निवडा</item>
+    </string-array>
+
+    <string-array name="array_andhra_pradesh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Anantapur</item>
+        <item>Chittoor</item>
+        <item>East Godavari</item>
+        <item>Guntur</item>
+        <item>Kadapa</item>
+        <item>Krishna</item>
+        <item>Kurnool</item>
+        <item>Nellore</item>
+        <item>Prakasam</item>
+        <item>Srikakulam</item>
+        <item>Visakhapatnam</item>
+        <item>Vizianagaram</item>
+        <item>West Godavari</item>
+    </string-array>
+
+    <string-array name="array_arunachal_pradesh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Anjaw</item>
+        <item>Siang</item>
+        <item>Changlang</item>
+        <item>Dibang Valley</item>
+        <item>East Kameng</item>
+        <item>East Siang</item>
+        <item>Kamle</item>
+        <item>Kra Daadi</item>
+        <item>Kurung Kumey</item>
+        <item>Lepa Rada</item>
+        <item>Lohit</item>
+        <item>Longding</item>
+        <item>Lower Dibang Valley</item>
+        <item>Lower Siang</item>
+        <item>Lower Subansiri</item>
+        <item>Namsai</item>
+        <item>Pakke Kessang</item>
+        <item>Papum Pare</item>
+        <item>Shi Yomi</item>
+        <item>Tawang</item>
+        <item>Tirap</item>
+        <item>Upper Siang</item>
+        <item>Upper Subansiri</item>
+        <item>West Kameng</item>
+        <item>West Siang</item>
+    </string-array>
+
+    <string-array name="array_assam_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Bajali</item>
+        <item>Baksa</item>
+        <item>Barpeta</item>
+        <item>Biswanath</item>
+        <item>Bongaigaon</item>
+        <item>Cachar</item>
+        <item>Charaideo</item>
+        <item>Chirang</item>
+        <item>Darrang</item>
+        <item>Dhemaji</item>
+        <item>Dhubri</item>
+        <item>Dibrugarh</item>
+        <item>Dima Hasao</item>
+        <item>Goalpara</item>
+        <item>Golaghat</item>
+        <item>Hailakandi</item>
+        <item>Hojai</item>
+        <item>Jorhat</item>
+        <item>Kamrup</item>
+        <item>Kamrup Metropolitan</item>
+        <item>Karbi Anglong</item>
+        <item>Karimganj</item>
+        <item>Kokrajhar</item>
+        <item>Lakhimpur</item>
+        <item>Majuli</item>
+        <item>Morigaon</item>
+        <item>Nagaon</item>
+        <item>Nalbari</item>
+        <item>Sivasagar</item>
+        <item>Sonitpur</item>
+        <item>South Salmara-Mankachar</item>
+        <item>Tinsukia</item>
+        <item>Udalguri</item>
+        <item>West Karbi Anglong</item>
+    </string-array>
+
+    <string-array name="array_bihar_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Araria</item>
+        <item>Arwal</item>
+        <item>Aurangabad</item>
+        <item>Banka</item>
+        <item>Begusarai</item>
+        <item>Bhagalpur</item>
+        <item>Bhojpur</item>
+        <item>Buxar</item>
+        <item>Darbhanga</item>
+        <item>East Champaran</item>
+        <item>Gaya</item>
+        <item>Gopalganj</item>
+        <item>Jamui</item>
+        <item>Jehanabad</item>
+        <item>Kaimur</item>
+        <item>Katihar</item>
+        <item>Khagaria</item>
+        <item>Kishanganj</item>
+        <item>Lakhisarai</item>
+        <item>Madhepura</item>
+        <item>Madhubani</item>
+        <item>Munger</item>
+        <item>Muzaffarpur</item>
+        <item>Nalanda</item>
+        <item>Nawada</item>
+        <item>Patna</item>
+        <item>Purnia</item>
+        <item>Rohtas</item>
+        <item>Saharsa</item>
+        <item>Samastipur</item>
+        <item>Saran</item>
+        <item>Sheikhpura</item>
+        <item>Sheohar</item>
+        <item>Sitamarhi</item>
+        <item>Siwan</item>
+        <item>Supaul</item>
+        <item>Vaishali</item>
+        <item>West Champaran</item>
+    </string-array>
+
+    <string-array name="array_chhattisgarh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Balod</item>
+        <item>Baloda Bazar</item>
+        <item>Balrampur Ramanujganj</item>
+        <item>Bastar</item>
+        <item>Bemetara</item>
+        <item>Bijapur</item>
+        <item>Bilaspur</item>
+        <item>Dantewada</item>
+        <item>Dhamtari</item>
+        <item>Durg</item>
+        <item>Gariaband</item>
+        <item>Gaurela Pendra Marwahi</item>
+        <item>Janjgir Champa</item>
+        <item>Jashpur</item>
+        <item>Kabirdham</item>
+        <item>Kanker</item>
+        <item>Kondagaon</item>
+        <item>Korba</item>
+        <item>Koriya</item>
+        <item>Mahasamund</item>
+        <item>Mungeli</item>
+        <item>Narayanpur</item>
+        <item>Raigarh</item>
+        <item>Raipur</item>
+        <item>Rajnandgaon</item>
+        <item>Sukma</item>
+        <item>Surajpur</item>
+        <item>Surguja</item>
+    </string-array>
+
+    <string-array name="array_goa_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>North Goa</item>
+        <item>South Goa</item>
+    </string-array>
+
+    <string-array name="array_gujarat_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Ahmedabad</item>
+        <item>Amreli</item>
+        <item>Anand</item>
+        <item>Aravalli</item>
+        <item>Banaskantha</item>
+        <item>Bharuch</item>
+        <item>Bhavnagar</item>
+        <item>Botad</item>
+        <item>Chhota Udaipur</item>
+        <item>Dahod</item>
+        <item>Dang</item>
+        <item>Devbhoomi Dwarka</item>
+        <item>Gandhinagar</item>
+        <item>Gir Somnath</item>
+        <item>Jamnagar</item>
+        <item>Junagadh</item>
+        <item>Kheda</item>
+        <item>Kutch</item>
+        <item>Mahisagar</item>
+        <item>Mehsana</item>
+        <item>Morbi</item>
+        <item>Narmada</item>
+        <item>Navsari</item>
+        <item>Panchmahal</item>
+        <item>Patan</item>
+        <item>Porbandar</item>
+        <item>Rajkot</item>
+        <item>Sabarkantha</item>
+        <item>Surat</item>
+        <item>Surendranagar</item>
+        <item>Tapi</item>
+        <item>Vadodara</item>
+        <item>Valsad</item>
+    </string-array>
+
+    <string-array name="array_haryana_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Ambala</item>
+        <item>Bhiwani</item>
+        <item>Charkhi Dadri</item>
+        <item>Faridabad</item>
+        <item>Fatehabad</item>
+        <item>Gurugram</item>
+        <item>Hisar</item>
+        <item>Jhajjar</item>
+        <item>Jind</item>
+        <item>Kaithal</item>
+        <item>Karnal</item>
+        <item>Kurukshetra</item>
+        <item>Mahendragarh</item>
+        <item>Mewat</item>
+        <item>Palwal</item>
+        <item>Panchkula</item>
+        <item>Panipat</item>
+        <item>Rewari</item>
+        <item>Rohtak</item>
+        <item>Sirsa</item>
+        <item>Sonipat</item>
+        <item>Yamunanagar</item>
+    </string-array>
+
+    <string-array name="array_himachal_pradesh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Bilaspur</item>
+        <item>Chamba</item>
+        <item>Hamirpur</item>
+        <item>Kangra</item>
+        <item>Kinnaur</item>
+        <item>Kullu</item>
+        <item>Lahaul Spiti</item>
+        <item>Mandi</item>
+        <item>Shimla</item>
+        <item>Sirmaur</item>
+        <item>Solan</item>
+        <item>Una</item>
+    </string-array>
+
+    <string-array name="array_jammu_kashmir_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Anantnag</item>
+        <item>Bandipora</item>
+        <item>Baramulla</item>
+        <item>Budgam</item>
+        <item>Doda</item>
+        <item>Ganderbal</item>
+        <item>Jammu</item>
+        <item>Kathua</item>
+        <item>Kishtwar</item>
+        <item>Kulgam</item>
+        <item>Kupwara</item>
+        <item>Poonch</item>
+        <item>Pulwama</item>
+        <item>Rajouri</item>
+        <item>Ramban</item>
+        <item>Reasi</item>
+        <item>Samba</item>
+        <item>Shopian</item>
+        <item>Srinagar</item>
+        <item>Udhampur</item>
+    </string-array>
+
+    <string-array name="array_jharkhand_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Bokaro</item>
+        <item>Chatra</item>
+        <item>Deoghar</item>
+        <item>Dhanbad</item>
+        <item>Dumka</item>
+        <item>East Singhbhum</item>
+        <item>Garhwa</item>
+        <item>Giridih</item>
+        <item>Godda</item>
+        <item>Gumla</item>
+        <item>Hazaribagh</item>
+        <item>Jamtara</item>
+        <item>Khunti</item>
+        <item>Koderma</item>
+        <item>Latehar</item>
+        <item>Lohardaga</item>
+        <item>Pakur</item>
+        <item>Palamu</item>
+        <item>Ramgarh</item>
+        <item>Ranchi</item>
+        <item>Sahebganj</item>
+        <item>Seraikela Kharsawan</item>
+        <item>Simdega</item>
+        <item>West Singhbhum</item>
+    </string-array>
+
+    <string-array name="array_karnataka_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Bagalkot</item>
+        <item>Bangalore Rural</item>
+        <item>Bangalore Urban</item>
+        <item>Belgaum</item>
+        <item>Bellary</item>
+        <item>Bidar</item>
+        <item>Chamarajanagar</item>
+        <item>Chikkaballapur</item>
+        <item>Chikkamagaluru</item>
+        <item>Chitradurga</item>
+        <item>Dakshina Kannada</item>
+        <item>Davanagere</item>
+        <item>Dharwad</item>
+        <item>Gadag</item>
+        <item>Gulbarga</item>
+        <item>Hassan</item>
+        <item>Haveri</item>
+        <item>Kodagu</item>
+        <item>Kolar</item>
+        <item>Koppal</item>
+        <item>Mandya</item>
+        <item>Mysore</item>
+        <item>Raichur</item>
+        <item>Ramanagara</item>
+        <item>Shimoga</item>
+        <item>Tumkur</item>
+        <item>Udupi</item>
+        <item>Uttara Kannada</item>
+        <item>Vijayanagara</item>
+        <item>Vijayapura</item>
+        <item>Yadgir</item>
+    </string-array>
+
+    <string-array name="array_kerala_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Alappuzha</item>
+        <item>Ernakulam</item>
+        <item>Idukki</item>
+        <item>Kannur</item>
+        <item>Kasaragod</item>
+        <item>Kollam</item>
+        <item>Kottayam</item>
+        <item>Kozhikode</item>
+        <item>Malappuram</item>
+        <item>Palakkad</item>
+        <item>Pathanamthitta</item>
+        <item>Thiruvananthapuram</item>
+        <item>Thrissur</item>
+        <item>Wayanad</item>
+    </string-array>
+
+    <string-array name="array_madhya_pradesh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Agar Malwa</item>
+        <item>Alirajpur</item>
+        <item>Anuppur</item>
+        <item>Ashoknagar</item>
+        <item>Balaghat</item>
+        <item>Barwani</item>
+        <item>Betul</item>
+        <item>Bhind</item>
+        <item>Bhopal</item>
+        <item>Burhanpur</item>
+        <item>Chachaura</item>
+        <item>Chhatarpur</item>
+        <item>Chhindwara</item>
+        <item>Damoh</item>
+        <item>Datia</item>
+        <item>Dewas</item>
+        <item>Dhar</item>
+        <item>Dindori</item>
+        <item>Guna</item>
+        <item>Gwalior</item>
+        <item>Harda</item>
+        <item>Hoshangabad</item>
+        <item>Indore</item>
+        <item>Jabalpur</item>
+        <item>Jhabua</item>
+        <item>Katni</item>
+        <item>Khandwa</item>
+        <item>Khargone</item>
+        <item>Maihar</item>
+        <item>Mandla</item>
+        <item>Mandsaur</item>
+        <item>Morena</item>
+        <item>Nagda</item>
+        <item>Narsinghpur</item>
+        <item>Neemuch</item>
+        <item>Niwari</item>
+        <item>Panna</item>
+        <item>Raisen</item>
+        <item>Rajgarh</item>
+        <item>Ratlam</item>
+        <item>Rewa</item>
+        <item>Sagar</item>
+        <item>Satna</item>
+        <item>Sehore</item>
+        <item>Seoni</item>
+        <item>Shahdol</item>
+        <item>Shajapur</item>
+        <item>Sheopur</item>
+        <item>Shivpuri</item>
+        <item>Sidhi</item>
+        <item>Singrauli</item>
+        <item>Tikamgarh</item>
+        <item>Ujjain</item>
+        <item>Umaria</item>
+        <item>Vidisha</item>
+    </string-array>
+
+    <string-array name="array_maharashtra_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Ahmednagar</item>
+        <item>Akola</item>
+        <item>Amravati</item>
+        <item>Aurangabad</item>
+        <item>Beed</item>
+        <item>Bhandara</item>
+        <item>Buldhana</item>
+        <item>Chandrapur</item>
+        <item>Dhule</item>
+        <item>Gadchiroli</item>
+        <item>Gondia</item>
+        <item>Hingoli</item>
+        <item>Jalgaon</item>
+        <item>Jalna</item>
+        <item>Kolhapur</item>
+        <item>Latur</item>
+        <item>Mumbai City</item>
+        <item>Mumbai Suburban</item>
+        <item>Nagpur</item>
+        <item>Nanded</item>
+        <item>Nandurbar</item>
+        <item>Nashik</item>
+        <item>Osmanabad</item>
+        <item>Palghar</item>
+        <item>Parbhani</item>
+        <item>Pune</item>
+        <item>Raigad</item>
+        <item>Ratnagiri</item>
+        <item>Sangli</item>
+        <item>Satara</item>
+        <item>Sindhudurg</item>
+        <item>Solapur</item>
+        <item>Thane</item>
+        <item>Wardha</item>
+        <item>Washim</item>
+        <item>Yavatmal</item>
+    </string-array>
+
+    <string-array name="array_manipur_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Bishnupur</item>
+        <item>Chandel</item>
+        <item>Churachandpur</item>
+        <item>Imphal East</item>
+        <item>Imphal West</item>
+        <item>Jiribam</item>
+        <item>Kakching</item>
+        <item>Kamjong</item>
+        <item>Kangpokpi</item>
+        <item>Noney</item>
+        <item>Pherzawl</item>
+        <item>Senapati</item>
+        <item>Tamenglong</item>
+        <item>Tengnoupal</item>
+        <item>Thoubal</item>
+        <item>Ukhrul</item>
+    </string-array>
+
+    <string-array name="array_meghalaya_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>East Garo Hills</item>
+        <item>East Jaintia Hills</item>
+        <item>East Khasi Hills</item>
+        <item>North Garo Hills</item>
+        <item>Ri Bhoi</item>
+        <item>South Garo Hills</item>
+        <item>South West Garo Hills</item>
+        <item>South West Khasi Hills</item>
+        <item>West Garo Hills</item>
+        <item>West Jaintia Hills</item>
+        <item>West Khasi Hills</item>
+    </string-array>
+
+    <string-array name="array_mizoram_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Aizawl</item>
+        <item>Champhai</item>
+        <item>Hnahthial</item>
+        <item>Khawzawl</item>
+        <item>Kolasib</item>
+        <item>Lawngtlai</item>
+        <item>Lunglei</item>
+        <item>Mamit</item>
+        <item>Saiha</item>
+        <item>Saitual</item>
+        <item>Serchhip</item>
+    </string-array>
+
+    <string-array name="array_nagaland_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Dimapur</item>
+        <item>Kiphire</item>
+        <item>Kohima</item>
+        <item>Longleng</item>
+        <item>Mokokchung</item>
+        <item>Mon</item>
+        <item>Peren</item>
+        <item>Phek</item>
+        <item>Tuensang</item>
+        <item>Wokha</item>
+        <item>Zunheboto</item>
+        <item>Noklak</item>
+    </string-array>
+
+    <string-array name="array_odisha_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Angul</item>
+        <item>Balangir</item>
+        <item>Balasore</item>
+        <item>Bargarh</item>
+        <item>Bhadrak</item>
+        <item>Boudh</item>
+        <item>Cuttack</item>
+        <item>Debagarh</item>
+        <item>Dhenkanal</item>
+        <item>Gajapati</item>
+        <item>Ganjam</item>
+        <item>Jagatsinghpur</item>
+        <item>Jajpur</item>
+        <item>Jharsuguda</item>
+        <item>Kalahandi</item>
+        <item>Kandhamal</item>
+        <item>Kendrapara</item>
+        <item>Kendujhar</item>
+        <item>Khordha</item>
+        <item>Koraput</item>
+        <item>Malkangiri</item>
+        <item>Mayurbhanj</item>
+        <item>Nabarangpur</item>
+        <item>Nayagarh</item>
+        <item>Nuapada</item>
+        <item>Puri</item>
+        <item>Rayagada</item>
+        <item>Sambalpur</item>
+        <item>Subarnapur</item>
+        <item>Sundergarh</item>
+    </string-array>
+
+    <string-array name="array_punjab_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Amritsar</item>
+        <item>Barnala</item>
+        <item>Bathinda</item>
+        <item>Faridkot</item>
+        <item>Fatehgarh Sahib</item>
+        <item>Fazilka</item>
+        <item>Firozpur</item>
+        <item>Gurdaspur</item>
+        <item>Hoshiarpur</item>
+        <item>Jalandhar</item>
+        <item>Kapurthala</item>
+        <item>Ludhiana</item>
+        <item>Mansa</item>
+        <item>Moga</item>
+        <item>Mohali</item>
+        <item>Muktsar</item>
+        <item>Pathankot</item>
+        <item>Patiala</item>
+        <item>Rupnagar</item>
+        <item>Sangrur</item>
+        <item>Shaheed Bhagat Singh Nagar</item>
+        <item>Tarn Taran</item>
+    </string-array>
+
+    <string-array name="array_rajasthan_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Ajmer</item>
+        <item>Alwar</item>
+        <item>Banswara</item>
+        <item>Baran</item>
+        <item>Barmer</item>
+        <item>Bharatpur</item>
+        <item>Bhilwara</item>
+        <item>Bikaner</item>
+        <item>Bundi</item>
+        <item>Chittorgarh</item>
+        <item>Churu</item>
+        <item>Dausa</item>
+        <item>Dholpur</item>
+        <item>Dungarpur</item>
+        <item>Sri Ganganagar</item>
+        <item>Hanumangarh</item>
+        <item>Jaipur</item>
+        <item>Jaisalmer</item>
+        <item>Jalore</item>
+        <item>Jhalawar</item>
+        <item>Jhunjhunu</item>
+        <item>Jodhpur</item>
+        <item>Karauli</item>
+        <item>Kota</item>
+        <item>Nagaur</item>
+        <item>Pali</item>
+        <item>Pratapgarh</item>
+        <item>Rajsamand</item>
+        <item>Sawai Madhopur</item>
+        <item>Sikar</item>
+        <item>Sirohi</item>
+        <item>Tonk</item>
+        <item>Udaipur</item>
+    </string-array>
+
+    <string-array name="array_sikkim_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>East Sikkim</item>
+        <item>North Sikkim</item>
+        <item>South Sikkim</item>
+        <item>West Sikkim</item>
+    </string-array>
+
+    <string-array name="array_tamil_nadu_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Ariyalur</item>
+        <item>Chengalpattu</item>
+        <item>Chennai</item>
+        <item>Coimbatore</item>
+        <item>Cuddalore</item>
+        <item>Dharmapuri</item>
+        <item>Dindigul</item>
+        <item>Erode</item>
+        <item>Kallakurichi</item>
+        <item>Kanchipuram</item>
+        <item>Kanyakumari</item>
+        <item>Karur</item>
+        <item>Krishnagiri</item>
+        <item>Madurai</item>
+        <item>Mayiladuthurai</item>
+        <item>Nagapattinam</item>
+        <item>Namakkal</item>
+        <item>Nilgiris</item>
+        <item>Perambalur</item>
+        <item>Pudukkottai</item>
+        <item>Ramanathapuram</item>
+        <item>Ranipet</item>
+        <item>Salem</item>
+        <item>Sivaganga</item>
+        <item>Tenkasi</item>
+        <item>Thanjavur</item>
+        <item>Theni</item>
+        <item>Thoothukudi</item>
+        <item>Tiruchirappalli</item>
+        <item>Tirunelveli</item>
+        <item>Tirupattur</item>
+        <item>Tiruppur</item>
+        <item>Tiruvallur</item>
+        <item>Tiruvannamalai</item>
+        <item>Tiruvarur</item>
+        <item>Vellore</item>
+        <item>Viluppuram</item>
+        <item>Virudhunagar</item>
+    </string-array>
+
+    <string-array name="array_telangana_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Adilabad</item>
+        <item>Bhadradri Kothagudem</item>
+        <item>Hyderabad</item>
+        <item>Jagtial</item>
+        <item>Jangaon</item>
+        <item>Jayashankar Bhupalpally</item>
+        <item>Jogulamba Gadwal</item>
+        <item>Kamareddy</item>
+        <item>Karimnagar</item>
+        <item>Khammam</item>
+        <item>Komaram Bheem</item>
+        <item>Mahabubabad</item>
+        <item>Mahbubnagar</item>
+        <item>Mancherial</item>
+        <item>Medak</item>
+        <item>Medchal</item>
+        <item>Mulugu</item>
+        <item>Nagarkurnool</item>
+        <item>Nalgonda</item>
+        <item>Narayanpet</item>
+        <item>Nirmal</item>
+        <item>Nizamabad</item>
+        <item>Peddapalli</item>
+        <item>Rajanna Sircilla</item>
+        <item>Ranga Reddy</item>
+        <item>Sangareddy</item>
+        <item>Siddipet</item>
+        <item>Suryapet</item>
+        <item>Vikarabad</item>
+        <item>Wanaparthy</item>
+        <item>Warangal Rural</item>
+        <item>Warangal Urban</item>
+        <item>Yadadri Bhuvanagiri</item>
+    </string-array>
+
+    <string-array name="array_tripura_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Dhalai</item>
+        <item>Gomati</item>
+        <item>Khowai</item>
+        <item>North Tripura</item>
+        <item>Sepahijala</item>
+        <item>South Tripura</item>
+        <item>Unakoti</item>
+        <item>West Tripura</item>
+    </string-array>
+
+    <string-array name="array_uttar_pradesh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Agra</item>
+        <item>Aligarh</item>
+        <item>Prayagraj</item>
+        <item>Ambedkar Nagar</item>
+        <item>Amethi</item>
+        <item>Amroha</item>
+        <item>Auraiya</item>
+        <item>Azamgarh</item>
+        <item>Baghpat</item>
+        <item>Bahraich</item>
+        <item>Ballia</item>
+        <item>Balrampur</item>
+        <item>Banda</item>
+        <item>Barabanki</item>
+        <item>Bareilly</item>
+        <item>Basti</item>
+        <item>Bhadohi</item>
+        <item>Bijnor</item>
+        <item>Budaun</item>
+        <item>Bulandshahr</item>
+        <item>Chandauli</item>
+        <item>Chitrakoot</item>
+        <item>Deoria</item>
+        <item>Etah</item>
+        <item>Etawah</item>
+        <item>Ayodhya</item>
+        <item>Farrukhabad</item>
+        <item>Fatehpur</item>
+        <item>Firozabad</item>
+        <item>Gautam Buddha Nagar</item>
+        <item>Ghaziabad</item>
+        <item>Ghazipur</item>
+        <item>Gonda</item>
+        <item>Gorakhpur</item>
+        <item>Hamirpur</item>
+        <item>Hapur</item>
+        <item>Hardoi</item>
+        <item>Hathras</item>
+        <item>Jalaun</item>
+        <item>Jaunpur</item>
+        <item>Jhansi</item>
+        <item>Kannauj</item>
+        <item>Kanpur Dehat</item>
+        <item>Kanpur Nagar</item>
+        <item>Kasganj</item>
+        <item>Kaushambi</item>
+        <item>Kheri</item>
+        <item>Kushinagar</item>
+        <item>Lalitpur</item>
+        <item>Lucknow</item>
+        <item>Maharajganj</item>
+        <item>Mahoba</item>
+        <item>Mainpuri</item>
+        <item>Mathura</item>
+        <item>Mau</item>
+        <item>Meerut</item>
+        <item>Mirzapur</item>
+        <item>Moradabad</item>
+        <item>Muzaffarnagar</item>
+        <item>Pilibhit</item>
+        <item>Pratapgarh</item>
+        <item>Raebareli</item>
+        <item>Rampur</item>
+        <item>Saharanpur</item>
+        <item>Sambhal</item>
+        <item>Sant Kabir Nagar</item>
+        <item>Shahjahanpur</item>
+        <item>Shamli</item>
+        <item>Shravasti</item>
+        <item>Siddharthnagar</item>
+        <item>Sitapur</item>
+        <item>Sonbhadra</item>
+        <item>Sultanpur</item>
+        <item>Unnao</item>
+        <item>Varanasi</item>
+    </string-array>
+
+    <string-array name="array_uttarakhand_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Almora</item>
+        <item>Bageshwar</item>
+        <item>Chamoli</item>
+        <item>Champawat</item>
+        <item>Dehradun</item>
+        <item>Haridwar</item>
+        <item>Nainital</item>
+        <item>Pauri</item>
+        <item>Pithoragarh</item>
+        <item>Rudraprayag</item>
+        <item>Tehri</item>
+        <item>Udham Singh Nagar</item>
+        <item>Uttarkashi</item>
+    </string-array>
+
+    <string-array name="array_west_bengal_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Alipurduar</item>
+        <item>Bankura</item>
+        <item>Birbhum</item>
+        <item>Cooch Behar</item>
+        <item>Dakshin Dinajpur</item>
+        <item>Darjeeling</item>
+        <item>Hooghly</item>
+        <item>Howrah</item>
+        <item>Jalpaiguri</item>
+        <item>Jhargram</item>
+        <item>Kalimpong</item>
+        <item>Kolkata</item>
+        <item>Malda</item>
+        <item>Murshidabad</item>
+        <item>Nadia</item>
+        <item>North 24 Parganas</item>
+        <item>Paschim Bardhaman</item>
+        <item>Paschim Medinipur</item>
+        <item>Purba Bardhaman</item>
+        <item>Purba Medinipur</item>
+        <item>Purulia</item>
+        <item>South 24 Parganas</item>
+        <item>Uttar Dinajpur</item>
+    </string-array>
+
+    <string-array name="array_andaman_nicobar_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Nicobar</item>
+        <item>North Middle Andaman</item>
+        <item>South Andaman</item>
+    </string-array>
+
+    <string-array name="array_chandigarh_districts">
+        <item>Chandigarh</item>
+    </string-array>
+
+    <string-array name="array_dadra_nagar_haveli_districts">
+        <item>Dadra Nagar Haveli</item>
+    </string-array>
+
+    <string-array name="array_daman_diu_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Daman</item>
+        <item>Diu</item>
+    </string-array>
+
+    <string-array name="farm_type">
+        <item>शेतीचा प्रकार निवडा</item>
+        <item>शेत</item>
+        <item>पॉलीहाऊस</item>
+        <item>टेरेस गार्डन</item>
+        <item>पाणवठे शेत</item>
+    </string-array>
+
+
+    <string-array name="array_delhi_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Central Delhi</item>
+        <item>East Delhi</item>
+        <item>New Delhi</item>
+        <item>North Delhi</item>
+        <item>North East Delhi</item>
+        <item>North West Delhi</item>
+        <item>Shahdara</item>
+        <item>South Delhi</item>
+        <item>South East Delhi</item>
+        <item>South West Delhi</item>
+        <item>West Delhi</item>
+    </string-array>
+
+    <string-array name="array_lakshadweep_districts">
+        <item>Lakshadweep</item>
+    </string-array>
+
+    <string-array name="array_ladakh_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Kargil</item>
+        <item>Leh</item>
+    </string-array>
+
+    <string-array name="array_puducherry_districts">
+        <item>कृपया जिल्हा निवडा</item>
+        <item>Karaikal</item>
+        <item>Mahe</item>
+        <item>Puducherry</item>
+        <item>Yanam</item>
+    </string-array>
+
+    <string name="no_advisory_is_available_for_this_crop">या पिकासाठी कोणतीही सूचना उपलब्ध नाही.</string>
+    <string name="select_shop_category">दुकान श्रेणी निवडा</string>
+    <string name="no_orders_found">ऑर्डर आढळल्या नाहीत...</string>
+    <string name="order_summery">माझी ऑर्डर</string>
+    <string name="information">माहिती</string>
+    <string name="order_saved">ऑर्डर जतन केली</string>
+    <string name="proceed">पुढे जा</string>
+    <string name="our_team_will_connect_you_in_short_time_please_be_patient">आपल्या कृषी ड्रोन फवारणी रेंटल सेवेचे बुकिंग प्राप्त झाले आहे. आमचा सर्व्हिस एजंट लवकरच आपल्याशी संपर्क साधेल.</string>
+    <string name="order_saved_successfully">बुकिंग झाले...</string>
+    <string name="my_orders">माझी ऑर्डर</string>
+    <string name="please_select_shop_category">कृपया दुकान श्रेणी निवडा..!</string>
+    <string name="please_enter_farm_area">कृपया शेत क्षेत्र लिहा</string>
+    <string name="please_enter_name">कृपया आपले नाव लिहा</string>
+    <string name="orders">ऑर्डर्स</string>
+    <string name="online_shop">ऑनलाईन दुकान</string>
+    <string name="leads_generation">लीड जनरेशन</string>
+    <string name="social_media_graphics">सोशल मीडिया ग्राफिक्स</string>
+    <string name="digital_marketing">डिजिटल मार्केटिंग</string>
+    <string name="customer_to_business">ग्राहकांना फोनद्वारे जोडा</string>
+    <string name="customer_to_business_owner_direct_contact">ग्राहकांना फोनद्वारे जोडा</string>
+    <string name="sell_multiple_product_services_online">असंख्य वस्तू/सेवांची विक्री करा</string>
+    <string name="digital_catalog_of_your_shop">तुमच्या दुकानाचे डिजिटल कॅटलॉग</string>
+    <string name="verification_tick">व्हेरीफिकेशन टिक</string>
+    <string name="premium_space_on_app">अँपवर प्रीमियम जागा</string>
+    <string name="connect_with_7_lac_farmers">४ लाख शेतकरी ग्राहक</string>
+    <string name="rating_certificate">रेटिंग प्रमाणपत्र</string>
+    <string name="download_the_app">ॲप डाउनलोड करा</string>
+    <string name="order_info">ऑर्डरची माहिती</string>
+    <string name="successful_">यशस्वी</string>
+    <string name="back">मागे</string>
+    <string name="_24_7_agriculture_doctor_support">कृषी डॉक्टरांचा २४*७ सल्ला</string>
+    <string name="identify_the_diseases_affecting_your_crop_and_receive_expert_advice_on_the_appropriate_treatments_our_services_include_satellite_agricultural_monitoring_water_management_and_comprehensive_pest_and_disease_prevention">तुमच्या पिकावर कोणता रोग पडलाय? त्यावर काय औषध फवारावं? याचा सल्ला. उपग्रहाद्वारे शेतीची पाहणी, पाण्याचं व्यवस्थापन, कीटक आणि रोग पूर्वसूचना आदी सेवा.</string>
+    <string name="making_difficult_tasks_easy">अवघड कामे झाली सोपी</string>
+    <string name="easily_download_satbara_access_government_schemes_check_daily_market_prices_getweather_forecasts_measure_land_via_mobile_obtain_bhunaksha_and_ferfaar_copies">सातबारा, सरकारी योजना, रोजचे बाजारभाव, हवामान अंदाज. मोबाईलवरून जमीन मोजण्याची सोय. भूनकाशा, फेरफार प्रत काढण्याची सुविधा.</string>
+    <string name="access_everything_in_one_app_now">सगळं काही आता एकाच अँपवर</string>
+    <string name="explore_soil_testing_crop_calendars_drone_bookings_for_spraying_and_e_shop_services_for_land_livestock_nurseries_and_fertilizer_shops">माती परीक्षण, पीक केलेंडर, औषध फवारणीसाठी ड्रोन बुकिंग जमीन, जनावरे, रोपवाटिका, खत दुकाने खरेदी विक्रीसाठी ई दुकान सेवा.</string>
+    <string name="e_dukaan_qr_code">ई - दुकान क्यू आर कोड</string>
+    <string name="grow_your_business_by_15">व्यवसाय १५% वाढण्यास मदत</string>
+    <string name="increase_profits_by_10">नफ्यात १०% वाढ</string>
+    <string name="save_10_on_costs_through_digital_efficiency">डिजिटलमुळे खर्चात १०% बचत</string>
+    <string name="farmer_s_testimonials">शेतकऱ्यांचे अनुभव</string>
+    <string name="join_us_to_revolutionize_your_farming_practices_with_hello_krushi_satellite_service_and_achieve_sustainable_agricultural_success">कृषी शक्तीमान सेवा सह तुमच्या शेती पद्धतीत क्रांती आणण्यासाठी आणि कृषी यश मिळवण्यासाठी आमच्याशी सामील व्हा.</string>
+    <string name="krushi_shaktiman_plan">कृषी शक्तीमान सेवा</string>
+    <string name="_6_months">६ महिने</string>
+    <string name="save_water_by_up_to_10">पाण्याची १०% बचत.</string>
+    <string name="increase_productivity_by_up_to_10">पिकाची उत्पादकता १०% वाढण्यास मदत.</string>
+    <string name="agri_doctors_support">कृषी डॉक्टरांसोबत बोला</string>
+    <string name="video_calls_with_expert">शेती तज्ञांना व्हिडीओ कॉल करा</string>
+    <string name="soil_health_reports">मातीचे आरोग्य अहवाल</string>
+    <string name="pest_and_disease_alerts">कीटक आणि रोग पूर्वसूचना</string>
+    <string name="image_based_consultations">फोटोद्वारे कृषी डॉक्टरांचा सल्ला</string>
+    <string name="soil_moisture_monitoring">मातीचा ओलावा</string>
+    <string name="irrigation_advice">सिंचन सल्ला</string>
+    <string name="accurate_weather_forecasts">हवामान अंदाज</string>
+    <string name="crop_health_monitoring_ndvi">पीक आरोग्य (NDVI)</string>
+    <string name="land_surface_and_water_level_lswl">जमीन पृष्ठभाग पाणी निर्देशांक (LSWI)</string>
+    <string name="the_hello_krushi_shaktiman_service_offers_timely_advice_on_irrigation_pest_and_disease_warnings_and_weather_updates_utilizing_advanced_satellite_technology_we_monitor_fields_to_boost_production_additionally_farmers_can_directly_consult_agricultural_experts_through_video_and_audio_calls_for_personalized_guidance">शक्तिमान सेवा घेणाऱ्या शेतकऱ्यांना सिंचन, कीड, रोग चेतावणी, हवामान इत्यादींबाबत वेळेवर सल्ला देण्यात येतो. अत्याधुनिक तंत्रज्ञानाचा वापर करत उपग्रहाद्वारे शेतावर लक्ष ठेऊन उत्पादन वाढवण्यास मदत केली जाते. तसेच कृषी तज्ज्ञांना व्हिडीओ/ऑडियो कॉल करून थेट सल्ला घेण्याची सुविधा देण्यात येते.</string>
+    <string name="start_your_online_shop_in_just_10_minutes">१० मिनिटांत सुरु करा \nतुमचं ऑनलाईन दुकान</string>
+    <string name="direct_consultations_with_our_agriculture_experts">आमच्या शेती तज्ञांसोबत/कृषी डॉक्टरांसोबत संपर्क साधून थेट सल्ला मिळवण्याची सोय.</string>
+    <string name="resolve_crop_issues_via_video_calls_with_agro_doctors"> तुमच्या पिकांवरील कीड, रोग किंवा शेतीसंबंधातील अन्य समस्यांचे निराकरण करण्यासाठी आमच्या कृषी डॉक्टरांसोबत व्हिडीओ कॉलद्वारे संपर्क करण्याची सुविधा.</string>
+    <string name="analyze_soil_nutrients_and_recommend_fertilizers">तुमच्या शेतजमिनीत N, P, K, SOC, pH यांचे प्रमाण जास्त कि कमी ते समजते आणि त्यानुसार खतांची शिफारस केली जाते.</string>
+    <string name="receive_timely_notifications_based_on_weather_conditions">तुमच्या पिकाला हवामानानुसार कोणत्या कीटक आणि रोगाचा प्रादुर्भाव होऊ शकतो याबाबत अलर्ट केले जाते.</string>
+    <string name="identify_crop_issues_through_leaf_photos_for_targeted_remedies">पानांचा फोटो पाठवल्यांनंतर पिकावर कोणता रोग/कीड आहे हे सांगून त्यावर उपाय/औषध सांगितले जाते.</string>
+    <string name="daily_field_activities_planning">आज शेतात काय काम करायचे आहे याचे रोजच्या रोज नियोजन दिले जाते.</string>
+    <string name="optimize_watering_schedules_with_field_moisture_data">शेतात किती ओलावा आहे याची माहिती उपग्रहाद्वारे आपल्याला मिळते. यामुळे पाणी पाजण्याचे व्यवस्थित नियोजन करता येते.</string>
+    <string name="efficient_water_management_recommendations">पिकाला किती पाणी द्यावे, पाण्याचे व्यवस्थापन कसे करावे याचे वेळापत्रक रोजच्या रोज दिले जाते.</string>
+    <string name="detailed_15_day_weather_predictions">पुढील १५ दिवसांचा अचूक हवामान अंदाज रोज सांगितला जातो. सॅटेलाईटच्या आधारे तुमच्या शेतजमिनीवर पाऊस पडणार का हे समजते.</string>
+    <string name="regular_crop_health_assessments">पिकाचे आरोग्य कसे आहे याबाबत दर ५ दिवसांनी अहवाल पाठवला जातो.</string>
+    <string name="reports_for_effective_water_resource_management">पाणी व्यवस्थापन संदर्भात दर ५ दिवसांनी अहवाल पाठवला जातो.</string>
+    <string name="create_a_modern_webpage_to_showcase_and_sell_your_products_or_services_online_boosting_your_sales_and_income">तुमच्याकडे विक्रीसाठी असणारे प्रोडक्ट, सेवा आदींची ऑनलाईन विक्री करण्यासाठी नवीन तंत्रज्ञानाच्या आधारे वेबपेजची निर्मिती केली जाते.</string>
+    <string name="expand_your_customer_base_globally_with_our_online_shop_service">तुमच्याकडील प्रोडक्ट/सेवा अमर्यादपणे ऑनलाईन दुकानात विक्रीसाठी ठेवता येतात.</string>
+    <string name="enhance_your_brand_presence_on_platforms_like_facebook_instagram_and_whatsapp_with_custom_graphics">फेसबुक, इंस्टाग्राम तसेच व्हाट्सअँप वर तुमच्या व्यवसायाचे ब्रॅण्डिंग करण्यासाठी सण, महत्वाचे दिवस, शुभेच्छा, प्रेरणादायी विचार अशा विषयांवरील आपल्या दुकानाचे नाव आणि लोगोसह सोशल मीडिया ग्राफिक्स बनवून दिले जातात.</string>
+    <string name="promote_your_business_effectively_through_our_app">तुमच्या व्यवसायाचे मार्केटिंग अँपच्या माध्यमातून अधिक प्रभावीपणे करा.</string>
+    <string name="enable_global_customers_to_order_directly_via_phone">जगभरातील ग्राहक तुमची सेवा/वस्तू फोनद्वारे संपर्क करून अगदी सहज ऑर्डर करू शकतात.</string>
+    <string name="list_unlimited_items_for_sale_in_your_online_store">तुमच्याकडील प्रोडक्ट/सेवा अमर्यादपणे ऑनलाईन दुकानात विक्रीसाठी ठेवता येतात.</string>
+    <string name="easily_create_and_share_an_online_catalog_of_your_offerings">आपल्या दुकानात कोणकोणत्या वस्तू विक्रीसाठी आहेत याचा ऑनलाईन कॅटलॉग बनवण्याची सुविधा.</string>
+    <string name="gain_credibility_with_a_verification_tick_for_your_products_services_in_our_e_commerce_app_section">ऑनलाईन दुकान सेवा घेतलेल्या व्यावसायिकांच्या वस्तू/सेवा यांना अँप वरील ई दुकान मध्ये वेरिफिकेशन टिक देण्यात येते. यामुळे तुमच्या वस्तू ठळकपणे दिसतात आणि व्हेरिफाय असल्याने त्यांची विश्वासार्हता वाढते.</string>
+    <string name="stand_out_with_featured_shop_profiles_to_attract_more_customers">ऑनलाईन दुकान सेवा घेतलेल्या व्यावसायिकांच्या दुकान प्रोफाईलसाठी प्रीमियम जागा दिली जाते. यामुळे अधिक ग्राहक मिळण्यास मदत होते.</string>
+    <string name="connect_with_a_vast_network_of_farmers_using_the_hello_krushi_app_driving_growth_for_your_business">हॅलो कृषी अँप वापरत असलेले ४ लाख शेतकरी तुमच्या दुकानाशी जोडले जाऊन तुमचा व्यवसाय वाढण्यास मदत होते.</string>
+    <string name="receive_a_quality_rating_certificate_ensuring_customer_confidence_in_your_offerings">कुरिअरने आपल्याला एक सर्टिफिकेट पाठवले जाते. आपण विक्री करत असलेल्या वस्तू/सेवेचा दर्जा तपासून तुम्हाला हॅलो कृषीच्या तर्फे रेटिंग देऊन एक सर्टिफिकेट पाठवले जाते. दुकानात हे सर्टिफिकेट लावल्यांनंतर ग्राहकांना दर्जाची खात्री पटण्यास मदत होते.</string>
+    <string name="simplify_access_with_a_qr_code_stand_to_instantly_open_your_webpage">आपल्याला कुरिअरद्वारे दुकानात ठेवण्यासाठी एक क्यू आर कोड स्टॅन्ड पाठवला जातो. यावर ग्राहकांनी स्कॅन केल्यांनतर त्यांना वेबपेज ओपन करता येते.</string>
+    <string name="agri_doctors_support_">- कृषी डॉक्टरांसोबत बोला</string>
+    <string name="video_calls_with_experts">- शेती तज्ञांना व्हिडीओ कॉल करा</string>
+    <string name="land_surface_water_index_lswi">जमीन पृष्ठभाग पाणी निर्देशांक (LSWI)</string>
+    <string name="unlock_skatiman_features">शक्तिमान सेवा सुरु करा</string>
+    <string name="confirmation">कन्फर्मेशन</string>
+    <string name="order">ऑर्डर</string>
+    <string name="pay_rs">"रुपये "</string>
+    <string name="coupon_applied_successfully">कूपन यशस्वीरित्या लागू झाले आहे</string>
+    <string name="you_have_saved">तुम्ही वाचवले आहेत </string>
+    <string name="rs_">/- रुपये</string>
+    <string name="please_waitab">कृपया प्रतीक्षा करा..</string>
+    <string name="online_nshop">ऑनलाइन\nदुकान</string>
+    <string name="please_select_a_farm_type">कृपया शेतीचा प्रकार निवडा</string>
+    <string name="please_enter_a_farm_name">कृपया शेताचे नाव प्रविष्ट करा.\t</string>
+    <string name="please_select_a_crop">कृपया पिक निवडा</string>
+    <string name="please_enter_a_sowing_date">कृपया पेरणीची तारीख प्रविष्ट करा</string>
+    <string name="please_locate_your_farm_on_the_map">कृपया नकाशावर तुमचे शेत शोधा</string>
+    <string name="pest_management_header">तुमच्या पिकाला यापैकी कोणता किड/रोग झालाय का?</string>
+    <string name="get_expert_diagnosis_by_sending_photos_of_infested_leaves_insects">प्रादुर्भाव झालेल्या पानांचे/किडीचे फोटो पाठवून तज्ञांकडून निदान मिळवण्यासाठी येथे क्लिक करा.</string>
+    <string name="buy_products_for_your_crop">आपल्या पिकासाठी उत्पादने खरेदी करण्यासाठी येथे क्लिक करा.</string>
+    <string name="state_which_crop_is_in_the_area_to_be_sprayed">फवारणी करायच्या क्षेत्रात कोणते पीक आहे ते सांगा?</string>
+    <string name="yearly">Yearly</string>
+    <string name="_365_days">(365 days)</string>
+    <string name="rs_3500">Rs 3500/-</string>
+    <string name="quarterly">Quarterly</string>
+    <string name="_90_days">(90 days)</string>
+    <string name="rs_1500">Rs 1500/-</string>
+    <string name="monthly">Monthly</string>
+    <string name="_30_days">(30 days)</string>
+    <string name="rs_700">Rs 700/-</string>
+    <string name="type_here">येथे लिहा...</string>
+
+    <!-- Marathi -->
+    <string name="hint_product_name_shetmal">शेतमालाचे नाव लिहा</string>
+    <string name="hint_product_detail_shetmal">शेतमालाची अधिक माहिती लिहा</string>
+    <string name="hint_quantity_shetmal">किती प्रमानात उपलब्ध</string>
+    <string name="hint_discount">डिस्काउंट टक्केवारीत</string>
+
+    <string name="hint_product_name_paid_khat">उत्पादनाचे नाव लिहा</string>
+    <string name="hint_product_detail_paid_khat">उत्पादनाची संपूर्ण माहिती लिही</string>
+    <string name="hint_quantity_paid_khat">किती प्रमाणात उपलब्ध.?</string>
+
+
+    <string name="hint_shop_name_khat">दुकानेचे / कृषी सेवा केंद्राचे नाव लिहा</string>
+    <string name="hint_services_products_khat">आपल्याकडे कोणती सेवा / उत्पादने मिळतात</string>
+
+
+    <string name="hint_product_name_ropvatika">रोपवाटिकेचे नाव किंवा रोपाचे प्रकार लिहा</string>
+    <string name="hint_product_detail_ropvatika">रोपवाटिकेची संपूर्ण माहिती किंवा रोपाची माहिती लिहा</string>
+    <string name="hint_quantity_ropvatika">किती प्रमाणात रोपे उपलब्ध आहेत</string>
+
+    <string name="hint_product_name_khate">खताचे नाव लिहा</string>
+    <string name="hint_product_detail_khate">खताची संपूर्ण माहिती लिहा</string>
+    <string name="hint_quantity_khate">किती प्रमाणात उपलब्ध आहे?</string>
+
+    <string name="hint_product_name_avjare">अवजाराचे किंवा वाहनाचे नाव लिहा</string>
+    <string name="hint_product_detail_avjare">अवजाराची किंवा वाहनाची संपूर्ण माहिती लिहा</string>
+    <string name="hint_quantity_avjare">उपलब्ध असलेली संख्या</string>
+
+    <string name="hint_product_name_bhadetatva">भाडेतत्वावर सेवा/उपकरणाचे नाव लिहा</string>
+    <string name="hint_product_detail_bhadetatva">भाड्याने मिळणाऱ्या सेवेबद्दल / उपकरणाबद्दल सविस्तर माहिती लिहा</string>
+    <string name="hint_quantity_bhadetatva">किती प्रमाणात उपलब्ध आहे?</string>
+
+    <string name="hint_product_name_jamin">जमिनीचे नाव किंवा क्षेत्र लिहा</string>
+    <string name="hint_product_detail_jamin">रस्ता, पाण्याचा स्रोत, मातीचा प्रकार अशी माहिती लिहा</string>
+    <string name="hint_quantity_jamin">एकूण क्षेत्र (जमीन) किती आहे ते लिहा</string>
+
+
+    <!-- Pashu Kharedi Vikri -->
+    <string name="hint_product_name_pashu">प्राण्याचे किंवा जातिचे नाव लिहा</string>
+    <string name="hint_product_detail_pashu">वय, आरोग्य, लसीकरण, दूध / मजुरी माहिती लिहा</string>
+    <string name="hint_quantity_pashu">किती प्राणी उपलब्ध आहेत?</string>
+
+    <!-- Bi-Biyane -->
+    <string name="hint_product_name_bibiyane">बियाण्याचे नाव किंवा ब्रँड लिहा</string>
+    <string name="hint_product_detail_bibiyane">उगम क्षमता, पिकाचा प्रकार याची माहिती लिहा</string>
+    <string name="hint_quantity_bibiyane">बियाण्याचे प्रमाण लिहा</string>
+
+    <!-- Sheti Purak Vyavsay -->
+    <string name="hint_product_name_sheti_purak">व्यवसायाचे किंवा सेवेचे नाव लिहा</string>
+    <string name="hint_product_detail_sheti_purak">शेतीपूरक व्यवसाय किंवा सेवा याबद्दल माहिती लिहा</string>
+    <string name="hint_quantity_sheti_purak">युनिट्स / प्रमाण (लागू असल्यास)</string>
+
+    <!-- Krushi Paryatan -->
+    <string name="hint_product_name_krushi_paryatan">कृषी पर्यटन केंद्राचे नाव लिहा</string>
+    <string name="hint_product_detail_krushi_paryatan">स्थान, सुविधा आणि अनुभव यांची माहिती लिहा</string>
+    <string name="hint_quantity_krushi_paryatan">प्रवासी क्षमता किंवा सेवा (लागू असल्यास)</string>
+
+    <!-- Majur/Kamgar/Chitboy -->
+    <string name="hint_product_name_kamgar">कामगाराचे नाव किंवा प्रकार (मजूर, चिटबॉय इ.)</string>
+    <string name="hint_product_detail_kamgar">उपलब्ध वेळ, कौशल्ये आणि मजुरी लिहा</string>
+    <string name="hint_quantity_kamgar">उपलब्ध व्यक्तींची संख्या</string>
+
+
+    <!-- Pashu Chikitsak -->
+    <string name="hint_product_name_chikitsak">पशुवैद्यकाचे नाव किंवा सेवा लिहा</string>
+    <string name="hint_product_detail_chikitsak">विशेषता, सेवा क्षेत्र आणि वेळ लिहा</string>
+    <string name="hint_quantity_chikitsak">उपलब्ध वेळा/सेवा स्लॉट</string>
+
+
+
+
+
+    <!-- Dughthalay -->
+    <string name="hint_product_name_dugdh">दुग्धव्यवसायाचे नाव लिहा</string>
+    <string name="hint_product_detail_dugdh">दूधाचा प्रकार, पॅकेजिंग व दर लिहा</string>
+    <string name="hint_quantity_dugdh">दररोज उपलब्ध दूधाची मात्रा</string>
+
+    <!-- Sheti Vishayak Seva -->
+    <string name="hint_product_name_sheti_seva">सेवेचे नाव लिहा (उदा. माती परीक्षण)</string>
+    <string name="hint_product_detail_sheti_seva">आपली शेतीसंबंधित सेवा लिहा</string>
+    <string name="hint_quantity_sheti_seva">उपलब्ध युनिट्स किंवा पॅकेजेस</string>
+
+    <!-- Krushi Prakriya Udyog -->
+    <string name="hint_product_name_prakriya">प्रक्रिया युनिट/उद्योगाचे नाव लिहा</string>
+    <string name="hint_product_detail_prakriya">तयार होणारी उत्पादने, प्रक्रिया व क्षमता</string>
+    <string name="hint_quantity_prakriya">उत्पादन क्षमता किंवा बॅच साईज</string>
+
+
+    <string name="hint_mrp_avjare">किती रुपयांना विक्री करायचे आहे.?</string>
+    <string name="hint_discounted_mrp_avjare">डिस्काउंट देऊन कमीत कमी कितीला द्याल.?</string>
+
+    <string name="hint_discount_per_bhadetatva">डिस्काउंट टक्केवारीत</string>
+    <string name="hint_discount_per_jamin">डिस्काउंट टक्केवारीत</string>
+
+
+    <string name="hint_discounted_mrp_pashu">डिस्काउंट देऊन कमीत कमी कितीला द्याल</string>
+    <string name="hint_mrp_pashu">दर</string>
+    <string name="hint_discount_per_pashu">डिस्काउंट टक्केवारीत</string>
+
+    <string name="hint_mrp_sheti_purak">दर</string>
+    <string name="hint_discounted_mrp_sheti_purak">डिस्काउंट देऊन कमीत कमी कितीला द्याल.?</string>
+
+    <string name="hint_mrp_krushi_paryatan">प्रति व्यक्ती दर</string>
+    <string name="hint_discounted_mrp_krushi_paryatan">डिस्काउंट देऊन प्रति व्यक्ती दर</string>
+    <string name="hint_additional_text_krushi_paryatan">(उदा. राहण्याची/जेवणाची सुविधा आहे का.?)</string>
+
+    <string name="hint_product_name_majur">आपण कोणकोणती कामे करू शकता या बाबत लिहा.</string>
+    <string name="hint_product_detail_majur">तुम्ही किती वर्षा पासून हे काम करता.</string>
+    <string name="hint_quantity_majur">तुमचा किती जणांचा ग्रुप आहे.?</string>
+    <string name="hint_mrp_majur">दर प्रति</string>
+    <string name="hint_discounted_mrp_majur">कमीत कमी किती रूपायां मध्ये काम कराल.?</string>
+
+
+    <string name="hint_product_name_plamber">आपण कोणकोणती कामे करू शकता या बाबत लिहा.</string>
+    <string name="hint_product_detail_plamber">तुम्ही किती वर्षा पासून हे काम करता.</string>
+    <string name="hint_quantity_plamber">तुमचा किती जणांचा ग्रुप आहे.?</string>
+    <string name="hint_mrp_plamber">दर प्रति</string>
+    <string name="hint_discounted_mrp_plamber">कमीत कमी किती रूपायां मध्ये काम कराल.?</string>
+
+    <string name="hint_product_name_pashu_chikitsak">तुमचे नाव लिहा.</string>
+    <string name="hint_product_detail_pashu_chikitsak">तुम्ही किती वर्षा पासून पशू वैदयकीय क्षेत्रात काम करता.?</string>
+    <string name="hint_quantity_pashu_chikitsak">तुमचा किती जणांचा ग्रुप आहे.?</string>
+    <string name="hint_mrp_pashu_chikitsak">दर प्रति</string>
+    <string name="hint_discounted_mrp_pashu_chikitsak">कमीत कमी किती रूपायां मध्ये सेवा देऊ शकता.?</string>
+
+    <string name="hint_product_name_porty_farm">आपल्या पोल्ट्री फार्मचे नाव लिहा.</string>
+    <string name="hint_product_detail_porty_farm">आपल्या कडे कोणत्या प्रकारच्या कोंबड्या आहेत.? अंडे की मांस.?</string>
+    <string name="hint_quantity_porty_farm">साधारण किती प्रमानात उपलब्ध.?</string>
+    <string name="hint_mrp_porty_farm">दर प्रति</string>
+    <string name="hint_discounted_mrp_porty_farm">कमीत कमी किती रूपायां मध्ये द्याल.?</string>
+
+    <string name="hint_product_name_goat_farm">आपल्या गोट फार्मचे नाव लिहा.</string>
+    <string name="hint_product_detail_goat_farm">आपल्या कडे कोणत्या जातीच्या शेळ्या मेंढय आहेत.?</string>
+    <string name="hint_quantity_goat_farm">साधारण किती प्रमानात उपलब्ध.?</string>
+    <string name="hint_mrp_goat_farm">दर प्रति</string>
+    <string name="hint_discounted_mrp_goat_farm">कमीत कमी किती रूपायां मध्ये द्याल.?</string>
+
+
+    <string name="hint_mrp_dugdh">दर प्रति</string>
+    <string name="hint_discounted_mrp_dugdh">कमीत कमी किती रूपायां मध्ये द्याल.?</string>
+
+    <string name="hint_mrp_sheti_seva">दर प्रति</string>
+    <string name="hint_discounted_mrp_sheti_seva">कमीत कमी किती रुपये आकाराल.?</string>
+
+    <string name="hint_product_name_krushi_udyog">आपल्या उद्योगाचे नाव लिहा.</string>
+    <string name="hint_product_detail_krushi_udyog">आपल्या कडील प्रोडक्टस बाबत अधिक लिहा.</string>
+    <string name="hint_quantity_krushi_udyog">साधारण किती प्रमानात उपलब्ध.?</string>
+    <string name="hint_mrp_krushi_udyog">दर प्रति</string>
+    <string name="hint_discounted_mrp_krushi_udyog">कमीत कमी किती रुपये आकाराल.?</string>
+
+    <string name="hint_product_name_itar">आपल्या व्यवसायाचे नाव लिहा.</string>
+    <string name="hint_product_detail_itar">व्यवसाया बाबत अधिक लिहा.</string>
+    <string name="hint_quantity_itar">साधारण किती प्रमानात उपलब्ध.?</string>
+    <string name="hint_mrp_itar">दर प्रति</string>
+    <string name="hint_discounted_mrp_itar">कमीत कमी किती रुपये आकाराल.?</string>
+
+
+
+    <!-- res/values-mr/strings.xml -->
+    <string-array name="units_land">
+        <item>युनिट</item>
+        <item>गुंठा</item>
+        <item>बिघा</item>
+        <item>एकर</item>
+        <item>हेक्टर</item>
+        <item>चौरस फूट</item>
+    </string-array>
+
+    <string-array name="units_shetmal">
+        <item>युनिट</item>
+        <item>किलो</item>
+        <item>मिली</item>
+        <item>क्विंटल</item>
+        <item>टन</item>
+        <item>बॅग</item>
+        <item>बोनी</item>
+        <item>पीस</item>
+    </string-array>
+
+    <string-array name="units_khate_avjare">
+        <item>युनिट</item>
+        <item>किलो</item>
+        <item>मिली</item>
+        <item>बॅग</item>
+        <item>पीस</item>
+    </string-array>
+
+    <string-array name="units_bhade_seva">
+        <item>भाडे कशानुसार घेता.?(तास/गुंठा/एकर/दिवस)</item>
+        <item>तास</item>
+        <item>दिवस</item>
+        <item>गुंठा</item>
+        <item>एकर</item>
+        <item>हेक्टर</item>
+    </string-array>
+
+    <string-array name="units_bibiyane">
+        <item>युनिट</item>
+        <item>किलो</item>
+        <item>बॅग</item>
+    </string-array>
+
+    <string-array name="units_ropvatika">
+        <item>युनिट</item>
+        <item>नग</item>
+        <item>पिशवी</item>
+        <item>ट्रे</item>
+    </string-array>
+
+    <string-array name="units_khate">
+        <item>युनिट</item>
+        <item>किलो</item>
+        <item>टन</item>
+        <item>ट्रॉली</item>
+    </string-array>
+
+    <string-array name="units_khichadi">
+        <item>युनिट</item>
+        <item>किलो</item>
+        <item>ग्राम</item>
+        <item>लिटर</item>
+        <item>मिली</item>
+        <item>नग</item>
+        <item>पिशवी</item>
+    </string-array>
+
+    <string-array name="units_kamgar_majur">
+        <item>युनिट</item>
+        <item>तास</item>
+        <item>दिवस</item>
+        <item>महिना</item>
+        <item>वर्ष</item>
+    </string-array>
+
+    <string-array name="units_plumber_wireman">
+        <item>युनिट</item>
+        <item>तास</item>
+        <item>दिवस</item>
+    </string-array>
+
+    <string-array name="units_janavar_doctor">
+        <item>युनिट</item>
+        <item>तास</item>
+        <item>व्हिजिट</item>
+    </string-array>
+
+    <string-array name="units_porty_farm">
+        <item>युनिट</item>
+        <item>नग</item>
+        <item>किलो</item>
+    </string-array>
+
+    <string-array name="units_goat_farm">
+        <item>युनिट</item>
+        <item>नग</item>
+        <item>किलो</item>
+    </string-array>
+
+    <string-array name="units_dudh">
+        <item>युनिट</item>
+        <item>लिटर</item>
+        <item>मिली</item>
+    </string-array>
+
+    <string-array name="units_sheti_seva">
+        <item>युनिट</item>
+        <item>तास</item>
+        <item>दिवस</item>
+    </string-array>
+
+    <string-array name="units_krushi_udog">
+        <item>युनिट</item>
+        <item>नग</item>
+        <item>किलो</item>
+        <item>लिटर</item>
+    </string-array>
+
+    <string-array name="units_itar_vyavsay">
+        <item>युनिट</item>
+        <item>नग</item>
+        <item>किलो</item>
+        <item>लिटर</item>
+        <item>कॅन</item>
+    </string-array>
+
+
+    <!-- Marathi -->
+    <string name="hint_mrp_per_unit">दर प्रति %1$s</string>
+    <string name="hint_discounted_mrp_per_unit">डिस्काउंट देऊन दर प्रति %1$s</string>
+
+    <string name="hint_mrp_bhadetav">प्रती %1$s किती दर आकाराल.?</string>
+    <string name="hint_discounted_mrp_bhadetav">डिस्काउंट देऊन प्रती %1$s किती दर आकाराल.?</string>
+
+    <string name="hint_mrp_kamgar">प्रती %1$s किती दर आकाराल.?</string>
+    <string name="hint_mrp_wireman_chikitsak">प्रती %1$s किती दर आकाराल.?</string>
+
+    <string name="hint_ropvatika_mrp">एक %1$s किती रूपयांना.?</string>
+    <string name="hint_ropvatika_discount">डिस्काउंट देऊन एक %1$s कितीला द्याल.?</string>
+
+
+    <string name="hint_mrp_ropvatika">एक %1$s किती रूपयांना.?</string>
+    <string name="hint_discounted_ropvatika">डिस्काउंट देऊन एक %1$s कितीला द्याल.?</string>
+
+    <string name="hint_mrp_direct">किती रुपयांना विक्री करायचे आहे.?</string>
+    <string name="hint_discounted_direct">डिस्काउंट देऊन कमीत कमी कितीला द्याल.?</string>
+
+    <string name="hint_mrp_krushi_tourism">प्रति व्यक्ती दर</string>
+    <string name="hint_discounted_krushi_tourism">डिस्काउंट देऊन प्रति व्यक्ती दर</string>
+
+    <string name="hint_mrp_animal_selling">दर</string>
+    <string name="hint_discounted_animal_selling">डिस्काउंट देऊन कमीत कमी कितीला द्याल</string>
+
+    <!-- Generic (for dynamic unit) -->
+    <string name="hint_discounted_per_unit">डिस्काउंट देऊन दर प्रती %1$s किती रुपये.?</string>
+
+    <string name="hint_mrp_per_unit_charge">प्रती %1$s किती दर आकाराल.?</string>
+    <string name="hint_discounted_per_unit_charge">डिस्काउंट देऊन प्रती %1$s किती दर आकाराल.?</string>
+
+
+    <string name="error_select_category">कृपया श्रेणी निवडा</string>
+    <string name="error_select_unit">कृपया युनिट निवडा</string>
+    <string name="error_select_rent_unit">भाडे कशानुसार घेता.?(तास/गुंठा/एकर/दिवस) निवडा.!</string>
+    <string name="error_mrp_gt_discount">कृपया लक्षात घ्या, MRP किंमत विक्री किमतीपेक्षा जास्त असावी.</string>
+    <string name="error_upload_photo">कृपया फोटो निवडा.!</string>
+
+
+    <string name="error_select_shop">कृपया शॉप निवडा</string>
+    <string name="error_select_district">कृपया जिल्हा निवडा</string>
+    <string name="error_select_taluka">कृपया तालुका निवडा</string>
+    <string name="error_select_village">कृपया गाव निवडा</string>
+    <string name="error_enter_name">कृपया उत्पादकाचे नाव लिहा.</string>
+    <string name="error_enter_mobile">उत्पादकचा मोबाइल नंबर लिहा.</string>
+    <string name="error_invalid_mobile">मोबाइल नंबर १० अंकी हवा.!</string>
+
+    <string name="choose_state">राज्य निवडा</string>
+
+    <string-array name="user_types">
+        <item>तुम्ही कोण आहात ते निवडा.!</item>
+        <item>शेतकरी</item>
+        <item>शेतमाल व्यापारी</item>
+        <item>शेती निगडीत व्यवसाय</item>
+        <item>थेट ग्राहक (नोकरदार वगैरे)</item>
+    </string-array>
+
+
+    <string-array name="shetiUnits">
+        <item>कृपया गुंठा/एकर/हेक्टर निवडा.</item>
+        <item>हेक्टर</item>
+        <item>एकर</item>
+        <item>गुंठा</item>
+    </string-array>
+
+    <string-array name="shetiUnits_mr">
+        <item>कृपया गुंठा/एकर/हेक्टर निवडा.</item>
+        <item>हेक्टर</item>
+        <item>एकर</item>
+        <item>गुंठा</item>
+    </string-array>
+
+
+    <string-array name="jaminichaPrakar_display">
+        <item>कृपया जमिनीचा प्रकार निवडा</item>
+        <item>सुपिक जमिन</item>
+        <item>मध्यम जमिन</item>
+        <item>मुरमाड जमिन</item>
+        <item>उथळ काळी जमिन</item>
+        <item>भारी काळी जमिन</item>
+        <item>मध्यम काळी जमिन</item>
+        <item>समुद्र काठच्या गाळाची जमिन</item>
+        <item>लाल मातीची जमिन</item>
+        <item>नदीकाठची गाळाची जमिन</item>
+    </string-array>
+
+    <string-array name="jaminichaPrakar_marathi">
+        <item>कृपया जमिनीचा प्रकार निवडा</item>
+        <item>सुपिक जमिन</item>
+        <item>मध्यम जमिन</item>
+        <item>मुरमाड जमिन</item>
+        <item>उथळ काळी जमिन</item>
+        <item>भारी काळी जमिन</item>
+        <item>मध्यम काळी जमिन</item>
+        <item>समुद्र काठच्या गाळाची जमिन</item>
+        <item>लाल मातीची जमिन</item>
+        <item>नदीकाठची गाळाची जमिन</item>
+    </string-array>
+
+    <string name="select_district">कृपया जिल्हा निवडा</string>
+    <string name="select_taluka">कृपया तालुका निवडा</string>
+    <string name="select_village">कृपया गाव निवडा</string>
+    <string name="select_farm_area">कृपया गुंठा/एकर/हेक्टर निवडा.</string>
+    <string name="select_land_type">कृपया जमिनीचा प्रकार निवडा</string>
+
+    <string name="select_crop_warning">कृपया पिक निवडा.!</string>
+    <string name="enter_crop_date_warning">कृपया लागवड कधी केली ते भरा.!</string>
+
+    <string name="error_select_state">कृपया राज्य निवडा..!</string>
+
+    <string name="please_select_shop">कृपया शॉप निवडा</string>
+    <string name="select_shop" translatable="false">ई-दुकान निवडा</string>
+
+    <string name="refer_a_friend">रेफर करा</string>
+    <string name="e_shop">ई-दुकान</string>
+    <string name="satellite_service_normal">शक्तिमान सेवा</string>
+    <string name="give_feedback">आपला अभिप्राय कळवा</string>
+    <string name="terms">अटी</string>
+    <string name="refund_policy">रिफंड पॉलिसी</string>
+    <string name="rs12_per_guntha">१२ रुपये/- प्रति गुंठा</string>
+    <string name="rs499_per_acre">४९९ रुपये/- प्रति एकर</string>
+    <string name="monthly_plan">मासिक प्लान</string>
+    <string name="quarterly_plan">तिमाही प्लान</string>
+    <string name="yearly_plan">वार्षिक प्लान</string>
+    <string name="e_dukaan_service">ई - दुकान सेवा</string>
+    <string name="welcome_to_hello_krishi_s_e_dukaan_service">हॅलो कृषीच्या ई - दुकान सेवेत तुमचं स्वागत आहे.</string>
+    <string name="visit_e_dukaan">ई - दुकान पहा</string>
+    <string name="shop_link">" ई - दुकान वेबसाईट वरून तुम्हाला हव्या असलेल्या वस्तू, सेवा योग्य किंमतीत ऑर्डर करा. \n\nई - दुकानाची लिंक: "</string>
+
+</resources>

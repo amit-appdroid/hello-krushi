@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".Activities.LoginActivity">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:background="@color/backgroundHome"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RelativeLayout
+            android:id="@+id/backLayout"
+            android:orientation="horizontal"
+            android:background="@drawable/ripple_effect"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent">
+            <ImageView
+                android:id="@+id/back"
+                android:src="@drawable/ic_back"
+                android:layout_marginTop="10dp"
+                android:layout_marginRight="10dp"
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                app:tint="@color/grey" />
+
+            <ImageView
+                android:src="@drawable/ic_krushi_green_logo"
+                android:elevation="10dp"
+                android:layout_marginTop="40dp"
+                android:layout_marginBottom="25sp"
+                android:layout_width="match_parent"
+                android:layout_height="100dp"/>
+
+
+        </RelativeLayout>
+    </androidx.appcompat.widget.Toolbar>
+
+    <View
+        android:layout_below="@id/toolbar"
+        android:background="@color/grey"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"/>
+
+        <LinearLayout
+            android:layout_below="@id/toolbar"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingBottom="10dp">
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <ImageView
+                    android:visibility="gone"
+                    android:layout_width="250dp"
+                    android:layout_height="250dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="160dp"
+                    android:layout_marginBottom="25dp"
+                    android:adjustViewBounds="true"
+                    android:elevation="5dp"
+                    android:src="@drawable/login_img" />
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:orientation="vertical"
+                android:elevation="10dp"
+                android:paddingBottom="30dp"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+                <TextView
+                    android:id="@+id/loginTxt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginTop="15dp"
+                    android:fontFamily="@font/inter_medium"
+                    android:text="@string/please_login"
+                    android:textColor="@color/accent"
+                    android:textSize="20dp" />
+
+                <TextView
+                    android:id="@+id/subTxt"
+                    android:layout_below="@id/loginTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginRight="15dp"
+                    android:textColor="@color/grey"
+                    android:text="@string/please_enter_your_contact_details_in_order_to_login_account" />
+
+                <LinearLayout
+                    android:id="@+id/mobileNoLayout"
+                    android:background="@drawable/grey_border"
+                    android:layout_below="@id/subTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="25dp"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginRight="15dp"
+                    android:padding="10dp"
+                    android:orientation="horizontal">
+
+                    <EditText
+                        android:id="@+id/contryCode"
+                        android:layout_width="80dp"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="10dp"
+                        android:inputType="phone"
+                        android:backgroundTint="@color/transparent"
+                        android:visibility="gone"
+                        android:drawableLeft="@drawable/ic_call"
+                        android:drawablePadding="10dp"
+                        android:drawableTint="@color/grey"
+                        android:hint="+91"
+                        android:singleLine="true"
+                        android:textColor="@color/accent"
+                        android:textColorHint="@color/grey"
+                        android:textSize="17dp" />
+
+                    <com.hbb20.CountryCodePicker
+                        android:id="@+id/countryCodePicker"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        app:ccp_contentColor="@color/grey"
+                        app:ccp_showNameCode="true" />
+
+                    <EditText
+                        android:id="@+id/edMobileNum"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginLeft="-10dp"
+                        android:backgroundTint="@color/transparent"
+                        android:hint="@string/enter_mobile_no"
+                        android:inputType="phone"
+                        android:singleLine="true"
+                        android:textColor="@color/accent"
+                        android:textColorHint="@color/grey"
+                        android:textSize="17dp" />
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/term"
+                    android:layout_above="@id/sendOTP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center"
+                    android:layout_marginTop="80dp"
+                    android:layout_marginLeft="15dp"
+                    android:layout_marginRight="15dp"
+                    android:fontFamily="@font/inter"
+                    android:textSize="13dp"
+                    android:text="@string/by_continue_you_agree_to_our_privacy_policy"/>
+
+                <Button
+                    android:id="@+id/sendOTP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_above="@id/register"
+                    android:layout_marginStart="20dp"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginEnd="20dp"
+                    android:layout_marginBottom="20dp"
+                    android:background="@drawable/login_btn"
+                    android:fontFamily="@font/inter"
+                    android:text="@string/continue_now"
+                    android:textAllCaps="false"
+                    android:textColor="@color/white"
+                    android:textSize="18sp"
+                    android:theme="@style/Theme.ForTextView" />
+
+                <TextView
+                    android:id="@+id/register"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="10dp"
+                    android:layout_marginBottom="10dp"
+                    android:background="@drawable/ripple_effect"
+                    android:layout_alignParentBottom="true"
+                    android:gravity="center"
+                    android:text=""
+                    android:textSize="13dp"
+                    android:fontFamily="@font/inter"/>
+            </RelativeLayout>
+
+        </LinearLayout>
+    <!--<ScrollView
+        android:id="@+id/registerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:paddingBottom="10dp">
+
+            <com.airbnb.lottie.LottieAnimationView
+                android:id="@+id/animationView"
+                android:layout_width="300dp"
+                android:layout_height="300dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                app:lottie_autoPlay="true"
+                app:lottie_loop="true"
+                app:lottie_rawRes="@raw/login_anim" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="10dp"
+                android:text="@string/please_login"
+                android:textColor="@color/accent"
+                android:textSize="22dp"
+                android:textStyle="bold" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="25dp"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/contryCode"
+                    android:layout_width="80dp"
+                    android:layout_height="40dp"
+                    android:layout_marginLeft="20dp"
+                    android:inputType="phone"
+                    android:backgroundTint="@color/transparent"
+                    android:visibility="gone"
+                    android:drawableLeft="@drawable/ic_call"
+                    android:drawablePadding="10dp"
+                    android:drawableTint="@color/grey"
+                    android:hint="+91"
+                    android:singleLine="true"
+                    android:textColor="@color/accent"
+                    android:textColorHint="@color/grey"
+                    android:textSize="17dp" />
+
+                <com.hbb20.CountryCodePicker
+                    android:id="@+id/countryCodePicker"
+                    app:ccp_showNameCode="true"
+                    app:ccp_contentColor="@color/grey"
+                    android:layout_marginLeft="10dp"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+
+                <EditText
+                    android:id="@+id/edMobileNum"
+                    android:layout_width="match_parent"
+                    android:layout_height="40dp"
+                    android:inputType="phone"
+                    android:layout_marginLeft="-10dp"
+                    android:layout_marginRight="20dp"
+                    android:backgroundTint="@color/transparent"
+                    android:hint="@string/enter_mobile_no"
+                    android:singleLine="true"
+                    android:textColor="@color/accent"
+                    android:textColorHint="@color/grey"
+                    android:textSize="17dp" />
+            </LinearLayout>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginLeft="50dp"
+                android:layout_marginRight="20dp"
+                android:background="@color/grey" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="10dp"
+                android:gravity="center"
+                android:text="@string/by_continue_you_agree_to_our_privacy_policy" />
+
+            <Button
+                android:id="@+id/sendOTP"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20dp"
+                android:layout_marginTop="50dp"
+                android:layout_marginRight="20dp"
+                android:background="@drawable/login_btn"
+                android:text="@string/continue_now"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/register"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="10dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginRight="10dp"
+                android:layout_marginBottom="10dp"
+                android:background="@drawable/ripple_effect"
+                android:gravity="center"
+                android:text=""
+                android:textSize="14dp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+    </ScrollView>-->
+
+    <!--<ImageView
+        android:id="@+id/logo"
+        android:src="@drawable/ic_krushi_green_logo"
+        android:layout_above="@id/tagline"
+        android:layout_centerHorizontal="true"
+        android:layout_width="300dp"
+        android:layout_height="200dp"/>
+
+    <TextView
+        android:id="@+id/tagline"
+        android:text="#परिपूर्ण डिजिटल मंच"
+        android:textSize="22dp"
+        android:textColor="@color/primaryDark"
+        android:fontFamily="@font/mukta_vaani"
+        android:textStyle="italic"
+        android:layout_marginTop="5dp"
+        android:layout_marginBottom="30dp"
+        android:layout_above="@id/white_bg"
+        android:layout_centerHorizontal="true"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"/>
+
+    <LinearLayout
+        android:id="@+id/white_bg"
+        android:orientation="vertical"
+        android:layout_alignParentBottom="true"
+        android:paddingLeft="20dp"
+        android:paddingRight="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="लॉगिन/साइन अप करा"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+            <EditText
+                android:id="@+id/contryCode"
+                android:hint="+91"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:padding="10dp"
+                android:inputType="phone"
+                android:gravity="center"
+                android:layout_marginTop="5dp"
+                android:background="@drawable/left_side_corner_bg"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"/>
+
+            <EditText
+                android:id="@+id/edMobileNum"
+                android:hint="तुमचा मोबाइल नं."
+                android:textColor="@color/black"
+                android:padding="10dp"
+                android:inputType="phone"
+                android:background="@drawable/right_side_corner_bg"
+                android:layout_marginTop="5dp"
+                android:layout_width="match_parent"
+                android:layout_height="40dp"/>
+        </LinearLayout>
+
+    </LinearLayout>-->
+</RelativeLayout>

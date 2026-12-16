@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/layout"
+    android:padding="10dp"
+    android:foreground="@drawable/ripple_effect"
+    android:background="@drawable/transparant_bg"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content">
+
+    <ImageView
+        android:id="@+id/check"
+        android:layout_width="25dp"
+        android:layout_height="25dp"
+        android:layout_alignRight="@id/pikImage"
+        android:layout_margin="5dp"
+        android:background="#B3C3C3C3"
+        android:elevation="2dp"
+        android:padding="6dp"
+        android:src="@drawable/ic_check" />
+
+    <ImageView
+        android:id="@+id/pikImage"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_centerHorizontal="true" />
+
+    <TextView
+        android:id="@+id/pikName"
+        android:text="@string/crop_name"
+        android:textSize="16sp"
+        android:textColor="@color/accent"
+        android:fontFamily="@font/inter_medium"
+        android:gravity="center"
+        android:ellipsize="end"
+        android:singleLine="true"
+        android:layout_below="@id/pikImage"
+        android:layout_width="100dp"
+        android:layout_height="wrap_content"/>
+</RelativeLayout>

@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="emptyForDistrict">
+        <item>Select District</item>
+    </string-array>
+
+<!--    <string-array name="shetiUnits">
+        <item>कृपया गुंठा/एकर/हेक्टर निवडा.</item>
+        <item>हेक्टर</item>
+        <item>एकर</item>
+        <item>गुंठा</item>
+    </string-array>-->
+
+    <string-array name="farm_type">
+        <item>Select Category</item>
+        <item>Farm</item>
+        <item>Polyhouse</item>
+        <item>Terrace Garden</item>
+        <item>Water Body</item>
+    </string-array>
+
+    <string-array name="shetiKhetra">
+        <item>कृपया शेती क्षेत्र निवडा</item>
+        <item>१ एकर पेक्षा कमी</item>
+        <item>१ ते ३ एकर</item>
+        <item>३ ते ५ एकर</item>
+        <item>५ ते १० एकर</item>
+        <item>१० ते २० एकर</item>
+        <item>२० ते ३० एकर</item>
+        <item>३० एकरहून अधिक</item>
+    </string-array>
+
+    <string-array name="jaminichaPrakar">
+        <item>कृपया जमिनीचा प्रकार निवडा</item>
+        <item>सुपिक जमिन</item>
+        <item>मध्यम जमिन</item>
+        <item>मुरमाड जमिन</item>
+        <item>उथळ काळी जमिन</item>
+        <item>भारी काळी जमिन</item>
+        <item>मध्यम काळी जमिन</item>
+        <item>समुद्र काठच्या गाळाची जमिन</item>
+        <item>लाल मातीची जमिन</item>
+        <item>नदीकाठची गाळाची जमिन</item>
+    </string-array>
+
+    <string-array name="pikCategory">
+        <item>प्रकार निवडा</item>
+        <item>नगदी पिके</item>
+        <item>अन्नधान्य</item>
+        <item>कडधान्य</item>
+        <item>फळभाजी</item>
+        <item>पालेभाजी</item>
+        <item>फळे</item>
+        <item>फुले</item>
+        <item>शेंगा वर्गीय पिके</item>
+        <item>वनशेती</item>
+        <item>एक्सझोटिक चायनिज</item>
+        <item>मसाले व इतर</item>
+        <item>चारा पीक</item>
+    </string-array>
+
+    <string-array name="nagdiPika">
+        <item>पिक निवडा</item>
+        <item>ऊस</item>
+        <item>कापूस</item>
+        <item>मिरची</item>
+        <item>तंबाकू</item>
+        <item>इतर</item>
+    </string-array>
+
+
+
+    <string-array name="annadhanya">
+        <item>पिक निवडा</item>
+        <item>सोयाबीन</item>
+        <item>गहू</item>
+        <item>भात</item>
+        <item>ज्वारी</item>
+        <item>बाजरी</item>
+        <item>नाचणी</item>
+        <item>मका</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="kaddhanya">
+        <item>पिक निवडा</item>
+        <item>तूर</item>
+        <item>मूग</item>
+        <item>उडीद</item>
+        <item>मसूर</item>
+        <item>राजमा</item>
+        <item>मठ</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="palebhajya">
+        <item>पिक निवडा</item>
+        <item>मेथी</item>
+        <item>शेपू</item>
+        <item>पालक</item>
+        <item>कोथिंबीर</item>
+        <item>माठ</item>
+        <item>कडीपत्ता</item>
+        <item>अळू</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="falbhaji">
+        <item>पिक निवडा</item>
+        <item>टोमॅटो</item>
+        <item>वांगे</item>
+        <item>बटाटा</item>
+        <item>शेवगा</item>
+        <item>पत्ताकोबी</item>
+        <item>फुलकोबी</item>
+        <item>भेंडी</item>
+        <item>काकडी</item>
+        <item>मुळा</item>
+        <item>शिमला मिरची</item>
+        <item>तोंडली</item>
+        <item>भोपळा</item>
+        <item>दोडका</item>
+        <item>दुधी भोपळा</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="kandamula">
+        <item>पिक निवडा</item>
+        <item>कांदा</item>
+        <item>लसूण</item>
+        <item>रताळे</item>
+        <item>गाजर</item>
+        <item>हळद</item>
+        <item>भुईमूग</item>
+        <item>आले</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="userCat">
+        <item>शेतकरी</item>
+        <item>शेतमाल व्यापारी</item>
+        <item>शेती निगडीत व्यवसाय</item>
+        <item>थेट ग्राहक (नोकरदार वगैरे)</item>
+    </string-array>
+
+    <string-array name="vansheti">
+        <item>पिक निवडा</item>
+        <item>चंदन</item>
+        <item>बांबू</item>
+        <item>तुळस</item>
+        <item>सागवान</item>
+        <item>शतावरी</item>
+        <item>कडीपत्ता</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="fulsheti">
+        <item>पिक निवडा</item>
+        <item>झेंडू</item>
+        <item>शेवंती</item>
+        <item>मोगरा</item>
+        <item>निशिगंध</item>
+        <item>गुलाब</item>
+        <item>सूर्यफूल</item>
+        <item>करडई</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="shenga">
+        <item>पिक निवडा</item>
+        <item>पावटा</item>
+        <item>वाटाणा</item>
+        <item>गवार</item>
+        <item>चवळी</item>
+        <item>घेवडा</item>
+        <item>श्रावणी घेवडा</item>
+        <item>हरभरा</item>
+        <item>वाल</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="itar">
+        <item>पिक निवडा</item>
+        <item>स्वीट कॉर्न</item>
+        <item>जिरेनियम</item>
+        <item>चेरी टोमॅटो</item>
+        <item>आइसबर्ग लेटयस</item>
+        <item>लालो लेटयस</item>
+        <item>ब्रोकली</item>
+        <item>तुत्ती</item>
+        <item>चारा पिक</item>
+        <item>काली मिरी</item>
+        <item>तीळ</item>
+        <item>मोहरी</item>
+        <item>जवस</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="fale">
+        <item>पिक निवडा</item>
+        <item>सीताफळ</item>
+        <item>पपई</item>
+        <item>पेरू</item>
+        <item>कलिंगड</item>
+        <item>खरभुज</item>
+        <item>अंजीर</item>
+        <item>द्राक्षे</item>
+        <item>डाळिंब</item>
+        <item>चिकू</item>
+        <item>संत्री</item>
+        <item>मोसंबी</item>
+        <item>केळी</item>
+        <item>स्ट्रोबेरी</item>
+        <item>आंबा</item>
+        <item>नारळ</item>
+        <item>काजू</item>
+        <item>फणस</item>
+        <item>अननस</item>
+        <item>बोर</item>
+        <item>चिंच</item>
+        <item>लिंबू</item>
+        <item>आवळा</item>
+        <item>ड्रॅगन फ्रूट</item>
+        <item>इतर</item>
+    </string-array>
+
+    <string-array name="cropType">
+        <item>कोणते पिक घेत आहात ते निवडा</item>
+        <item>आंबा</item>
+        <item>आले</item>
+        <item>उडीद आणि मूग</item>
+        <item>ऊस</item>
+        <item>कांदा</item>
+        <item>काकडी</item>
+        <item>कापूस</item>
+        <item>केळी</item>
+        <item>कोबी</item>
+        <item>खरबूज</item>
+        <item>गहू</item>
+        <item>ज्वारी</item>
+        <item>टोमॅटो</item>
+        <item>ढोबळी मिरची आणि मिरची</item>
+        <item>डाळिंब</item>
+        <item>तूर</item>
+        <item>द्राक्षे</item>
+        <item>द्वदल धान्य</item>
+        <item>पपई</item>
+        <item>बटाटा</item>
+        <item>बाजरी</item>
+        <item>भात</item>
+        <item>मका</item>
+        <item>भुईमूग</item>
+        <item>भेंडी</item>
+        <item>लिंबूवर्गीय</item>
+
+        <item>वांगी</item>
+        <item>सफरचंद</item>
+        <item>सोयाबीन</item>
+        <item>हरभरा</item>
+        <item>हळद</item>
+        <item>सोयाबीन</item>
+        <item>इतर</item>
+    </string-array>
+    <string-array name="area_units">
+        <item>एकर</item>
+        <item>हेक्टर</item>
+        <item>चौरस मीटर</item>
+        <item>चौरस किलोमीटर</item>
+        <item>चौरस फूट</item>
+        <item>चौरस यार्ड</item>
+        <item>चौरस मैल</item>
+        <item>गुंठा</item>
+        <item>बिघा</item>
+    </string-array>
+
+</resources>
