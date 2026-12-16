@@ -1,2 +1,8 @@
 .DS_Store
 node_modules/
+*.log
+
+# Firebase service-account private keys: never commit these
+serviceKey*.json
+*-service.json
+*-firebase-adminsdk-*.json

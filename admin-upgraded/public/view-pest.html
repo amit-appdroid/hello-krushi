@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>View Pests</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Custom styles for this template-->
+    <link href="css/sb-admin-2.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        .scroll-crop-field {
+            overflow-x: scroll;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            max-width: 100%;
+            padding-bottom: 10px;
+        }
+
+        .scroll-crop-field::-webkit-scrollbar {
+            width: 0px;
+            height: 0px;
+        }
+
+        #addcropDescription,
+        #updatecropDescription,
+        #addpesticides,
+        #viewpesticides,
+        #addprevention,
+        #viewprevention {
+            max-width: 100%;
+            height: 12.5rem;
+        }
+
+        .desc-drone {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            font-size: 12px;
+            text-overflow: ellipsis;
+        }
+
+        .text-drone-title {
+            display: -webkit-box;
+            -webkit-line-clamp: 1;
+            font-size: 20px;
+            /* font-weight: 900; */
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        table td {
+            font-size: 10px;
+        }
+
+        table th {
+            font-size: 12px;
+        }
+
+        .filterproductbutton {
+            cursor: pointer;
+            font-size: 13px;
+            font-weight: 500;
+            max-width: 250px;
+            border-radius: 25px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            padding-left: 20px;
+            padding-right: 20px;
+        }
+
+
+
+        @media (max-width: 769px) {
+            .filterproductbutton {
+                font-size: 10px;
+                font-weight: 500;
+                border-radius: 25px;
+                padding-top: 10px;
+                padding-bottom: 10px;
+                padding-left: 15px;
+                padding-right: 15px;
+            }
+        }
+
+        @media (max-width: 426px) {
+
+            .filterproductbutton {
+                font-size: 10px;
+                font-weight: 500;
+                border-radius: 25px;
+                padding-top: 5px;
+                padding-bottom: 5px;
+                padding-left: 20px;
+                padding-right: 20px;
+            }
+        }
+    </style>
+
+
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+           justify-content: center;">
+                <img src="img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link" href="./Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./packages.html">
+                    <i class="fas fa-id-card-alt" aria-hidden="true"></i>
+                    <span>Shop Packages</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./crops.html">
+                    <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                    <span>Crop Management</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./drones.html">
+                    <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    <span>Drones</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./shops.html">
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <span>Shops</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./leadusers.html">
+                    <i class="fas far fa-house-user" aria-hidden="true"></i>
+                    <span>Lead Users</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/shop-agents.html">
+                    <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                    <span>Shop Agents</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/addcoupon.html">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Add Coupon</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/viewcoupon.html">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>View Coupons</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/addBanner.html">
+                    <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+                    <span>Add Banner</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/bannerContent.html">
+                    <i class="fas fa-rectangle-list" aria-hidden="true"></i>
+                    <span>Add Content</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/scrollBanner.html">
+                    <i class="fas fa-scroll" aria-hidden="true"></i>
+                    <span>Scroll</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./video-library.html">
+                    <i class="fas far fa-file-video" aria-hidden="true"></i>
+                    <span>Video library</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./crop.html">
+                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                    <span>Crop</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./reviews.html">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span>Reviews</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow"></nav>
+                <div class="container-fluid">
+                    <div class="card border-0 shadow-sm rounded-0">
+                        <div class="card-header bg-transparent border-0 shadow-none rounded-0">
+                            <div class="d-flex align-items-center justify-content-between">
+                                <h6>Pest Info</h6>
+                                <div id="renderCropInfo" class="d-none text-center">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-body d-flex align-items-center justify-content-start"
+                            style="flex-direction: column;">
+                            <div id="NoProduct" style=" display: flex;justify-content: center;">
+                                <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json"
+                                    background="transparent" speed="0.5" style="width: 250px; height: 250px;" loop
+                                    autoplay></lottie-player>
+                            </div>
+                            <div class="row g-2 d-none mb-3" id="renderPestData">
+
+                            </div>
+                            <div style="display: flex; justify-content: center;">
+                                <button class="btn btn-light btn-icon-split" id="NextBt" onclick="nextPage() ">
+                                    <span class="icon text-gray-600">
+                                        <i class="fas fa-arrow-down"></i>
+                                    </span>
+                                    <span class="text">Next</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+    <!-- Bootstrap core JavaScript-->
+    <script src="vendor/jquery/jquery.min.js"></script>
+    <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <!-- Custom scripts for all pages-->
+    <script src="js/DatabaseConnection/dbConnection.js"></script>
+    <script src="js/sb-admin-2.min.js"></script>
+    <script src="./view-pest.js?version=1.0.1"></script>
+    <script src="moment.js"></script>
+    <script src="logout.js"></script>
+
+
+    <div class="modal fade" id="updatepest" tabindex="-1" aria-labelledby="updatedroneLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content border-0 rounded-0 shadow-sm ">
+                <div class="p-0 m-0 modal-header border-0 shadow-none rounded-0">
+                    <button type="button" class="text-white border-0 shadow-none rounded-0"
+                        style="width: 30px; height: 30px; font-size: 12px; background-color: #ff3d02;"
+                        data-dismiss="modal" aria-label="Close">
+                        <i class="fas fa-xmark fa-xl"></i>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="mt-2 mb-2 text-right">
+                        <h5>UPDATE PESTICIDE</h5>
+                    </div>
+                    <div class="text-left">
+                        <h5 id="renderCropName">Crop Name</h5>
+                    </div>
+                    <form>
+                        <div class="row g-1">
+                            <div class="col-12 mb-2 col-sm-12 col-md-12 col-xl-12 col-lg-12 mb-2">
+                                <label for="pestTitle" class="form-label">Pest Name</label>
+                                <input type="text" class="form-control shadow-none rounded-0" id="pestTitle"
+                                    name="pestTitle" placeholder="Pest Name.." />
+                                <span class="add-pest-name d-none text-danger mx-3" style="font-size: 10px;">Please fill
+                                    up Name</span>
+                            </div>
+                            <div class="col-12 mb-2 col-sm-12 col-md-12 col-xl-12 col-lg-12 mb-2">
+                                <label for="addprevention">Pest Prevention</label>
+                                <textarea type="text" class="form-control shadow-none rounded-0" id="addprevention"
+                                    name="Prevention" placeholder="Pest Prevention.."></textarea>
+                                <span class="add-pest-prev d-none text-danger mx-3" style="font-size: 10px;">Please fill
+                                    up Pest Prevention</span>
+                            </div>
+                            <div class="col-12 mb-2 col-sm-12 col-md-12 col-xl-12 col-lg-12 mb-4">
+                                <label for="addpesticides">Pest Pesticides</label>
+                                <textarea type="text" class="form-control shadow-none rounded-0" id="addpesticides"
+                                    name="Pesticides" placeholder="Pest Pesticides.."></textarea>
+                                <span class="add-pest-desc d-none text-danger mx-3" style="font-size: 10px;">Please fill
+                                    up Pest Pesticides</span>
+                            </div>
+                            <div class="col-12 mb-2 col-sm-12 col-md-12 col-xl-12 col-lg-12 text-center mb-2">
+                                <label for="addpestField">
+                                    <input type="file" onchange="uploadCropImages('addpestField' , 'addpestpreview' )"
+                                        name="add upload Drone Image" id="addpestField" class="d-none">
+                                    <img id="addpestpreview" src="https://static.thenounproject.com/png/1231030-200.png"
+                                        class="card-img rounded" alt="">
+                                    <div>Upload Pest Image *</div>
+                                    <span class="add-pest-image d-none text-danger mx-3" style="font-size: 10px;">Please
+                                        upload image</span>
+                                </label>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <div class="text-center">
+                        <button type="button" id="UpdatePestCropData"
+                            class="btn btn-success border-0 shadow-none rounded-0">Update Pest</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>

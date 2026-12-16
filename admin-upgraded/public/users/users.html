@@ -1,0 +1,984 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Users</title>
+
+    <!-- Custom fonts for this template -->
+    <link href="../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom styles for this template -->
+    <link href="../css/sb-admin-2.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this page -->
+    <link href="../vendor/datatables/dataTables.bootstrap4.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css" />
+    <link rel="stylesheet" href="https://unpkg.com/js-datepicker/dist/datepicker.min.css">
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/base/jquery-ui.css" rel="Stylesheet"
+        type="text/css" />
+
+    <style>
+        .scroll-container-cats {
+            width: 100%;
+            overflow-x: auto;
+            white-space: nowrap;
+            list-style: none;
+            cursor: pointer;
+        }
+
+
+        /* Define the styles for each list item */
+        .scroll-container-cats .nav-item {
+            margin-right: 10px;
+        }
+
+        /* Webkit based browsers (e.g., Chrome, Safari) */
+        .scroll-container-cats::-webkit-scrollbar {
+            width: 3px;
+            height: 3px;
+        }
+
+        /* Track */
+        .scroll-container-cats::-webkit-scrollbar-track {
+            background: white;
+        }
+
+        /* Handle */
+        .scroll-container-cats::-webkit-scrollbar-thumb {
+            background-color: rgba(48, 200, 37, 0.935);
+            border-radius: 10px;
+        }
+
+
+        .scrolling {
+            max-height: 200px;
+            overflow-y: auto;
+        }
+
+        .scrolling {
+            scrollbar-width: thin;
+            scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+        }
+
+        /* Webkit based browsers (e.g., Chrome, Safari) */
+        .scrolling::-webkit-scrollbar {
+            width: 3px;
+            height: 3px;
+        }
+
+        /* Track */
+        .scrolling::-webkit-scrollbar-track {
+            background: white;
+        }
+
+        /* Handle */
+        .scrolling::-webkit-scrollbar-thumb {
+            background-color: #0f7208;
+            border-radius: 10px;
+        }
+
+        .loading-popup {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .loading-box {
+            text-align: center;
+            padding: 40px 80px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .loading-box p {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        .spinner {
+            width: 50px;
+            height: 50px;
+            border: 10px solid #ddd;
+            border-top: 10px solid #0f7208;
+            border-radius: 50%;
+            animation: spin 1.5s linear infinite;
+            margin: 0 auto 10px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .d-none {
+            display: none;
+        }
+    </style>
+
+</head>
+
+<body id="page-top">
+    <!-- Loading Overlay -->
+    <div id="loadingPopup" class="loading-popup d-none">
+        <div class="loading-box">
+            <div class="spinner"></div>
+            <p>Loading...</p>
+        </div>
+    </div>
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+           justify-content: center;">
+                <img src="../img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item ">
+                <a class="nav-link" href="../Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="./users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../packages.html">
+                    <i class="fas fa-id-card-alt" aria-hidden="true"></i>
+                    <span>Shop Packages</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../crops.html">
+                    <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                    <span>Crop Management</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../drones.html">
+                    <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    <span>Drones</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../shops.html">
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <span>Shops</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../leadusers.html">
+                    <i class="fas far fa-house-user" aria-hidden="true"></i>
+                    <span>Lead Users</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Coupons/shop-agents.html">
+                    <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                    <span>Shop Agents</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Coupons/addcoupon.html">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Add Coupon</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Coupons/viewcoupon.html">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>View Coupons</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/addBanner.html">
+                    <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+                    <span>Add Banner</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/bannerContent.html">
+                    <i class="fas fa-rectangle-list" aria-hidden="true"></i>
+                    <span>Add Content</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/scrollBanner.html">
+                    <i class="fas fa-scroll" aria-hidden="true"></i>
+                    <span>Scroll</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../video-library.html">
+                    <i class="fas far fa-file-video" aria-hidden="true"></i>
+                    <span>Video library</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../crop.html">
+                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                    <span>Crop</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../reviews.html">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span>Reviews</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow"
+                    style="display: none;">
+
+                </nav>
+                <!-- End of Topbar -->
+
+                <!-- Begin Page Content -->
+                <div class="container-fluid">
+                    <div style="
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 1rem;
+                ">
+                        <!-- Page Heading -->
+                        <h1 class="h3 mb-2 text-gray-800">Users</h1>
+                        <button class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm" id="GenerateReport"
+                            onclick="ExportData()"><i class="fas fa-download fa-sm text-white-50"></i> Generate
+                            Report</button>
+
+                    </div>
+                    <div id="NoProduct" style=" display: flex;justify-content: center;"> <lottie-player
+                            src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json" background="transparent"
+                            speed="1.5" style="width: 400px; height: 400px;" loop autoplay></lottie-player> </div>
+                    <!-- DataTales Example -->
+                    <div class="card shadow mb-4" id="UserListTable" style="display: none;margin-top: 1rem;">
+                        <div class="card-body ">
+                            <div class="d-flex align-items-center justify-content-end mb-2">
+                                <div id="scroll-filter-tags"
+                                    class="scroll-container-cats d-flex align-items-center justify-content-end"></div>
+                            </div>
+                            <div class="d-flex align-items-center justify-content-end mb-2">
+                                <div class="input-group-append">
+                                    <input
+                                        class="form-control form-control-md bg-light border-primary small shadow-none"
+                                        style="border-radius: 0px;" placeholder="Search for..." id="searchUserValue"
+                                        onkeyup="ResetFilterSearch(this.value)">
+                                    <button class="btn btn-primary btn-md border-0 shadow-none"
+                                        style="border-radius: 0px;" type="button" onclick="searchFilterUser()">
+                                        <i class="fas fa-search fa-sm"></i>
+                                    </button>
+                                </div>
+                                <button type="button" class="btn btn-light shadow-none mx-2 border-primary btn-md"
+                                    onclick="OpenFilter()" style="margin-right: 0.5rem;"><i class="fa fa-filter"
+                                        aria-hidden="true"></i></button>
+                                <button class="btn btn-danger shadow-none border-danger d-none btn-md mx-2"
+                                    onclick="ResetFilter()" style="border-radius: 0px; margin-right: 0.5rem;"> Reset
+                                </button>
+                            </div>
+
+                            <div id="onlyTable">
+                                <div class="table-responsive">
+                                    <table class="table table-bordered" id="dataTable">
+                                        <thead>
+                                            <tr>
+                                                <th>Reg Date</th>
+                                                <th>Name</th>
+                                                <th>Proffesion</th>
+                                                <th class="d-none" id="categoryPika">Category</th>
+                                                <th class="d-none" id="categoryCrop">Pika</th>
+                                                <th>District</th>
+                                                <th>Taluka</th>
+                                                <th>Village</th>
+                                                <th>Contact</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="tableData">
+
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                            <div style="display: flex; justify-content: flex-end;">
+                                <button class="btn btn-light btn-icon-split" id="previous" onclick="previousPage()">
+                                    <span class="icon text-gray-600">
+                                        <i class="fas fa-arrow-left"></i>
+                                    </span>
+                                    <span class="text">Previous</span>
+                                </button>
+                                <button class="btn btn-light btn-icon-split" id="next" onclick="nextPage() ">
+                                    <span class="icon text-gray-600">
+                                        <i class="fas fa-arrow-right"></i>
+                                    </span>
+                                    <span class="text">Next</span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="card-body d-none">
+                            <div id="WithoutFilter">
+                                <form class="form-inline mr-auto w-100 navbar-search"
+                                    style="display: flex;justify-content: flex-end; margin-bottom: 0.5rem">
+                                    <div class="input-group" style="margin-right: 0.5rem;">
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="District_Checked">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Village</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Taluka_Checked">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Taluka</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Village_Checked">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">District</span>
+                                        </button>
+                                        <input class="form-control bg-light border-0 small" placeholder="Search for..."
+                                            id="MySearch" onkeyup="ResetUserSearch(this.value)">
+                                        <div class="input-group-append">
+                                            <button class="btn btn-primary" type="button" onclick="searchUser()">
+                                                <i class="fas fa-search fa-sm"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-light" onclick="OpenFilter()"><i
+                                            class="fa fa-filter" aria-hidden="true"></i> Filter</button>
+                                </form>
+                                <div id="onlyTable">
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                            <thead>
+                                                <tr>
+                                                    <th>Reg Date</th>
+                                                    <th>Name</th>
+                                                    <th>Proffesion</th>
+                                                    <th>District</th>
+                                                    <th>Taluka</th>
+                                                    <th>Village</th>
+                                                    <th>Contact</th>
+                                                </tr>
+                                            </thead>
+                                            <!-- <tfoot>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Village</th>
+                                            <th>Taluka</th>
+                                            <th>District</th>
+                                            <th>Contact</th>
+                                            
+                                        </tr>
+                                    </tfoot> -->
+                                            <tbody id="tbody" style="height: 35rem;overflow-y: auto">
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                </div>
+                                <div style="display: flex; justify-content: flex-end;">
+                                    <button class="btn btn-light btn-icon-split" id="previous" onclick="previousPage()">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-left"></i>
+                                        </span>
+                                        <span class="text">Previous</span>
+                                    </button>
+                                    <button class="btn btn-light btn-icon-split" id="next" onclick="nextPage() ">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </span>
+                                        <span class="text">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="WithFilter" style="display: none">
+                                <form class="form-inline mr-auto w-100 navbar-search"
+                                    style="display: flex;justify-content: flex-end; margin-bottom: 0.5rem">
+                                    <div class="input-group" style="margin-right: 0.5rem;">
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none"
+                                            id="District_Checked_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">District</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Taluka_Checked_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Taluka</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Village_Checked_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Village</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none"
+                                            id="Category_Checked_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Category</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Crop_Checked_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Crop</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Profession_Only_Region">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Profession</span>
+                                        </button>
+                                        <input class="form-control bg-light border-0 small" placeholder="Search for..."
+                                            id="MyFilterSearch" onkeyup="ResetFilterSearch(this.value)">
+                                        <div class="input-group-append">
+                                            <button class="btn btn-primary" type="button" onclick="searchFilterUser()">
+                                                <i class="fas fa-search fa-sm"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-light" onclick="OpenFilter()"
+                                        style="margin-right: 0.5rem;"><i class="fa fa-filter" aria-hidden="true"></i>
+                                        Filter</button>
+                                    <button class="btn btn-danger" onclick="ResetFilter()"
+                                        style="margin-right: 0.5rem;">
+                                        Reset </button>
+                                </form>
+                                <div id="onlyTable_filter">
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                            <thead>
+                                                <tr>
+                                                    <th>Reg Date</th>
+                                                    <th>Name</th>
+                                                    <th>Proffesion</th>
+                                                    <th>Crop</th>
+                                                    <th>Proffesion</th>
+                                                    <th>District</th>
+                                                    <th>Taluka</th>
+                                                    <th>Village</th>
+                                                    <th>Contact</th>
+
+                                                </tr>
+                                            </thead>
+                                            <!-- <tfoot>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Village</th>
+                                            <th>Taluka</th>
+                                            <th>District</th>
+                                            <th>Contact</th>
+                                            
+                                        </tr>
+                                    </tfoot> -->
+                                            <tbody id="tbody_filter" style="height: 35rem;overflow-y: auto">
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                </div>
+                                <div style="    display: flex;
+                        justify-content: flex-end;">
+                                    <button class="btn btn-light btn-icon-split" id="previous_withFilter"
+                                        onclick="Previous_Page_filter()">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-left"></i>
+                                        </span>
+                                        <span class="text">Previous</span>
+                                    </button>
+                                    <button class="btn btn-light btn-icon-split" id="next_withFilter"
+                                        onclick="nextPage_Filter() ">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </span>
+                                        <span class="text">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div id="WithFilter_pikar" style="display: none">
+                                <form class="form-inline mr-auto w-100 navbar-search"
+                                    style="display: flex;justify-content: flex-end; margin-bottom: 0.5rem">
+                                    <div class="input-group" style="margin-right: 0.5rem;">
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="District_Checked_P">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">District</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Taluka_Checked_P">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Taluka</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Village_Checked_P">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Village</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Category_Checked">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Category</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Crop_Checked">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Crop</span>
+                                        </button>
+                                        <button href="#" class="btn btn-secondary btn-icon-split"
+                                            style="margin-right: 0.5rem;display: none" id="Profession_Checked_p">
+                                            <span class="icon text-white-50">
+                                                <i class="fas fa-arrow-right"></i>
+                                            </span>
+                                            <span class="text">Profession</span>
+                                        </button>
+
+                                        <input class="form-control bg-light border-0 small" placeholder="Search for..."
+                                            id="MyFilterSearch_MatCat" onkeyup="ResetFilterSearch_Main_cat(this.value)">
+                                        <div class="input-group-append" style="margin-right: 0.5rem;">
+                                            <button class="btn btn-primary" type="button"
+                                                onclick="searchFilterUser_Main_cat()">
+                                                <i class="fas fa-search fa-sm"></i>
+                                            </button>
+                                        </div>
+                                    </div>
+                                    <button type="button" class="btn btn-light" onclick="OpenFilter()"
+                                        style="margin-right: 0.5rem;"><i class="fa fa-filter" aria-hidden="true"></i>
+                                        Filter</button>
+                                    <button class="btn btn-danger" onclick="ResetFilter()"
+                                        style="margin-right: 0.5rem;">
+                                        Reset </button>
+                                </form>
+                                <div id="onlyTable_filter">
+                                    <div class="table-responsive">
+                                        <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                            <thead>
+                                                <tr>
+                                                    <th>Reg Date</th>
+                                                    <th>Name</th>
+                                                    <th>Proffesion</th>
+                                                    <th>Category</th>
+                                                    <th>Pika</th>
+                                                    <th>District</th>
+                                                    <th>Taluka</th>
+                                                    <th>Village</th>
+                                                    <th>Contact</th>
+
+                                                </tr>
+                                            </thead>
+                                            <!-- <tfoot>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Village</th>
+                                            <th>Taluka</th>
+                                            <th>District</th>
+                                            <th>Contact</th>
+                                            
+                                        </tr>
+                                    </tfoot> -->
+                                            <tbody id="tbody_filter_Pika" style="height: 35rem;overflow-y: auto">
+
+                                            </tbody>
+
+                                        </table>
+
+                                    </div>
+
+                                </div>
+                                <div style="    display: flex;
+                        justify-content: flex-end;">
+                                    <button class="btn btn-light btn-icon-split" disabled id="previous_Main_cat"
+                                        onclick="Previous_Page_filter__MainCategory()">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-left"></i>
+                                        </span>
+                                        <span class="text">Previous</span>
+                                    </button>
+                                    <button class="btn btn-light btn-icon-split" id="next_Main_cat"
+                                        onclick="Get_Pika_Sub_Category_Next_Pika() ">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-right"></i>
+                                        </span>
+                                        <span class="text">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- /.container-fluid -->
+
+            </div>
+            <!-- End of Main Content -->
+
+            <!-- Footer -->
+            <!-- <footer class="sticky-footer bg-white">
+                <div class="container my-auto">
+                    <div class="copyright text-center my-auto">
+                        <span>Copyright &copy; Your Website 2020</span>
+                    </div>
+                </div>
+            </footer> -->
+            <!-- End of Footer -->
+
+        </div>
+        <!-- End of Content Wrapper -->
+
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="FilterModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Filters</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="mb-3 g-2 filtermodal">
+                        <button type="button" class="btn px-5 btn-info shadow-none rounded-2"
+                            data-filteroption="Users">Users</button>
+                        <button type="button" class="btn px-5 btn-outline-info shadow-none rounded-2"
+                            data-filteroption="Sheti">Sheti</button>
+                    </div>
+
+                    <div>
+                        <div class="form-group filter-datewise" style="display: flex;">
+                            <label style="margin-top: 0.5rem;margin-right: 0.5rem;">From</label>
+                            <input class="form-control" id="ShowCropDate_other" disabled style="display: none;">
+                            <div class="input-group date" id="Filter_Date_From"
+                                style="margin-right: 1rem;width: 20rem;">
+                                <input type="text" class="form-control" id="datepicker_from" />
+                                <span class="input-group-append " id="calendar">
+
+                                </span>
+                            </div>
+                            <label style="margin-top: 0.5rem;margin-right: 0.5rem;">To</label>
+                            <div class="input-group date" id="Filter_Date_To" style="margin-right: 1rem;width: 20rem;">
+                                <input type="text" class="form-control" id="datepicker_to" />
+                                <span class="input-group-append " id="calendar">
+
+                                </span>
+                            </div>
+                        </div>
+                        <row class="filter-locations" style="display: flex;">
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Vibhag">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button"
+                                    id="dropdown_coins" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false">
+                                    विभाग
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_coins">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin" placeholder="विभाग"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button"
+                                    id="District_Drop_Down" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false" disabled>
+                                    जिल्हा
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="District_Drop_Down">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin1" placeholder="जिल्हा"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-dist" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Tal">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button" id="Tahasil"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    तालुका
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="Tahasil">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin2" placeholder="तालुका"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-Taluka" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_vill">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button" id="village"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    गाव
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="village">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin3" placeholder="गाव"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-village" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                        </row>
+                        <row class="filter-sheticategory d-none" style="display: flex;">
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="User_Peka">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button"
+                                    id="User_Peka_filter" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false">
+                                    पीक Category
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="User_Peka_filter">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin4"
+                                            placeholder="पीक Category" autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-MainCatgory" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;"
+                                id="User_Peka_Sub_Pika">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button"
+                                    id="User_Peka_Sub_filter" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false" disabled>
+                                    पीक
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="User_Peka_Sub_filter">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin5" placeholder="पीक"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-pika" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                        </row>
+                        <row class="filter-type">
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;"
+                                id="User_Peka_Sub_Pika">
+                                <button class="btn btn-secondary dropdown-toggle shadow-none" type="button"
+                                    id="User_Proffesion" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="false">
+                                    Proffesion
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="User_Proffesion   ">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin6"
+                                            placeholder="Proffesion" autofocus="autofocus">
+                                    </form>
+                                    <div id="Profession_menuItems" class="scrolling"></div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                        </row>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <button class="btn btn-danger" id="ResetFilterInModal" onclick="ResetFilter()"
+                        style="display: none;"> Reset Filter </button>
+                    <button class="btn btn-primary" onclick="ApplyFilter()" data-dismiss="modal"> Apply Filter </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-sm modal-dialog-centered ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <img id="profilepic" src="" alt="Girl in a jacket" style="width: -webkit-fill-available;">
+                </div>
+
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.3.0/papaparse.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <!-- <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.9.0/jquery.min.js"></script>  
+<script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.9.0/jquery-ui.min.js"></script> -->
+
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js" type="text/javascript"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js" type="text/javascript"></script>
+    <!-- <script src="https://unpkg.com/js-datepicker"></script>  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fetch-jsonp/1.0.6/fetch-jsonp.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-database.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-messaging.js"></script>
+    <script src="../js/DatabaseConnection/dbConnection.js"></script>
+    <!-- Bootstrap core JavaScript-->
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="../vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Custom scripts for all pages-->
+    <script src="../js/sb-admin-2.min.js"></script>
+
+    <!-- Page level plugins -->
+    <script src="../vendor/datatables/jquery.dataTables.min.js"></script>
+    <script src="../vendor/datatables/dataTables.bootstrap4.min.js"></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+
+
+    <!-- Page level custom scripts -->
+    <!-- <script src="../users/datatables-demo.js"></script> -->
+    <script src="../moment.js"></script>
+    <script src="./test.js"></script>
+    <!-- <script src="./usersTable.js"></script> -->
+    <script src="./users.js?version=1.0.1"></script>
+    <script src="../logout.js"></script>
+
+
+
+</body>
+
+</html>

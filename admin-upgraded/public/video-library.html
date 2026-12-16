@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Video Library</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="./vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom styles for this template-->
+    <link href="./css/sb-admin-2.min.css" rel="stylesheet">
+    <style>
+        .line-desc-cut {
+            max-width: 100%;
+            max-height: 75px;
+            font-size: 11px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+
+        .line-title-cut {
+            text-align: center;
+            max-width: 250px;
+            max-height: 18px;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+           justify-content: center;">
+                <img src="img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link" href="./Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./packages.html">
+                    <i class="fas fa-id-card-alt" aria-hidden="true"></i>
+                    <span>Shop Packages</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./crops.html">
+                    <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                    <span>Crop Management</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./drones.html">
+                    <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    <span>Drones</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./shops.html">
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <span>Shops</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./leadusers.html">
+                    <i class="fas far fa-house-user" aria-hidden="true"></i>
+                    <span>Lead Users</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/addcoupon.html">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Add Coupon</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/viewcoupon.html">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>View Coupons</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/shop-agents.html">
+                    <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                    <span>Shop Agents</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/addBanner.html">
+                    <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+                    <span>Add Banner</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/bannerContent.html">
+                    <i class="fas fa-rectangle-list" aria-hidden="true"></i>
+                    <span>Add Content</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/scrollBanner.html">
+                    <i class="fas fa-scroll" aria-hidden="true"></i>
+                    <span>Scroll</span></a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="./video-library.html">
+                    <i class="fas far fa-file-video" aria-hidden="true"></i>
+                    <span>Video library</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./crop.html">
+                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                    <span>Crop</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./reviews.html">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span>Reviews</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+            <!-- Divider -->
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow"></nav>
+
+                <div class="card border-0 bg-transparent shadow-sm m-2">
+                    <div class="card-header border-0 bg-transparent d-flex align-items-center justify-content-between">
+                        <h5>Video Library</h5>
+                        <button type="button" onclick="clickToOpenAddVideoLibrary()"
+                            class="text-end btn btn-sm btn-success border-0 shadow-none rounded-3">
+                            <i class="fas far fa-plus-square mx-2"></i> Add
+                        </button>
+                    </div>
+                    <div class="card-body">
+                        <div class="row g-1 d-none" id="renderVideoLibrary"></div>
+                        <div id="LoadingCircle" class="d-flex align-items-center justify-content-center"> <lottie-player
+                                src="https://assets3.lottiefiles.com/packages/lf20_b88nh30c.json"
+                                background="transparent" speed="1.5" style="width: 200px; height: 200px;" loop
+                                autoplay></lottie-player>
+                        </div>
+                        <div style="display: flex; justify-content: center; " class="mt-4">
+                            <!-- <button class="btn btn-light btn-icon-split" id="PrevBt" onclick="previousPage()">
+                                <span class="icon text-gray-600">
+                                    <i class="fas fa-arrow-left"></i>
+                                </span>
+                                <span class="text">Previous</span>
+                            </button> -->
+                            <button class="btn btn-light btn-icon-split" id="NextBt" onclick="nextPage() ">
+                                <span class="icon text-gray-600">
+                                    <i class="fas fa-arrow-down"></i>
+                                </span>
+                                <span class="text">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <a class="scroll-to-top rounded" href="#page-top">
+                <i class="fas fa-angle-up"></i>
+            </a>
+
+
+            <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+            <!-- Bootstrap core JavaScript-->
+            <script src="./vendor/jquery/jquery.min.js"></script>
+            <script src="./vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+            <!-- Core plugin JavaScript-->
+            <script src="./vendor/jquery-easing/jquery.easing.min.js"></script>
+
+            <script
+                src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+
+
+            <!-- Custom scripts for all pages-->
+            <script src="./js/sb-admin-2.min.js"></script>
+            <!-- Custom scripts for all pages-->
+            <script src="./js/DatabaseConnection/dbConnection.js"></script>
+            <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+            <script src="./video-library.js?version=1.0.1"></script>
+            <script src="./moment.js "></script>
+            <script src="./logout.js"></script>
+
+            <!-- <div class="modal bd-shopup-modal-lg" id="AddLibrayVideos">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header d-flex align-items-center justify-content-between">
+                            <h5>Create a Video Library</h5>
+                            <button type="button" class="btn btn-close bg-gradient-danger border-0 shadow-sm"
+                                data-dismiss="modal" aria-label="Close">
+                                <i class="fa-solid fa-xmark p-1 text-white"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="row">
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2 text-center">
+                                        <p>Upload Thumbnail <sup id="error-thumbnail-a">*</sup></p>
+                                        <input type="file" name="image" hidden id="uploadImageThumbnail"
+                                            onchange="clickToUploadVideoImages(this.id, 'VideoLibrary')" />
+                                        <label for="uploadImageThumbnail">
+                                            <img src="https://cdn-icons-png.flaticon.com/512/126/126477.png"
+                                                alt="Profile Picture" id="previewThumbnail"
+                                                style="width: 100px; height: 100px; object-fit: contain;" />
+                                        </label>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addTitle">Title <sup id="error-name-a">*</sup></label>
+                                        <input type="text" id="addTitle" placeholder="Name *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addVideoUrlPath">Video link <sup id="error-link-a">*</sup></label>
+                                        <input type="text" id="addVideoUrlPath" placeholder="Video Link *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addDescription">Description <sup id="error-descr-a">*</sup></label>
+                                        <textarea id="addDescription" placeholder="Description *"
+                                            class="form-control shadow-sm"></textarea>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn bg-gradient-danger border-0 shadow-sm text-white"
+                                data-dismiss="modal">Close</button>
+                            <button type="button" class="btn bg-gradient-info border-0 shadow-sm text-white"
+                                id="createVideoLibrary" onclick="ClickTocreateVideoLibrary(this.id)">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+
+
+            <div class="modal" id="AddLibrayVideos">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header d-flex align-items-center justify-content-between">
+                            <h5>Create a Video Library</h5>
+                            <button type="button" class="btn btn-close bg-gradient-danger border-0 shadow-sm"
+                                data-dismiss="modal" aria-label="Close">
+                                <i class="fa-solid fa-xmark p-1 text-white"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="row">
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2 text-center">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/126/126477.png" alt="Thumbnail"
+                                            id="previewThumbnail" class="d-none"
+                                            style="width: 100px; height: 100px; object-fit: cover;" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addTitle">Title <sup id="error-name-a">*</sup></label>
+                                        <input type="text" id="addTitle" placeholder="Name *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addVideoUrlPath">Video link <sup id="error-link-a">*</sup></label>
+                                        <input type="text" id="addVideoUrlPath"
+                                            oninput="UpdateThumbnail('addVideoUrlPath')" placeholder="Video Link *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="addDescription">Description <sup id="error-descr-a">*</sup></label>
+                                        <textarea id="addDescription" placeholder="Description *"
+                                            class="form-control shadow-sm"></textarea>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn bg-gradient-danger border-0 shadow-sm text-white"
+                                data-dismiss="modal">Close</button>
+                            <button type="button" class="btn bg-gradient-info border-0 shadow-sm text-white"
+                                id="createVideoLibrary" onclick="ClickTocreateVideoLibrary(this.id)">Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal" id="UpdateLibrayVideos">
+                <div class="modal-dialog modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header d-flex align-items-center justify-content-between">
+                            <h5>Update Video Library</h5>
+                            <button type="button" class="btn btn-close bg-gradient-danger border-0 shadow-sm"
+                                data-dismiss="modal" aria-label="Close">
+                                <i class="fa-solid fa-xmark p-1 text-white"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="row">
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2 text-center">
+                                        <img src="https://cdn-icons-png.flaticon.com/512/126/126477.png" alt="Thumbnail"
+                                            class="d-none" id="previewThumbnailupd"
+                                            style="width: 100px; height: 100px; object-fit: cover;" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="updateTitle">Title <sup id="error-name-a">*</sup></label>
+                                        <input type="text" id="updateTitle" placeholder="Name *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="updateVideoUrlPath">Video link <sup
+                                                id="error-link-a">*</sup></label>
+                                        <input type="text" id="updateVideoUrlPath"
+                                            oninput="UpdateThumbnail('updateVideoUrlPath')" placeholder="Video Link *"
+                                            class="form-control shadow-sm" />
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-2">
+                                        <label for="updateDescription">Description <sup
+                                                id="error-descr-a">*</sup></label>
+                                        <textarea id="updateDescription" placeholder="Description *"
+                                            class="form-control shadow-sm"></textarea>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn bg-gradient-danger border-0 shadow-sm text-white"
+                                data-dismiss="modal">Close</button>
+                            <button type="button" class="btn bg-gradient-info border-0 shadow-sm text-white"
+                                id="updateVideoLibrary" onclick="ClickToupdateVideoLibrary(this.id)">Update</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+</body>
+
+</html>

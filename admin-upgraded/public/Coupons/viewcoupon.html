@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>View Coupons</title>
+
+    <!-- Custom fonts for this template -->
+    <link href="../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom styles for this template -->
+    <link href="../css/sb-admin-2.min.css" rel="stylesheet">
+
+    <!-- Custom styles for this page -->
+    <link href="../vendor/datatables/dataTables.bootstrap4.min.css" rel="stylesheet">
+
+    <link href="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/base/jquery-ui.css" rel="Stylesheet"
+        type="text/css" />
+
+    <style>
+        /* Hide the default checkbox */
+        .form-check-input {
+            opacity: 0;
+            width: 0;
+            height: 0;
+        }
+
+        /* Create a custom toggle switch */
+        .form-check-label {
+            display: inline-block;
+            position: relative;
+            cursor: pointer;
+            padding: 0 0 0 40px;
+            /* Adjust padding to create space for the switch */
+            line-height: 24px;
+            /* Align with switch height */
+            font-weight: bold;
+            user-select: none;
+        }
+
+        /* Create the slider */
+        .form-check-label::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            width: 34px;
+            height: 20px;
+            background-color: #ccc;
+            border-radius: 34px;
+            transition: background-color 0.3s;
+        }
+
+        /* Create the circle inside the slider */
+        .form-check-label::after {
+            content: '';
+            position: absolute;
+            left: 2px;
+            top: 2px;
+            width: 16px;
+            height: 16px;
+            background-color: white;
+            border-radius: 50%;
+            transition: transform 0.3s;
+        }
+
+        /* Move the circle when the checkbox is checked */
+        .form-check-input:checked+.form-check-label::after {
+            transform: translateX(14px);
+        }
+
+        /* Change background color when the checkbox is checked */
+        .form-check-input:checked+.form-check-label::before {
+            background-color: #4caf50;
+        }
+
+        /* Adjust the label text when the checkbox is checked */
+        .form-check-input:checked+.form-check-label {
+            color: #4caf50;
+        }
+    </style>
+
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+           justify-content: center;">
+                <img src="../img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item ">
+                <a class="nav-link" href="../Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../crops.html">
+                    <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                    <span>Crop Management</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../drones.html">
+                    <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    <span>Drones</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../shops.html">
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <span>Shops</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../leadusers.html">
+                    <i class="fas far fa-house-user" aria-hidden="true"></i>
+                    <span>Lead Users</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./shop-agents.html">
+                    <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                    <span>Shop Agents</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./addcoupon.html">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Add Coupon</span></a>
+            </li>
+            <li class="nav-item active">
+                <a class="nav-link" href="./viewcoupon.html">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>View Coupons</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/addBanner.html">
+                    <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+                    <span>Add Banner</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/bannerContent.html">
+                    <i class="fas fa-rectangle-list" aria-hidden="true"></i>
+                    <span>Add Content</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../Banner/scrollBanner.html">
+                    <i class="fas fa-scroll" aria-hidden="true"></i>
+                    <span>Scroll</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../video-library.html">
+                    <i class="fas far fa-file-video" aria-hidden="true"></i>
+                    <span>Video library</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../crop.html">
+                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                    <span>Crop</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="../reviews.html">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span>Reviews</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow"
+                    style="display: none;">
+
+                </nav>
+                <!-- End of Topbar -->
+
+                <!-- Begin Page Content -->
+                <div class="container-fluid">
+                    <div style="
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 1rem;
+                ">
+                    </div>
+                    <!-- DataTales Example -->
+                    <div class="card shadow mb-4">
+
+                        <div id="NoProduct" style=" display: flex;justify-content: center;"> <lottie-player
+                                src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json"
+                                background="transparent" speed="1.5" style="width: 400px; height: 400px;" loop
+                                autoplay></lottie-player> </div>
+                        <div class="card-body d-none" id="UserListTable">
+                            <h1 class="h5 mb-4 text-gray-800">View Coupon</h1>
+                            <div>
+                                <div class="table-responsive">
+                                    <table class="table table-bordered text-center">
+                                        <thead>
+                                            <tr>
+                                                <th>SNO</th>
+                                                <th>CODE</th>
+                                                <th>TYPE</th>
+                                                <th>SUB TYPE</th>
+                                                <th>REGT. USERS</th>
+                                                <th>CONTROLS</th>
+                                                <th>DELETE</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="RenderTableBody">
+
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <div style="display: flex; justify-content: flex-end;">
+                                    <button
+                                        class="btn btn-light shadow-none rounded-0 btn-sm border-success m-1 btn-icon-split"
+                                        id="previous" onclick="previousPage()">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-left text-success"></i>
+                                        </span>
+                                        <span class="text">Previous</span>
+                                    </button>
+                                    <button
+                                        class="btn btn-light shadow-none rounded-0 btn-sm border-success m-1 btn-icon-split"
+                                        id="next" onclick="nextPage() ">
+                                        <span class="icon text-gray-600">
+                                            <i class="fas fa-arrow-right text-success"></i>
+                                        </span>
+                                        <span class="text">Next</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- /.container-fluid -->
+
+            </div>
+
+
+        </div>
+        <!-- End of Content Wrapper -->
+
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+
+
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="editBannerDetails">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Edit Banners</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-1">
+                        <div class="col">
+                            <div class="mb-1">
+                                <label for="bannerNameEdit">Banner Name</label>
+                                <input type="text" placeholder="Banner Name..." id="bannerNameEdit"
+                                    class="form-control form-control-md shadow-none border-success" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="handleToEditBanner()"
+                        id="handleToEditBanner">Update Banner</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="addBannerDetails">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Add Banners</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="row g-1">
+                        <div class="col">
+                            <div class="mb-1">
+                                <label for="bannerName">Banner Name</label>
+                                <input type="text" placeholder="Banner Name..." id="bannerName"
+                                    class="form-control form-control-md shadow-none border-success" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <button type="button" class="btn btn-primary" onclick="handleToAddBanner()"
+                        id="handleToAddBanner">Add Banner</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+
+    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js" type="text/javascript"></script>
+    <script src="http://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js" type="text/javascript"></script>
+    <!-- <script src="https://unpkg.com/js-datepicker"></script>  -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fetch-jsonp/1.0.6/fetch-jsonp.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-database.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-messaging.js"></script>
+    <script src="../js/DatabaseConnection/dbConnection.js"></script>
+    <!-- Bootstrap core JavaScript-->
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="../vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Custom scripts for all pages-->
+    <script src="../js/sb-admin-2.min.js"></script>
+
+    <!-- Page level plugins -->
+    <script src="../vendor/datatables/jquery.dataTables.min.js"></script>
+    <script src="../vendor/datatables/dataTables.bootstrap4.min.js"></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+
+
+    <!-- Page level custom scripts -->
+    <script src="./viewcoupon.js?version=1.0.1"></script>
+    <script src="../moment.js"></script>
+    <script src="../logout.js "></script>
+
+
+
+</body>
+
+</html>

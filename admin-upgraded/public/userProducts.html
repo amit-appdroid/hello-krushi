@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>User Product</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="./vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+        integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Custom styles for this template-->
+    <link href="./css/sb-admin-2.min.css" rel="stylesheet">
+
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+           justify-content: center;">
+                <img src="./img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item">
+                <a class="nav-link" href="./Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./packages.html">
+                    <i class="fas fa-id-card-alt" aria-hidden="true"></i>
+                    <span>Shop Packages</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./crops.html">
+                    <i class="fas fa-wheat-awn" aria-hidden="true"></i>
+                    <span>Crop Management</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./drones.html">
+                    <i class="fas fa-helicopter" aria-hidden="true"></i>
+                    <span>Drones</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="./Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./shops.html">
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <span>Shops</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./leadusers.html">
+                    <i class="fas far fa-house-user" aria-hidden="true"></i>
+                    <span>Lead Users</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/shop-agents.html">
+                    <i class="fa-solid fa-user-check" aria-hidden="true"></i>
+                    <span>Shop Agents</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/addcoupon.html">
+                    <i class="fa-solid fa-ticket" aria-hidden="true"></i>
+                    <span>Add Coupon</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Coupons/viewcoupon.html">
+                    <i class="fa-solid fa-clipboard-list" aria-hidden="true"></i>
+                    <span>View Coupons</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/addBanner.html">
+                    <i class="fa-solid fa-id-badge" aria-hidden="true"></i>
+                    <span>Add Banner</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/bannerContent.html">
+                    <i class="fas fa-rectangle-list" aria-hidden="true"></i>
+                    <span>Add Content</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./Banner/scrollBanner.html">
+                    <i class="fas fa-scroll" aria-hidden="true"></i>
+                    <span>Scroll</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./video-library.html">
+                    <i class="fas far fa-file-video" aria-hidden="true"></i>
+                    <span>Video library</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./crop.html">
+                    <i class="fa-solid fa-leaf" aria-hidden="true"></i>
+                    <span>Crop</span></a>
+            </li>
+            <li class="nav-item">
+                <a class="nav-link" href="./reviews.html">
+                    <i class="fa-solid fa-file-lines" aria-hidden="true"></i>
+                    <span>Reviews</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+                <!-- Topbar -->
+                <nav class="navbar navbar-expand navbar-light bg-white topbar mb-4 static-top shadow">
+
+                </nav>
+                <!-- End of Topbar -->
+
+                <!-- Begin Page Content -->
+                <div id="NoProduct" style=" display: flex;justify-content: center;"> <lottie-player
+                        src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json" background="transparent"
+                        speed="1.5" style="width: 400px; height: 400px;" loop autoplay></lottie-player> </div>
+                <div class="container-fluid" id="UserProductList" style="display: none;">
+
+                    <!-- Page Heading -->
+
+                    <div class="d-flex flex-column align-items-center text-center">
+
+                        <img id="profile_pic" src="" alt="Admin" class="rounded-circle" width="150">
+                        <div class="mt-3">
+                            <h4 id="User_Name"></h4>
+                        </div>
+                    </div>
+                    <!-- Content Row -->
+                    <div class="card shadow-sm rounded-0 border-0 mb-3">
+                        <div class="card-body text-center">
+                            <h5>
+                                Products
+                            </h5>
+                        </div>
+                    </div>
+                    <div class="card border-0 shadow-none rounded-0 mb-5">
+                        <div class="card-body">
+                            <div class="row" id="userProductsList"></div>
+                            <div id="LoadMoreButton" class=" mt-2" style="display: flex;
+                            justify-content: center;">
+                                <button class="btn btn-primary btn-lg " onclick="GetMoreproduct()"> Load More</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="container-fluid d-none">
+                    <div class="card mt-4">
+                        <div class="card-header border-0 bg-transparent">
+                            <h5>
+                                Shop Products
+                            </h5>
+                        </div>
+                        <div id="NoProduct2" style=" display: flex;justify-content: center;"> <lottie-player
+                                src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json"
+                                background="transparent" speed="1.5" style="width: 400px; height: 400px;" loop
+                                autoplay></lottie-player> </div>
+                        <div class="card-body">
+                            <div class="row" id="renderProductShops">
+
+                            </div>
+                            <div class="d-flex align-items-center justify-content-end">
+                                <button id="btnLoadMore" onclick="clickToLoadMoreShops(this.id)"
+                                    class="btn btn-primary border-0 shadow-sm  mt-3">Load More</button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+            <!-- End of Page Wrapper -->
+
+            <!-- Scroll to Top Button-->
+            <a class="scroll-to-top rounded" href="#page-top">
+                <i class="fas fa-angle-up"></i>
+            </a>
+
+            <!-- Post Model-->
+            <div class="modal" tabindex="-1" role="dialog" id="viewProductModelPost">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <div style="display: inline-grid;">
+                                <span id="product_tile" style="font-size: 30px;margin-left: 5px"> </span>
+                            </div>
+                            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">&times;</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <img id="product-post-img" class="card-img-top" />
+                            <div class="form-group">
+                                <label> Discription </label>
+                                <textarea class="form-control" id="product-discription" rows="3"></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label> Price</label>
+                                <span class="form-control" id="product-price"> </span>
+                                <!-- <input class="form-control" id="product-price "> </inpu> -->
+                            </div>
+                            <div class="form-group">
+                                <label> Discount Price </label>
+                                <span class="form-control" id="discount-price"> </span>
+                            </div>
+                            <div class="form-group">
+                                <label> Discount in % </label>
+                                <span class="form-control" id="discount-in-percent"> </span>
+                            </div>
+                            <div class="form-group">
+                                <label> Quantity </label>
+                                <span class="form-control" id="quantity"> </span>
+                            </div>
+                            <!-- <img id="product-user-photo" class="rounded-circle" alt="Cinque Terre" width="80px" height="80px" style="position: absolute;"> 
+                <div style="display: inline-grid;margin-left: 96px">
+            
+                    <span id="product-user-name" style="font-size: 20px;" > </span> 
+                    <span id="product-owner-contact" style="font-size: 20px;" > </span> 
+                    <span id="product-owner-city" style="font-size: 20px;"></span>
+                    
+                </div> -->
+                        </div>
+                        <div class="modal-footer">
+
+                            <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- Logout Modal-->
+            <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header">
+                            <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                            <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                                <span aria-hidden="true">×</span>
+                            </button>
+                        </div>
+                        <div class="modal-body">Select "Logout" below if you are ready to end your current session.
+                        </div>
+                        <div class="modal-footer">
+                            <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                            <a class="btn btn-primary" href="./login.html">Logout</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <div class="modal bd-product-modal-lg" id="UpdateProducts">
+                <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
+                    <div class="modal-content">
+                        <div class="modal-header d-flex align-items-center justify-content-between">
+                            <h5>Update Products</h5>
+                            <button type="button" class="btn btn-close bg-gradient-danger border-0 shadow-sm"
+                                data-dismiss="modal" aria-label="Close">
+                                <i class="fa-solid fa-xmark p-1 text-white"></i>
+                            </button>
+                        </div>
+                        <div class="modal-body">
+                            <form>
+                                <div class="row">
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-3 text-center">
+                                        <p>Upload Product Images<sup id="error-product">*</sup></p>
+                                        <input type="file" name="image" hidden id="uploadImageProduct"
+                                            onchange="ClickToUplaodFiles(this.id, 'PRODUCTS')" />
+                                        <label for="uploadImageProduct">
+                                            <img src="https://cdn-icons-png.flaticon.com/512/126/126477.png"
+                                                alt="Profile Picture" id="previewImgPRODUCT"
+                                                style="width: 100px; height: 100px; object-fit: contain;" />
+                                        </label>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12 mb-3">
+                                        <div id="ProductImagePreviews">
+
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="ProductCategory">Product Category<sup
+                                                    id="error-category">*</sup></label>
+                                            <select name="Product Category" id="ProductCategory"
+                                                class="form-control form-control-md shadow-sm">
+                                                <option value="" selected disabled>Choose Category</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="Units">Units<sup id="error-unit">*</sup></label>
+                                            <select name="Units" id="Units"
+                                                class="form-control form-control-md shadow-sm">
+                                                <option value="" selected disabled>Choose Unit</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="Quantity">Quantity<sup id="error-quantity">*</sup></label>
+                                            <input type="text" placeholder="Quantities"
+                                                class="form-control form-control-md shadow-sm" id="Quantity" />
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="ProductTitle">Product Title<sup id="error-title">*</sup></label>
+                                            <input type="text" placeholder="Product Title"
+                                                class="form-control form-control-md shadow-sm" id="ProductTitle" />
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-4 col-lg-4">
+                                        <div class="mb-3">
+                                            <label for="ProductPrice">Product Price<sup id="error-price">*</sup></label>
+                                            <div class="input-group">
+                                                <div class="input-group-append">
+                                                    <span class="input-group-text">
+                                                        <i class="fa-solid fa-indian-rupee-sign p-1"></i>
+                                                    </span>
+                                                </div>
+                                                <input type="number" id="ProductPrice" class="form-control shadow-sm"
+                                                    placeholder="Price">
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-4 col-lg-4">
+                                        <div class="mb-3">
+                                            <label for="discountPrice">Discount Price<sup
+                                                    id="error-discount">*</sup></label>
+                                            <div class="input-group">
+                                                <div class="input-group-append">
+                                                    <span class="input-group-text">
+                                                        <i class="fa-solid fa-indian-rupee-sign p-1"></i>
+                                                    </span>
+                                                </div>
+                                                <input type="number" id="discountPrice" class="form-control shadow-sm"
+                                                    placeholder="Price" oninput="discountOFF(this.id)" />
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-4 col-lg-4">
+                                        <div class="mb-3">
+                                            <label for="ProductDiscount">Product Discount</label>
+                                            <div class="input-group">
+                                                <input type="text" id="ProductDiscount" readonly
+                                                    class="form-control shadow-sm bg-white"
+                                                    placeholder="Discount Off ( 0 - 100 )" />
+                                                <div class="input-group-append">
+                                                    <span class="input-group-text">
+                                                        %
+                                                    </span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="Districts">District<sup id="error-district">*</sup></label>
+                                            <select name="District" id="Districts"
+                                                class="form-control form-control-md shadow-sm">
+                                                <option value="" selected disabled>Choose District</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="Tahasils">Taluka<sup id="error-taluka">*</sup></label>
+                                            <select name="" id="Tahasils"
+                                                class="form-control form-control-md shadow-sm">
+                                                <option value="" selected disabled>Choose Taluka</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="villages">Village<sup id="error-village">*</sup></label>
+                                            <select name="village" id="villages"
+                                                class="form-control form-control-md shadow-sm">
+                                                <option value="" selected disabled>Choose Village</option>
+                                            </select>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="PinCodeNumber">Pin Code<sup
+                                                    id="error-pinCodeNumber">*</sup></label>
+                                            <input type="text" placeholder="Pin Code"
+                                                class="form-control form-control-md shadow-sm" id="PinCodeNumber" />
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-3">
+                                            <label for="ProductDesc">Product Description <sup>Optional</sup></label>
+                                            <textarea name="Description" class="form-control shadow-sm" id="ProductDesc"
+                                                cols="30" rows="3" placeholder="Description"></textarea>
+                                        </div>
+                                    </div>
+                                    <div class="col-sm-12 col-md-12 col-lg-12">
+                                        <div class="mb-2">
+                                            <label for="addressCoordinates">Co-ordinates</label>
+                                            <div class="d-flex align-items-center justify-content-between">
+                                                <input type="text" name="product coordinates" placeholder="coordinates"
+                                                    id="addressCoordinates" class="form-control shadow-sm" />
+                                                <button type="button" class="btn btn-dark border-0 shadow-sm"
+                                                    data-toggle="modal" data-target=".bd-MAP-modal-lg"
+                                                    onclick="ClickTOpenMap()">
+                                                    <i class="fa-solid fas fa-location-arrow text-white"></i>
+                                                </button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="modal-footer">
+                            <button type="button" class="btn bg-gradient-danger border-0 shadow-sm text-white"
+                                data-dismiss="modal">Close</button>
+                            <button type="button" class="btn bg-gradient-info border-0 shadow-sm text-white"
+                                id="UpdateProductsByClick" onclick="ClickToUpdateProducts(this.id)">Update</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+            <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+            <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+            <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+            <!-- Bootstrap core JavaScript-->
+            <script src="./vendor/jquery/jquery.min.js"></script>
+            <script src="./vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+            <!-- Core plugin JavaScript-->
+            <script src="./vendor/jquery-easing/jquery.easing.min.js"></script>
+
+            <!-- Custom scripts for all pages-->
+            <script src="./js/DatabaseConnection/dbConnection.js"></script>
+
+            <script src="./userProducts.js?version=1.0.1"></script>
+            <script src="./moment.js"></script>
+            <script src="./logout.js"></script>
+
+            <!-- Page level plugins -->
+
+            <!-- Page level custom scripts -->
+
+            <div class="modal fade bd-MAP-modal-lg" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+                aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-lg" role="document">
+                    <div class="modal-header border-0 bg-transparent">
+                        <button type="button" class="btn btn-close bg-transparent border-0" data-dismiss="modal"
+                            aria-label="Close">
+                            <i class="fa-solid fa-xmark p-1 fa-2xl text-danger"></i>
+                        </button>
+                    </div>
+                    <div class="modal-content">
+                        <div id="map" style="width: 100%; height: 500px;"></div>
+                    </div>
+                </div>
+            </div>
+            <script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyClVUZujMCdk4pf8tflkT5A86aJV459Jm0"></script>
+
+</body>
+
+</html>

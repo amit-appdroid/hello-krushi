@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <!-- Custom styles for this template-->
+    <link href="../css/sb-admin-2.min.css" rel="stylesheet">
+</head>
+
+<body>
+    <button type="button" class="btn btn-light" data-bs-toggle="modal" data-bs-target="#exampleModal"
+        style="margin-right: 0.5rem;"><i class="fa fa-filter"></i> Filter</button>
+    <h1>Users : <span id="userCount"></span> </h1>
+
+
+
+
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Filter the Details</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <div class="d-flex mb-4">
+                            <div class="dropdown mx-2">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdown_Div"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    Division
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_Div">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchDiv"
+                                            placeholder="Division..." autofocus="autofocus">
+                                    </form>
+                                    <div id="divItems"></div>
+                                </div>
+                            </div>
+                            <div class="dropdown mx-2">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdown_Dist"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    District
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_Dist">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchDist"
+                                            placeholder="Districts..." autofocus="autofocus">
+                                    </form>
+                                    <div id="distItems"></div>
+                                </div>
+                            </div>
+                            <div class="dropdown mx-2">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdown_Mandal"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    Talukas
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_Mandal">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchMandal"
+                                            placeholder="Talukas..." autofocus="autofocus">
+                                    </form>
+                                    <div id="mandalItems"></div>
+                                </div>
+                            </div>
+                            <div class="dropdown mx-2">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdown_Vill"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    Villages
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_Vill">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchVill"
+                                            placeholder="Villages..." autofocus="autofocus">
+                                    </form>
+                                    <div id="villItems"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="d-flex mb-4">
+                            <div class="dropdown mx-2"
+                                style="margin-bottom: 1rem; margin-right: 0.5rem; margin-left: 0.7rem;" id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="Category_Drop_Down"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                    पीक Category
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="District_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Category_Drop_Down"
+                                            placeholder="पीक Category" autofocus="autofocus">
+                                    </form>
+                                    <div id="Category_menuItems">
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dropdown mx-2" style="margin-bottom: 1rem; margin-right: 0.5rem; "
+                                id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="Crop_Drop_Down"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true" disabled>
+                                    पीक
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="District_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Crop_Drop_Down"
+                                            placeholder="पीक Category" autofocus="autofocus">
+                                    </form>
+                                    <div id="Crop_Drop_Down_menuItems">
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="dropdown"
+                                style="margin-bottom: 1rem; margin-right: 0.5rem; margin-left: 0.7rem;"
+                                id="Profession_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button"
+                                    id="Profession_Drop_Down" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="true">
+                                    Profession
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="Profession_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Profession"
+                                            placeholder="Profession" autofocus="autofocus">
+                                    </form>
+                                    <div id="Profession_menuItems">
+                                        <input type="button" class="dropdown-item" value="शेतकरी"> 
+                                        <input type="button" class="dropdown-item" value="शेतमाल व्यापारी"> <input type="button" class="dropdown-item" value="शेती निगडीत व्यवसाय"> <input type="button" class="dropdown-item" value="थेट ग्राहक (नोकरदार वगैरे)">
+                                    </div>
+                                    <!-- <div id="empty" class="dropdown-header">No coins found</div> -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-primary" onclick="handleToFilter()">Filter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <!-- <div class="modal fade" data-bs-backdrop="static" role="dialog" id="modalCenter" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalCenterTitle">Add Form Data</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div>
+                        <row style="display: flex;">
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Vibhag">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdown_coins"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                                    विभाग
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="dropdown_coins">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin" placeholder="विभाग"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems"></div>
+                                </div>
+                            </div>
+
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="District_Drop_Down"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    जिल्हा
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="District_Drop_Down">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin1" placeholder="जिल्हा"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-dist"></div>
+                                </div>
+                            </div>
+
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_Tal">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="Tahasil"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    तालुका
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="Tahasil">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin2" placeholder="तालुका"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-Taluka"></div>
+                                </div>
+                            </div>
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem;" id="Dist_vill">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="village"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="false" disabled>
+                                    गाव
+                                </button>
+                                <div id="menu" class="dropdown-menu" aria-labelledby="village">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="searchCoin3" placeholder="गाव"
+                                            autofocus="autofocus">
+                                    </form>
+                                    <div id="menuItems-village" style="height: 20rem;
+                            overflow-y: auto;"></div>
+                                </div>
+                            </div>
+                        </row>
+                        <div class="row">
+                            <div class="dropdown"
+                                style="margin-bottom: 1rem; margin-right: 0.5rem; margin-left: 0.7rem;" id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="Category_Drop_Down"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                    पीक Category
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="District_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Category_Drop_Down"
+                                            placeholder="पीक Category" autofocus="autofocus">
+                                    </form>
+                                    <div id="Category_menuItems">
+
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dropdown" style="margin-bottom: 1rem; margin-right: 0.5rem; " id="Dist_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button" id="Crop_Drop_Down"
+                                    data-toggle="dropdown" aria-haspopup="true" aria-expanded="true">
+                                    पीक
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="District_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Crop_Drop_Down"
+                                            placeholder="पीक Category" autofocus="autofocus">
+                                    </form>
+                                    <div id="Crop_Drop_Down_menuItems">
+
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row">
+                            <div class="dropdown"
+                                style="margin-bottom: 1rem; margin-right: 0.5rem; margin-left: 0.7rem;"
+                                id="Profession_Dist">
+                                <button class="btn btn-secondary dropdown-toggle" type="button"
+                                    id="Profession_Drop_Down" data-toggle="dropdown" aria-haspopup="true"
+                                    aria-expanded="true">
+                                    Profession
+                                </button>
+                                <div id="menu" class="dropdown-menu " aria-labelledby="Profession_Drop_Down"
+                                    x-placement="bottom-start"
+                                    style="position: absolute; transform: translate3d(0px, 38px, 0px); top: 0px; left: 0px; will-change: transform;">
+                                    <form class="px-4 py-2">
+                                        <input type="search" class="form-control" id="search_Profession"
+                                            placeholder="Profession" autofocus="autofocus">
+                                    </form>
+                                    <div id="Profession_menuItems">
+                                        <input type="button" class="dropdown-item" value="शेतकरी"> <input type="button"
+                                            class="dropdown-item" value="शेतमाल व्यापारी"> <input type="button"
+                                            class="dropdown-item" value="शेती निगडीत व्यवसाय"> <input type="button"
+                                            class="dropdown-item" value="थेट ग्राहक (नोकरदार वगैरे)">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <button class="btn btn-danger" id="ResetFilterInModal" onclick="ResetFilter()"
+                        style="display: none;"> Reset Filter </button>
+                    <button class="btn btn-primary" onclick="ApplyFilter()" data-dismiss="modal"> Apply Filter </button>
+                </div>
+            </div>
+        </div>
+    </div> -->
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz"
+        crossorigin="anonymous"></script>
+    <!-- Bootstrap core JavaScript-->
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="../vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Custom scripts for all pages-->
+    <script src="../js/sb-admin-2.min.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-database.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="../js/DatabaseConnection/dbConnection.js"></script>
+    <script src="./db.js"></script>
+</body>
+
+</html>

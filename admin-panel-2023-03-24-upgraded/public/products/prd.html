@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Products</title>
+
+    <!-- Custom fonts for this template-->
+    <link href="../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Custom styles for this template-->
+    <link href="../css/sb-admin-2.min.css" rel="stylesheet">
+    <link href="../css/product.css" rel="stylesheet">
+</head>
+
+<body id="page-top">
+
+    <div id="wrapper">
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+            justify-content: center;">
+                <img src="../img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item ">
+                <a class="nav-link" href="../Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item active ">
+                <a class="nav-link" href="../products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="../HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+        </ul>
+        <div id="content-wrapper" class="d-flex flex-column">
+            <div id="content">
+
+                <div class="container-fluid">
+                    <div style="
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 1rem;
+
+                ">
+                        <h1 class="h3 mb-2 text-gray-800">Product</h1>
+                        <button class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm"
+                            onclick="ExportData()"><i class="fas fa-download fa-sm text-white-50"></i> Generate
+                            Report</button>
+
+                    </div>
+                    <div class="mb-3 mt-3 d-flex align-items-center justify-content-end">
+                        <!-- <div class="input-group">
+                            <input type="text" class="form-control shadow-none rounded-0" placeholder="Search Product"
+                                style="width: 15rem" id="Search_Product" onkeyup="ResetSearchInput()">
+                            <button class="btn btn-primary shadow-none rounded-0" type="button"
+                                onclick="searchUser(this.value)">
+                                <i class="fas fa-search fa-sm"></i>
+                            </button>
+                        </div> -->
+                        <button type="button" class="btn btn-secondary px-5 btn-sm shadow-none rounded-2"
+                            onclick="productFilter()"> 
+                            <span><i class="fas fa-filter"></i></span>
+                            <span>Filter</span>
+                        </button>
+                    </div>
+
+                    <div id="NoProduct" style="display: flex; align-items: center; justify-content: center;">
+                        <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json"
+                            background="transparent" speed="1.5" style="width: 200px; height: 200px;" loop
+                            autoplay></lottie-player>
+                    </div>
+                    <div class="row" id="userproductsList">
+                    </div>
+                    <div id="LoadMoreButton" class="d-flex align-items-center justify-content-center pb-5">
+                        <button class="btn btn-primary btn-md shadow-none" id="more-products"
+                            onclick="GetMoreproduct()">Load More</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- product Model-->
+    <div class="modal" tabindex="-1" role="dialog" id="viewProductModelPost">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div style="display: flex; align-items: center; justify-content: center;">
+                        <span id="update-product-title" style="font-size: 30px;"></span>
+                    </div>
+
+                    <div id="toggleOPT" class="text-end mt-2 d-flex align-items-center justify-content-end">
+                        <p class="mx-2 mt-1">Verify Product : </p>
+                        <label class="switch">
+                            <input type="checkbox" id="verificationINPUT" checked>
+                            <div class="slider round"><!--ADDED HTML -->
+                                <span class="on">VERIFIED</span>
+                                <span class="off">UNVERIFIED</span><!--END-->
+                            </div>
+                        </label>
+                    </div>
+                    <div class="row g-1">
+                        <div class="col-12 mb-2 d-flex align-items-center justify-content-center">
+                            <div>
+                                <img id="update-product-image" class="card-img-top"
+                                    style="width: 150px; height: 150px;" />
+                            </div>
+                            <!-- <label for="ImageFileToBeChange" style="color: blue;">
+                                Change
+                                <input type="file" id="ImageFileToBeChange" accept=".jpeg,.jpg,.png"
+                                    style="display: none" onchange="readURL(this)" />
+                            </label> -->
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-category">Category</label>
+                            <select id="update-product-category" class="form-control shadow-none rounded-2">
+                                <option selected="" value="">-- Choose Category --</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <div id="tagContainer"></div>
+                            <label for="update-product-keyword">Search Keyword</label>
+                            <input class="form-control shadow-none rounded-2" id="update-product-keyword">
+                            <small>Separate Search Keyword By Space</small>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-description">Description</label>
+                            <textarea class="form-control shadow-none rounded-2" id="update-product-description"
+                                rows="3"></textarea>
+                        </div>
+                        <div class="col-12 mb-1">
+                            <label for="update-product-quantity">Quantity <span
+                                    class="unit_value text-success"></span></label>
+                        </div>
+                        <div class="col-12 col-md-6 mb-2">
+                            <input class="form-control shadow-none rounded-2" id="update-product-quantity-value" />
+                        </div>
+                        <div class="col-12 col-md-6 mb-2">
+                            <select id="update-product-quantity" class="form-control shadow-none rounded-2">
+                                <option value="" selected>-- Choose Quantity --</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label class="update-product-price">Price</label>
+                            <input class="form-control shadow-none rounded-2" id="update-product-price"
+                                onkeyup="ResetDiscountedPrice()"> </input>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-discountprice"> Discount Price </label>
+                            <input class="form-control shadow-none rounded-2" id="update-product-discountprice"
+                                onkeyup="validatePrice()" />
+                            <span id="update-error-discountprice" style="display: none;color: red;">Discounted Price
+                                Must be
+                                Less than Market Price</span>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-discount-percent"> Discount in % </label>
+                            <input class="form-control shadow-none rounded-2" id="update-product-discount-percent" />
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-location">Location</label>
+                            <input type="text" class="form-control shadow-none rounded-2"
+                                id="update-product-location" />
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-district">District</label>
+                            <select id="update-product-district" class="form-control shadow-none rounded-2">
+                                <option value="" selected>-- Choose District --</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-taluka">Taluka</label>
+                            <select id="update-product-taluka" class="form-control shadow-none rounded-2">
+                                <option value="" selected>-- Choose Taluka --</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-2">
+                            <label for="update-product-village">Village</label>
+                            <select id="update-product-village" class="form-control shadow-none rounded-2">
+                                <option value="" selected>-- Choose Village --</option>
+                            </select>
+                        </div>
+                        <div class="col-12 mb-2 d-flex align-items-center justify-content-start">
+                            <div>
+                                <img id="product-user-photo" class="rounded-circle" alt="Cinque Terre" width="50"
+                                    height="50" />
+                            </div>
+                            <div style="display: inline-grid;" class="mx-2">
+                                <span id="product-user-name" style="font-size: 20px;"> </span>
+                                <span id="product-owner-contact" style="font-size: 20px;"> </span>
+                                <span id="product-owner-city" style="font-size: 20px;"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-success shadow-none" id="saveButton" type="button"
+                        onclick="SaveEditProduct()">Save</button>
+                    <button type="button" class="btn btn-secondary shadow-none" data-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="FilterModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Filters</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body"> 
+                    <div class="row mb-2">
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-vibhag" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false">
+                                विभाग
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="vibhag">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-vibhag"
+                                        placeholder="विभाग" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-vibhag" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-jilla" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                जिल्हा
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="jilla">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-jilla"
+                                        placeholder="जिल्हा" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-jilla" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-thaluka" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                तालुका
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="thaluka">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-thaluka"
+                                        placeholder="तालुका" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-thaluka" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-gaav" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                गाव
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="gaav">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-gaav"
+                                        placeholder="गाव" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-gaav" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-category" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false">
+                                Category
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="category">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-category"
+                                        placeholder="Category" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-category" class="filter-scroll"></div>
+                            </div>
+                        </div> 
+                    </div> 
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary shadow-none" type="button" data-dismiss="modal">Cancel</button>
+                    <button class="btn btn-danger shadow-none d-none" id="ResetFilterInModal" onclick="ResetFilter()"> Reset Filter </button>
+                    <button class="btn btn-primary shadow-none" onclick="ApplyToFilter()" data-dismiss="modal"> Apply Filter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Logout" below if you are ready to end your current session.
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="../vendor/jquery-easing/jquery.easing.min.js"></script>
+    <script src="../js/DatabaseConnection/dbConnection.js"></script>
+    <script src="./new-products.js"></script>
+    <script src="../moment.js "></script>
+    <script src="../logout.js "></script>
+
+</body>
+
+</html>

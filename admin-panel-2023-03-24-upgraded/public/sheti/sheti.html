@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+
+    <title>Sheti</title>
+
+    <!-- Custom fonts for this template -->
+    <link href="../vendor/fontawesome-free/css/all.min.css" rel="stylesheet" type="text/css">
+    <link
+        href="https://fonts.googleapis.com/css?family=Nunito:200,200i,300,300i,400,400i,600,600i,700,700i,800,800i,900,900i"
+        rel="stylesheet">
+
+    <!-- Custom styles for this template -->
+    <link href="../css/sb-admin-2.min.css" rel="stylesheet">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/css/bootstrap-datepicker.min.css" />
+
+    <!-- Custom styles for this page -->
+    <link href="../vendor/datatables/dataTables.bootstrap4.min.css" rel="stylesheet">
+
+    <style>
+        .filter-options {
+            width: 100%;
+            height: fit-content;
+            overflow: auto;
+            display: flex;
+            align-items: flex-start;
+            justify-content: flex-start;
+            gap: 2px;
+        }
+
+        table th {
+            font-size: 14px;
+        }
+
+        .filter-scroll {
+            max-height: 224px;
+            overflow-y: auto;
+            scrollbar-width: thin;
+            scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+        }
+
+        /* Webkit based browsers (e.g., Chrome, Safari) */
+        .filter-scroll::-webkit-scrollbar {
+            width: 7px;
+        }
+
+        /* Track */
+        .filter-scroll::-webkit-scrollbar-track {
+            background: white;
+        }
+
+        /* Handle */
+        .filter-scroll::-webkit-scrollbar-thumb {
+            background-color: gray;
+            border-radius: 10px;
+        }
+    </style>
+
+</head>
+
+<body id="page-top">
+
+    <!-- Page Wrapper -->
+    <div id="wrapper">
+
+        <!-- Sidebar -->
+        <ul class="navbar-nav bg-gradient-primary sidebar sidebar-dark accordion" id="accordionSidebar">
+
+            <!-- Sidebar - Brand -->
+            <div style="    display: flex;
+            justify-content: center;">
+                <img src="../img/logo_2.png" alt="" style="width: 8rem; margin-top: 0.5rem;margin-bottom: 0.5rem;">
+            </div>
+            <!-- Divider -->
+            <hr class="sidebar-divider my-0">
+
+            <!-- Nav Item - Dashboard -->
+            <li class="nav-item ">
+                <a class="nav-link" href="../Dashboard.html">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Dashboard</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/users/users.html">
+                    <i class="fa fa-user" aria-hidden="true"></i>
+                    <span>Users</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/products/products.html">
+                    <i class="fa fa-shopping-bag" aria-hidden="true"></i>
+                    <span>Products</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/posts/posts.html">
+                    <i class="fa fa-sticky-note" aria-hidden="true"></i>
+                    <span>Posts</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/reports/reportedPost.html">
+                    <i class='fas fa-exclamation-triangle'></i>
+                    <span>Reported Posts</span></a>
+            </li>
+            <li class="nav-item active ">
+                <a class="nav-link" href="/sheti/sheti.html">
+                    <i class='fas fa-tractor'></i>
+                    <span>Sheti</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/pika/pika.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Pika</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/Slider/slider.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Slider</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/yojana/yojana.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Yojana</span></a>
+            </li>
+            <li class="nav-item ">
+                <a class="nav-link" href="/HotSearch/HotSearch.html">
+                    <i class="fa fa-leaf" aria-hidden="true"></i>
+                    <span>Hot Search</span></a>
+            </li>
+            <hr class="sidebar-divider my-0">
+            <li class="nav-item " onclick="signOut()">
+                <a class="nav-link">
+                    <i class="fas fa-fw fa-tachometer-alt"></i>
+                    <span>Logout</span></a>
+            </li>
+
+
+
+        </ul>
+        <!-- End of Sidebar -->
+
+        <!-- Content Wrapper -->
+        <div id="content-wrapper" class="d-flex flex-column">
+
+            <!-- Main Content -->
+            <div id="content">
+
+
+                <!-- Begin Page Content -->
+                <div class="container-fluid">
+                    <!-- Page Heading -->
+                    <div style="
+                    display: flex;
+                    justify-content: space-between;
+                    margin-top: 1rem;
+                ">
+                        <h1 class="h3 mb-2 text-gray-800">Sheti</h1>
+                        <button class="d-none d-sm-inline-block btn btn-sm btn-primary shadow-sm"
+                            onclick="ExportData()"><i class="fas fa-download fa-sm text-white-50"></i> Generate
+                            Report</button>
+                    </div>
+
+                    <!-- DataTales Example -->
+                    <div class="card shadow-none border-0 mt-3">
+                        <div class="card-header bg-white">
+                            <div class="d-flex align-items-center justify-content-end">
+                                <button type="button" class="btn btn-dark btn-sm shadow-none mx-1" onclick="OpenFilter()"><i
+                                        class="fa fa-filter" aria-hidden="true"></i> Filter</button>
+                                <button class="btn btn-danger btn-sm d-none shadow-none " id="ResetFilterInModal"
+                                    onclick="ResetFilter()"> Reset Filter </button>
+                            </div>
+                        </div>
+                        <div class="card-body">
+                            <div class="filter-options d-none">
+                                <button type="button" class="btn btn-success btn-icon-split btn-sm">
+                                    <span class="text px-3">Date</span>
+                                    <span class="icon text-danger"><i class="fas fa-trash-alt"></i></span>
+                                </button>
+                            </div>
+                            <div id="lottiePlayer-loading" style=" display: flex;justify-content: center;">
+                                <lottie-player src="https://assets10.lottiefiles.com/packages/lf20_p8bfn5to.json"
+                                    background="transparent" speed="1.5" style="width: 200px; height: 200px;" loop
+                                    autoplay></lottie-player>
+                            </div>
+                            <lottie-player id="lottiePlayer-nodata"
+                                src="https://assets4.lottiefiles.com/packages/lf20_TenFHC0Jlx.json"
+                                background="transparent" speed="1" class="d-none"
+                                style="margin: auto; display: flex; align-items: center; justify-content: center; width: 300px; height: 300px;"
+                                loop autoplay></lottie-player>
+
+                            <div class="table-responsive d-none" id="sheti-table">
+                                <table class="table table-bordered" id="dataTable" width="100%" cellspacing="0">
+                                    <thead>
+                                        <tr>
+                                            <th>Reg Date</th>
+                                            <th>Crop Date</th>
+                                            <th>Onwer Name</th>
+                                            <th>Contact</th>
+                                            <th>Crop Category</th>
+                                            <th>Crop Name</th>
+                                            <th>Faram Area</th>
+                                            <th>Land Type</th>
+                                            <th>District</th>
+                                            <th>Taluka</th>
+                                            <th>Village</th>
+
+                                        </tr>
+                                    </thead>
+                                    <tbody id="tablebody" style="height: 35rem; overflow-y: auto">
+
+                                    </tbody>
+
+                                </table>
+
+                            </div>
+                        </div>
+                        <div class="card-footer bg-white d-flex justify-content-end">
+                            <button class="btn btn-light btn-icon-split shadow-none mx-1" disabled id="previousButton">
+                                <span class="icon text-gray-600"><i class="fas fa-arrow-left"></i></span>
+                                <span class="text">Previous</span>
+                            </button>
+                            <button class="btn btn-light btn-icon-split shadow-none" id="nextButton">
+                                <span class="icon text-gray-600"><i class="fas fa-arrow-right"></i></span>
+                                <span class="text">Next</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- /.container-fluid -->
+
+            </div>
+            <!-- End of Main Content -->
+
+        </div>
+        <!-- End of Content Wrapper -->
+
+    </div>
+    <!-- End of Page Wrapper -->
+
+    <!-- Scroll to Top Button-->
+    <a class="scroll-to-top rounded" href="#page-top">
+        <i class="fas fa-angle-up"></i>
+    </a>
+
+
+    <div class="modal fade" id="ShetiInfo_Modal" data-backdrop="static" data-keyboard="false" tabindex="-1"
+        aria-labelledby="viewInfoLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="staticBackdropLabel">Sheti</h5>
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">&times;</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <img id="CropImg_other" class="card-img-top" style="width: 300px; height: 300px;margin-left: 80px">
+                    <div class="form-group">
+                        <label>Crop Name</label>
+                        <input class="form-control shadow-none" id="CropName_other" disabled style="display: none;">
+                        <input class="form-control shadow-none" id="E_CropName">
+                    </div>
+                    <div class="form-group">
+                        <label>Crop Category</label>
+                        <input class="form-control shadow-none" id="CropCategory_other" disabled style="display: none;">
+                        <input class="form-control shadow-none" id="E_CropCategory">
+                    </div>
+                    <div class="form-group">
+                        <label>Crop Date</label>
+                        <input class="form-control shadow-none" id="ShowCropDate_other" disabled style="display: none;">
+
+
+                        <div class="input-group date" id="E_ShowCropDate" style="margin-right: 1rem">
+                            <input type="text" class="form-control shadow-none" id="AddCropDate_Edit" />
+                            <span class="input-group-append " id="calendar">
+
+                            </span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label> Farm Area</label>
+                        <div style="display: flex">
+                            <input class="form-control shadow-none" id="FarmArea_other" disabled style="display: none;">
+                            <input class="form-control shadow-none" id="E_FarmArea">
+
+                            <select id="Unit_other" class="form-control shadow-none" disabled style="display: none;">
+                                <option selected>Choose...</option>
+                                <option>हेक्टर</option>
+                                <option>गुंठा</option>
+                                <option>एकर</option>
+                            </select>
+                            <select id="E_Unit" class="form-control shadow-none">
+                                <option selected>Choose...</option>
+                                <option>हेक्टर</option>
+                                <option>गुंठा</option>
+                                <option>एकर</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label> Land Type </label>
+                        <input class="form-control shadow-none" id="Landtype_other" disabled style="display: none;">
+                        <input class="form-control shadow-none" id="E_Landtype">
+                    </div>
+                    <div class="form-group">
+                        <label> Village </label>
+                        <input class="form-control shadow-none" id="Village_other" disabled style="display: none;">
+                        <input class="form-control shadow-none" id="E_Village">
+                    </div>
+                    <div class="form-group">
+                        <label> Taluka </label>
+                        <input class="form-control shadow-none" id="E_Taluka">
+                        <input class="form-control shadow-none" id="Taluka_other" disabled style="display: none;">
+                    </div>
+                    <div class="form-group">
+                        <label> District </label>
+                        <input class="form-control shadow-none" id="District_other" disabled style="display: none;">
+                        <input class="form-control shadow-none" id="E_District">
+                    </div class="form-group">
+                    <div>
+                        <label for="exampleFormControlLable_Edit_Sheti_Info"
+                            id="exampleFormControlLable_Edit_Sheti_Info" style="display: none">Select Image</label>
+
+                        <div class="form-group" style="margin-bottom: 1rem;">
+                            <input type="file" class="form-control-file" id="exampleFormControlFile1_Edit_Sheti_Info"
+                                style="display: none">
+                        </div>
+
+                    </div>
+
+
+                    <input type="hidden" id="updateId">
+                    <input type="hidden" id="ri">
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-primary" style="display: none;"
+                        onclick="Edit_Sheti()">Edit</button>
+                    <button type="button" class="btn btn-primary" data-dismiss="modal" id="Update_Sheti_Button"
+                        style="display: none;" onclick="Update_Sheti_Info()">Update</button>
+                    <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="FilterModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Filters</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">
+                    <div class="form-group row g-2">
+                        <div class="mx-1 mb-1">
+                            <label for="ShowCropDate_other">From</label>
+                            <input class="form-control shadow-none" id="ShowCropDate_other" disabled
+                                style="display: none;">
+                            <div class="input-group date" id="Filter_Date_From">
+                                <input type="text" class="form-control shadow-none rounded-2" id="datepicker_from" />
+                                <span class="input-group-append " id="calendar"></span>
+                            </div>
+                        </div>
+                        <div class="mx-1 mb-1">
+                            <label for="Filter_Date_To">To</label>
+                            <div class="input-group date" id="Filter_Date_To">
+                                <input type="text" class="form-control shadow-none rounded-2" id="datepicker_to" />
+                                <span class="input-group-append " id="calendar"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-vibhag" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false">
+                                विभाग
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="vibhag">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-vibhag"
+                                        placeholder="विभाग" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-vibhag" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-jilla" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                जिल्हा
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="jilla">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-jilla"
+                                        placeholder="जिल्हा" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-jilla" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-thaluka" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                तालुका
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="thaluka">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-thaluka"
+                                        placeholder="तालुका" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-thaluka" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-gaav" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                गाव
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="gaav">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-gaav"
+                                        placeholder="गाव" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-gaav" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row mb-2">
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-category" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false">
+                                पीक Category
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="category">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-category"
+                                        placeholder="पीक Category" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-category" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-peka" data-toggle="dropdown" aria-haspopup="true"
+                                aria-expanded="false" disabled>
+                                पीक
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="peka">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-peka"
+                                        placeholder="पीक" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-peka" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row g-2">
+                        <div class="dropdown mx-1 mb-1">
+                            <button class="btn btn-secondary shadow-none btn-sm dropdown-toggle" type="button"
+                                id="dropdown-filter-lands" data-toggle="dropdown" aria-expanded="false">
+                                Total Land
+                            </button>
+                            <div id="menu" class="dropdown-menu" aria-labelledby="lands">
+                                <form class="px-4 py-2">
+                                    <input type="search" class="form-control shadow-none" id="search-lands"
+                                        placeholder="Total Land" autofocus="autofocus">
+                                </form>
+                                <div id="menuItems-lands" class="filter-scroll"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <button class="btn btn-danger" id="ResetFilterInModal" onclick="ResetFilter()"
+                        style="display: none;"> Reset Filter </button>
+                    <button class="btn btn-primary" onclick="ApplyToFilter()" data-dismiss="modal"> Apply Filter
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout Modal-->
+    <div class="modal fade" id="logoutModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Ready to Leave?</h5>
+                    <button class="close" type="button" data-dismiss="modal" aria-label="Close">
+                        <span aria-hidden="true">×</span>
+                    </button>
+                </div>
+                <div class="modal-body">Select "Logout" below if you are ready to end your current session.</div>
+                <div class="modal-footer">
+                    <button class="btn btn-secondary" type="button" data-dismiss="modal">Cancel</button>
+                    <a class="btn btn-primary" href="login.html">Logout</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-sm modal-dialog-centered ">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <img id="profilepic" src="" alt="Girl in a jacket" style="width: -webkit-fill-available;">
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="https://unpkg.com/sweetalert/dist/sweetalert.min.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-firestore.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.6.1/firebase-storage.js"></script>
+    <script src="../js/DatabaseConnection/dbConnection.js"></script>
+
+    <!-- Bootstrap core JavaScript-->
+    <script src="../vendor/jquery/jquery.min.js"></script>
+    <script src="../vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+
+    <!-- Core plugin JavaScript-->
+    <script src="../vendor/jquery-easing/jquery.easing.min.js"></script>
+
+    <!-- Custom scripts for all pages-->
+    <script src="../js/sb-admin-2.min.js"></script>
+
+    <!-- Page level plugins -->
+    <script src="../vendor/datatables/jquery.dataTables.min.js"></script>
+    <script src="../vendor/datatables/dataTables.bootstrap4.min.js"></script>
+
+    <!-- Page level custom scripts -->
+    <script src="./demo.js"></script>
+    <script src="../moment.js"></script>
+    <!-- <script src="../logout.js "></script> -->
+
+
+
+</body>
+
+</html>

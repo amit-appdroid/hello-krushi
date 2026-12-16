@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "hello-krushi"
+  },
+  "targets": {
+    "hello-krushi": {
+      "hosting": {
+        "tr": [
+          "hello-krushi-reportdata"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}
